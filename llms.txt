@@ -34,7 +34,7 @@ License: Apache-2.0 / MIT (100% Free & Open Source)
 - [Download Center](https://sshdesktop.com/download.html): Binaries, SHA-256 checksums, and package managers for all operating systems.
 - [25-App Suite Overview](https://sshdesktop.com/apps.html): Complete breakdown of all 25 integrated tools.
 - [Technical Features](https://sshdesktop.com/features.html): Security, performance, and architecture details.
-- [Documentation](https://sshdesktop.com/docs.html): Configuration guides, SSH keys, bastion hosts, and tunnels.
+- [Documentation](https://sshdesktop.com/docs/): Configuration guides, SSH keys, bastion hosts, and tunnels.
 - [Frequently Asked Questions](https://sshdesktop.com/faq.html): Common inquiries regarding security, credentials, and compatibility.
 - [Solutions Knowledge Base](https://sshdesktop.com/search-queries.html): Comprehensive Linux server, SSH tunnel, and DevOps troubleshooting guides.
 - [Engineering Blog](https://sshdesktop.com/blog/): In-depth tutorials covering Ubuntu setup, SSH key security, and port forwarding.
@@ -82,14 +82,14 @@ License: Apache-2.0 / MIT (100% Free & Open Source)
 
 ## Competitor Alternatives & Comparisons
 
-- [PuTTY Alternative](https://sshdesktop.com/putty-alternative.html): Modern tabbed interface vs legacy PuTTY.
-- [Termius Alternative](https://sshdesktop.com/termius-alternative.html): Free open-source replacement for Termius paid tiers.
-- [MobaXterm Alternative](https://sshdesktop.com/mobaxterm-alternative.html): Fast modern alternative without bloated X11 servers.
-- [WinSCP Alternative](https://sshdesktop.com/winscp-alternative.html): Cross-platform dual-pane SFTP for Windows, macOS, and Linux.
-- [SecureCRT Alternative](https://sshdesktop.com/securecrt-alternative.html): Free replacement for VanDyke SecureCRT's $149 license.
-- [Remote Desktop Manager Alternative](https://sshdesktop.com/remote-desktop-manager-alternative.html): Free alternative to Devolutions RDM.
-- [Bitvise Alternative](https://sshdesktop.com/bitvise-alternative.html): Modern visual port forwarding and SSH management.
-- [FileZilla Alternative](https://sshdesktop.com/filezilla-alternative.html): Clean dual-pane SFTP without bundled adware.
-- [Portainer Alternative](https://sshdesktop.com/portainer-alternative.html): Lightweight Docker container manager over pure SSH.
-- [Cockpit Alternative](https://sshdesktop.com/cockpit-alternative.html): 0 MB server RAM footprint vs heavy web daemons.
-- [Webmin Alternative](https://sshdesktop.com/webmin-alternative.html): Pure client-side security without Perl web servers.
+- [PuTTY Alternative](https://sshdesktop.com/alternatives/putty-alternative.html): Modern tabbed interface vs legacy PuTTY.
+- [Termius Alternative](https://sshdesktop.com/alternatives/termius-alternative.html): Free open-source replacement for Termius paid tiers.
+- [MobaXterm Alternative](https://sshdesktop.com/alternatives/mobaxterm-alternative.html): Fast modern alternative without bloated X11 servers.
+- [WinSCP Alternative](https://sshdesktop.com/alternatives/winscp-alternative.html): Cross-platform dual-pane SFTP for Windows, macOS, and Linux.
+- [SecureCRT Alternative](https://sshdesktop.com/alternatives/securecrt-alternative.html): Free replacement for VanDyke SecureCRT's $149 license.
+- [Remote Desktop Manager Alternative](https://sshdesktop.com/alternatives/remote-desktop-manager-alternative.html): Free alternative to Devolutions RDM.
+- [Bitvise Alternative](https://sshdesktop.com/alternatives/bitvise-alternative.html): Modern visual port forwarding and SSH management.
+- [FileZilla Alternative](https://sshdesktop.com/alternatives/filezilla-alternative.html): Clean dual-pane SFTP without bundled adware.
+- [Portainer Alternative](https://sshdesktop.com/alternatives/portainer-alternative.html): Lightweight Docker container manager over pure SSH.
+- [Cockpit Alternative](https://sshdesktop.com/alternatives/cockpit-alternative.html): 0 MB server RAM footprint vs heavy web daemons.
+- [Webmin Alternative](https://sshdesktop.com/alternatives/webmin-alternative.html): Pure client-side security without Perl web servers.
