@@ -263,7 +263,6 @@
       <nav aria-label="Main Navigation">
         <ul class="nav-links" id="navLinks">
           <li><a href="../apps.html">Apps</a></li>
-          <li><a href="../features.html">Features</a></li>
           <li><a href="../docs/">Docs</a></li>
           <li><a href="./" style="color: var(--accent-cyan); font-weight: 700;">Blog</a></li>
           <li><a href="../pricing.html">Pricing</a></li>
@@ -349,7 +348,7 @@
 
         <h2>1. Local Port Forwarding (<code>-L</code>)</h2>
         <p>
-          <strong>Scenario:</strong> You have a PostgreSQL database running on a remote Ubuntu cloud server listening on <code>127.0.0.1:5432</code>. For security, you keep port 5432 completely closed on the firewall. You want to connect to it using pgAdmin, DBeaver, or <a href="../database-gui-ssh-tunnel.html">SSH Desktop Database Studio</a> on your laptop.
+          <strong>Scenario:</strong> You have a PostgreSQL database running on a remote Ubuntu cloud server listening on <code>127.0.0.1:5432</code>. For security, you keep port 5432 completely closed on the firewall. You want to connect to it using pgAdmin, DBeaver, or <a href="../docs/database-studio.html">SSH Desktop Database Studio</a> on your laptop.
         </p>
 
         <div class="diagram-card">
@@ -411,7 +410,7 @@
           Typing complex terminal commands with port numbers and keeping terminal windows open can be fragile. If your terminal closes, the tunnel drops.
         </p>
         <p>
-          <strong><a href="../ssh-port-forwarding.html">SSH Desktop</a></strong> includes a dedicated visual <strong>SSH Port Forwarding &amp; Tunnel Manager (App 20)</strong>:
+          <strong><a href="../docs/ssh-tunneling.html">SSH Desktop</a></strong> includes a dedicated visual <strong>SSH Port Forwarding &amp; Tunnel Manager (App 20)</strong>:
         </p>
         <ul>
           <li><strong>1-Click Saved Tunnels:</strong> Save configurations for Local, Remote, and Dynamic proxies with friendly labels (e.g. "Prod Postgres", "Stripe Webhook").</li>

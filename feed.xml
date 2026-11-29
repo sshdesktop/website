@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SSH Desktop Blog – Linux Server Tutorials &amp; DevOps Guides</title>
+    <link>https://sshdesktop.com/blog/</link>
+    <description>In-depth technical guides, SSH hardening tutorials, Linux administration benchmarks, and container management workflows.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 29 Nov 2026 03:44:32 GMT</lastBuildDate>
+    <atom:link href="https://sshdesktop.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to Set Up Cloudflare Tunnel for SSH (Zero Trust, No Open Ports): 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/cloudflare-tunnel-ssh-zero-trust-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/cloudflare-tunnel-ssh-zero-trust-guide.html</guid>
+      <description>Secure your Linux server with Cloudflare Tunnel (cloudflared). Close port 22 completely, bypass CGNAT and dynamic IPs, and manage remote servers visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Search &amp;amp; Analyze Linux Logs: grep, journalctl &amp;amp; zgrep (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-analyze-linux-logs-grep-journalctl-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-analyze-linux-logs-grep-journalctl-guide.html</guid>
+      <description>Master Linux log analysis. Learn grep regex patterns, search compressed logs with zgrep, filter systemd logs with journalctl, and inspect logs visually in real time.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Check Open Ports on Linux: ss, lsof &amp;amp; nmap (2026 Security Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-audit-linux-open-ports-network-security-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-audit-linux-open-ports-network-security-guide.html</guid>
+      <description>Complete guide to auditing open ports on Linux. Master ss -tulpn, lsof -i, and nmap commands, identify listening processes, close unauthorized ports, and monitor network security visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Automate Linux Server Backups with Rsync &amp;amp; Cron: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-automate-linux-backups-rsync-cron-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-automate-linux-backups-rsync-cron-guide.html</guid>
+      <description>Complete guide to automated Linux backups using rsync over SSH and cron. Learn incremental hard-link snapshots, exclusion filters, and visual backup scheduling.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Change Default SSH Port 22 on Linux: Step-by-Step (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-change-default-ssh-port-linux.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-change-default-ssh-port-linux.html</guid>
+      <description>Step-by-step tutorial: change the default SSH port 22 on Ubuntu, Debian, CentOS, and AlmaLinux. Learn sshd_config edits, UFW and firewalld rules, SELinux policy, and Ubuntu socket activation.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Connect to Remote PostgreSQL Over SSH Tunnel (Step-by-Step 2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-connect-to-remote-postgres-over-ssh-tunnel.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-connect-to-remote-postgres-over-ssh-tunnel.html</guid>
+      <description>Step-by-step tutorial: securely connect to remote PostgreSQL databases over an encrypted SSH tunnel. Learn CLI port forwarding (-L), pgAdmin 4, DBeaver, AWS RDS bastion jump hosts, and visual GUI tools.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Connect to Remote Redis &amp;amp; Kafka Over SSH Tunnel (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-connect-to-remote-redis-over-ssh-tunnel.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-connect-to-remote-redis-over-ssh-tunnel.html</guid>
+      <description>Securely connect redis-cli and message queues to remote servers over SSH port forwarding. Avoid binding 0.0.0.0, bypass firewalls, and manage caches visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Add &amp;amp; Configure Swap Space on Linux (Ubuntu, Debian, RHEL): 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-create-swap-file-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-create-swap-file-linux-guide.html</guid>
+      <description>Step-by-step guide to adding a swap file on Linux. Prevent OOM killer crashes, configure /etc/fstab persistence, optimize swappiness, and monitor RAM visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix 502 Bad Gateway &amp;amp; 504 Gateway Timeout in Nginx (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-502-bad-gateway-nginx-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-502-bad-gateway-nginx-guide.html</guid>
+      <description>Step-by-step diagnostic guide to resolving Nginx 502 Bad Gateway and 504 Gateway Timeout errors. Inspect upstream sockets, fix permissions, and view logs visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix 'SSH Connection Refused' on Port 22: 7 Proven Solutions (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-ssh-connection-refused-port-22.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-ssh-connection-refused-port-22.html</guid>
+      <description>Step-by-step troubleshooting: fix 'ssh: connect to host port 22: Connection refused'. Learn how to start sshd, unblock UFW and iptables firewalls, check AWS security groups, and fix custom ports.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix 'SSH Connection Timed Out' (Port 22): 6 Proven Fixes (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-ssh-connection-timed-out.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-ssh-connection-timed-out.html</guid>
+      <description>Step-by-step troubleshooting: fix 'ssh: connect to host port 22: Connection timed out'. Diagnose firewall drops, AWS EC2 security groups, ISP port 22 blocks, and routing failures.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix 'Host Key Verification Failed' in SSH: Step-by-Step (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-ssh-host-key-verification-failed.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-ssh-host-key-verification-failed.html</guid>
+      <description>Fix 'WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!' and 'Host key verification failed'. Learn how to safely clear known_hosts with ssh-keygen -R, verify server fingerprints, and prevent MITM attacks.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix 'Permission Denied (publickey)' in SSH: 5 Causes &amp;amp; Solutions (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-ssh-permission-denied-publickey-error.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-ssh-permission-denied-publickey-error.html</guid>
+      <description>Complete troubleshooting guide for SSH 'Permission denied (publickey)'. Fix file permissions (chmod/icacls), sshd_config errors, key format mismatches, and OpenSSH agent issues on Linux, macOS, and Windows 11.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Keep SSH Sessions Alive: nohup vs tmux vs screen (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-keep-ssh-session-alive-tmux-screen-nohup.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-keep-ssh-session-alive-tmux-screen-nohup.html</guid>
+      <description>Never lose running tasks when SSH disconnects. Learn how to keep scripts running in the background using nohup, tmux, and screen, prevent SIGHUP termination, and manage persistent sessions.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Find &amp;amp; Kill Processes in Linux: kill, pkill, killall (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-kill-process-linux-kill-pkill-killall-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-kill-process-linux-kill-pkill-killall-guide.html</guid>
+      <description>Complete guide to terminating Linux processes safely. Master SIGTERM vs SIGKILL, find PIDs locking ports, handle zombie processes, and manage tasks visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Manage Remote Docker Containers over SSH (5 Best Methods in 2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-manage-docker-containers-remotely-over-ssh.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-manage-docker-containers-remotely-over-ssh.html</guid>
+      <description>Discover 5 ways to manage Docker containers on a remote Linux server securely over SSH. Covers Docker Context, SSH socket tunneling, Portainer vs SSH Desktop GUI, and CLI triage.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Check &amp;amp; Manage Linux Disk Space: df, du, ncdu &amp;amp; LVM (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-manage-linux-disk-space-lvm-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-manage-linux-disk-space-lvm-guide.html</guid>
+      <description>Complete guide to managing Linux storage. Find large files with du and ncdu, resolve deleted file space locks with lsof, extend LVM volumes, and manage disks visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Manage Linux Packages: APT, DNF, Pacman &amp;amp; Snap (2026 Admin Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-manage-linux-packages-apt-dnf-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-manage-linux-packages-apt-dnf-guide.html</guid>
+      <description>Master Linux package management on Ubuntu, Debian, RHEL, Fedora, and Arch. Learn update vs upgrade, fix broken dependencies, hold packages, and manage repositories visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Manage Linux Users, Groups &amp;amp; Permissions: Complete 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-manage-linux-users-groups-permissions-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-manage-linux-users-groups-permissions-guide.html</guid>
+      <description>Master Linux user and group administration. Learn useradd vs adduser, granting sudo privileges, octal permissions (chmod 755/644), file ownership (chown), and visual GUI management.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Manage systemd Services on Linux: Complete 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-manage-systemd-services-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-manage-systemd-services-linux-guide.html</guid>
+      <description>Learn how to manage systemd services on Linux. Master systemctl commands, create custom .service unit files with auto-restart, inspect logs with journalctl, and use visual GUI tools.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Monitor Linux Server Performance: CPU, RAM, Disk &amp;amp; I/O (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-monitor-linux-server-performance-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-monitor-linux-server-performance-guide.html</guid>
+      <description>Complete guide to monitoring Linux server performance. Learn htop, vmstat, iostat, free, and df commands, diagnose high load averages, find memory leaks, and use real-time visual dashboards.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Protect SSH with Fail2ban on Linux (Ubuntu, Debian, RHEL): 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-protect-ssh-with-fail2ban-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-protect-ssh-with-fail2ban-guide.html</guid>
+      <description>Stop brute-force SSH attacks using Fail2ban. Complete guide to jail.local configuration, bantime, unbanning IPs, and monitoring security visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Complete Linux Crontab Guide: Syntax, Examples &amp;amp; Best Practices (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-run-cron-jobs-linux-crontab-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-run-cron-jobs-linux-crontab-guide.html</guid>
+      <description>Master Linux cron jobs. Learn crontab syntax (* * * * *), common schedule examples, environment variable pitfalls, log redirection, and visual GUI scheduling.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Deploy Docker Compose Over SSH (Remote Server Guide 2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-run-docker-compose-over-ssh.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-run-docker-compose-over-ssh.html</guid>
+      <description>Deploy and manage multi-container Docker Compose stacks remotely over SSH. Learn DOCKER_HOST contexts, compose.yaml best practices, and visual container management.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Run GUI Apps Over SSH: X11 Forwarding &amp;amp; Modern Alternatives (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-run-gui-apps-over-ssh-x11-forwarding.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-run-gui-apps-over-ssh-x11-forwarding.html</guid>
+      <description>Learn how to run graphical Linux apps remotely over SSH with X11 forwarding (ssh -X and -Y). Configure sshd_config, set up X servers on Windows 11 &amp;amp; macOS, and discover modern high-speed GUI alternatives.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Environment Variables in Linux (PATH, .bashrc, export) 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-set-environment-variables-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-set-environment-variables-linux-guide.html</guid>
+      <description>Learn how to set, export, and persist environment variables in Linux. Master PATH additions, .bashrc vs /etc/environment, systemd envs, and manage vars visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Nginx Load Balancing (Round Robin, Least Conn, IP Hash): 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-nginx-load-balancing-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-nginx-load-balancing-guide.html</guid>
+      <description>Master Nginx load balancing algorithms across multiple backend servers. Learn upstream configuration, weighted distribution, passive health checks, and visual clustering.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Nginx Reverse Proxy with SSL: Complete 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-nginx-reverse-proxy-ssl-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-nginx-reverse-proxy-ssl-guide.html</guid>
+      <description>Step-by-step tutorial: configure Nginx as a high-performance reverse proxy with SSL termination, WebSocket support, custom headers, and visual proxy management.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up an SSH Bastion Host (Jump Server): Complete Architecture Guide (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ssh-bastion-host-jump-server.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ssh-bastion-host-jump-server.html</guid>
+      <description>Complete architecture and setup guide for SSH Bastion Hosts and Jump Servers. Secure private VPC subnets, configure ProxyJump (-J), harden bastion security, and eliminate Agent Forwarding risks.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up SSH Keys on macOS: Complete 2026 Guide (Ed25519 &amp;amp; Keychain)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ssh-keys-on-macos-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ssh-keys-on-macos-guide.html</guid>
+      <description>Step-by-step tutorial: generate secure Ed25519 SSH keys on macOS, save passphrases in Apple Keychain with UseKeychain, copy keys to remote Linux servers, and manage keys visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Free Let's Encrypt SSL with Certbot &amp;amp; Nginx (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ssl-certificate-certbot-nginx-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ssl-certificate-certbot-nginx-guide.html</guid>
+      <description>Step-by-step tutorial: install Certbot, obtain free Let's Encrypt SSL certificates for Nginx, configure automatic HTTPS redirection, test auto-renewal, and manage certificates visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up UFW Firewall on Ubuntu Linux: Complete 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ufw-firewall-ubuntu-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ufw-firewall-ubuntu-linux-guide.html</guid>
+      <description>Step-by-step tutorial: secure Ubuntu servers with UFW (Uncomplicated Firewall). Learn default deny policies, opening ports safely, rate-limiting brute force attacks, and visual GUI rules.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up WireGuard VPN on Linux Server: Complete 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-wireguard-vpn-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-wireguard-vpn-linux-guide.html</guid>
+      <description>Build a lightning-fast, secure WireGuard VPN server on Ubuntu/Debian. Generate cryptographic keys, configure wg0.conf, enable IP forwarding, and manage tunnels.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to SSH into Ubuntu Server from Windows 11 &amp;amp; 10 (2026 Complete Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-ssh-into-ubuntu-server-from-windows-11.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-ssh-into-ubuntu-server-from-windows-11.html</guid>
+      <description>Learn how to SSH into an Ubuntu Linux server from Windows 11 or 10. Covers built-in OpenSSH, Ed25519 key authentication, ~/.ssh/config shortcuts, and modern GUI tools with SFTP.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Test Linux Server Network Speed &amp;amp; Bandwidth (iperf3, iftop, speedtest) 2026</title>
+      <link>https://sshdesktop.com/blog/how-to-test-linux-network-speed-bandwidth-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-test-linux-network-speed-bandwidth-guide.html</guid>
+      <description>Complete guide to measuring Linux server network throughput. Benchmark bandwidth with iperf3, monitor real-time traffic with iftop, and graph metrics visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Transfer Files Over SSH: SCP vs SFTP vs Rsync (2026 Complete Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-transfer-files-over-ssh-scp-vs-sftp-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-transfer-files-over-ssh-scp-vs-sftp-guide.html</guid>
+      <description>Learn how to transfer files securely over SSH. Compare SCP, SFTP, and Rsync protocols, discover CLI commands, speed optimization flags, and modern visual drag-and-drop tools.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Connect to Remote MySQL &amp;amp; MariaDB Over SSH Tunnel (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-tunnel-mysql-mariadb-over-ssh.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-tunnel-mysql-mariadb-over-ssh.html</guid>
+      <description>Step-by-step tutorial: securely connect to remote MySQL and MariaDB databases over an encrypted SSH tunnel. Learn CLI port forwarding (-L 3306), MySQL Workbench, DBeaver, and visual GUI tools.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Complete SSH Config File Tutorial: Shortcuts, Jump Hosts &amp;amp; Multi-Server Setup (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-use-ssh-config-file-tutorial.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-use-ssh-config-file-tutorial.html</guid>
+      <description>Master ~/.ssh/config: configure friendly host aliases, assign specific identity keys, set up ProxyJump bastion jump hosts, automate keepalives, and manage multiple servers effortlessly.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux sysctl Network Tuning: 10 Kernel Settings for High-Traffic Servers (2026)</title>
+      <link>https://sshdesktop.com/blog/linux-sysctl-tuning-high-traffic-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/linux-sysctl-tuning-high-traffic-guide.html</guid>
+      <description>Optimize /etc/sysctl.conf for high-concurrency Linux servers. Increase TCP backlog, enable BBR congestion control, expand file limits, and monitor I/O visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nginx Security Headers: The Ultimate Production Checklist (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/nginx-security-headers-hardening-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/nginx-security-headers-hardening-guide.html</guid>
+      <description>Achieve an A+ rating on SecurityHeaders.com. Configure HSTS, CSP, X-Frame-Options, Referrer-Policy, and Permissions-Policy in Nginx.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>OpenSSH Server Hardening: 10 Critical Security Steps (2026 Checklist)</title>
+      <link>https://sshdesktop.com/blog/openssh-server-hardening-security-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/openssh-server-hardening-security-guide.html</guid>
+      <description>Harden your Linux OpenSSH server against brute-force attacks and zero-days. Disable passwords, disable root, restrict cipher suites, and verify syntax.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PostgreSQL Performance Tuning on Linux: 10 Critical Optimizations (2026)</title>
+      <link>https://sshdesktop.com/blog/postgresql-performance-tuning-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/postgresql-performance-tuning-linux-guide.html</guid>
+      <description>Optimize postgresql.conf on Linux servers. Calculate shared_buffers, tune work_mem, configure WAL checkpoints, and inspect query plans visually.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Raspberry Pi Remote Desktop: Complete 2026 Guide (Connect over Pure SSH)</title>
+      <link>https://sshdesktop.com/blog/raspberry-pi-remote-desktop-ssh-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/raspberry-pi-remote-desktop-ssh-guide.html</guid>
+      <description>Step-by-step 2026 guide to Raspberry Pi remote desktop. Connect from Windows 11, Mac, or Linux to Raspberry Pi 5, 4, or Zero 2 W over pure SSH port 22 with 0 MB server RAM overhead.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SSH Key vs Password Authentication: Security Comparison &amp;amp; Hardening (2026)</title>
+      <link>https://sshdesktop.com/blog/ssh-key-vs-password-authentication-security-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/ssh-key-vs-password-authentication-security-guide.html</guid>
+      <description>In-depth cryptographic security comparison: SSH keys vs passwords. Learn why Ed25519 beats RSA, how to disable password logins in sshd_config, and hardware 2FA with FIDO2.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SSH Port Forwarding Explained: Local (-L), Remote (-R) &amp;amp; Dynamic (-D) Guide</title>
+      <link>https://sshdesktop.com/blog/ssh-port-forwarding-local-remote-dynamic-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/ssh-port-forwarding-local-remote-dynamic-guide.html</guid>
+      <description>Visual guide to SSH port forwarding. Master local (-L), remote (-R), and dynamic (-D) tunneling to secure database ports, expose dev servers, and create encrypted SOCKS5 proxies.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Use SSH as a SOCKS5 Proxy: Secure Your Browser &amp;amp; Traffic (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/ssh-tunnel-socks5-proxy-browser-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/ssh-tunnel-socks5-proxy-browser-guide.html</guid>
+      <description>Turn any remote Linux VPS into a high-speed, encrypted SOCKS5 proxy using SSH dynamic port forwarding (ssh -D). Configure Chrome, Firefox, curl, and bypass firewalls securely.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Audit Sudo Commands &amp; User Activity with auditd (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-audit-sudo-commands-user-activity-auditd.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-audit-sudo-commands-user-activity-auditd.html</guid>
+      <description>Track all sudo commands, file modifications, and user activity on Linux using auditd. Learn ausearch, aureport, rules configuration, and security audits.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Automate Database Backups Over SSH (Postgres &amp; MySQL 2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-automate-database-backups-over-ssh.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-automate-database-backups-over-ssh.html</guid>
+      <description>Automate offsite database backups over SSH for PostgreSQL and MySQL. Learn streamed pipe dumps, gzip compression, retention pruning, and visual backup recovery.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Automate Linux Server Patching with Ansible Over SSH: 2026</title>
+      <link>https://sshdesktop.com/blog/how-to-automate-server-patching-ansible-ssh-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-automate-server-patching-ansible-ssh-guide.html</guid>
+      <description>Automate security patching across hundreds of Linux servers using Ansible over SSH. Learn rolling update playbooks, reboot verification, and multi-node execution.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Configure Logwatch for Daily Linux Email Reports (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-configure-logwatch-daily-reports-linux.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-configure-logwatch-daily-reports-linux.html</guid>
+      <description>Automate server log auditing with Logwatch on Linux. Configure daily email digests for SSH logins, failed sudo attempts, disk alerts, and firewall events.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Configure Lynis for Linux Security Auditing (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-configure-lynis-security-auditing-linux.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-configure-lynis-security-auditing-linux.html</guid>
+      <description>Automate vulnerability scanning and compliance checks with Lynis on Linux. Learn system auditing, Hardening Index scoring, cron reports, and CIS compliance.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Enable TCP BBR on Linux for Faster Network Speed (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-enable-tcp-bbr-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-enable-tcp-bbr-linux-guide.html</guid>
+      <description>Boost Linux server network speed and reduce latency with Google TCP BBR congestion control. Learn kernel configuration, fq queueing, and bandwidth testing.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix 504 Gateway Timeout in Nginx (PHP, Node &amp; Python 2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-504-gateway-timeout-nginx-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-504-gateway-timeout-nginx-guide.html</guid>
+      <description>Resolve 504 Gateway Timeout errors in Nginx step-by-step. Troubleshoot slow database queries, proxy_read_timeout, PHP-FPM, and inspect logs visually.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix Kernel Panic Unable to Mount Root FS in Linux (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-kernel-panic-unable-to-mount-root-fs.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-kernel-panic-unable-to-mount-root-fs.html</guid>
+      <description>Fix Kernel panic - not syncing: VFS: Unable to mount root fs on Ubuntu, Debian, and CentOS. Learn initramfs regeneration, GRUB recovery, and UUID repairs.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix No Space Left on Device in Linux (Inode &amp; Disk Guide 2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-no-space-left-on-device-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-no-space-left-on-device-linux-guide.html</guid>
+      <description>Fix No Space Left on Device errors in Linux even when df shows free space. Troubleshoot inode exhaustion, unlinked open files, and hidden mount points step-by-step.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix 'Connection Reset by Peer' in SSH: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-ssh-connection-reset-by-peer.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-ssh-connection-reset-by-peer.html</guid>
+      <description>Fix 'Connection reset by peer' SSH errors. Troubleshoot MTU mismatches, MaxStartups limits, firewall state timeouts, fail2ban drops, and TCP RST packets.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Fix Too Many Open Files in Linux (ulimit &amp; systemd 2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-fix-too-many-open-files-linux-ulimit-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-fix-too-many-open-files-linux-ulimit-guide.html</guid>
+      <description>Fix Too Many Open Files (EMFILE/ENFILE) errors in Linux. Learn permanent ulimit configuration, limits.conf, systemd LimitNOFILE, and visual socket tracking.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Install &amp; Secure Docker on Ubuntu (24.04 &amp; 22.04 LTS): 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-install-docker-ubuntu-server-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-install-docker-ubuntu-server-guide.html</guid>
+      <description>Install, harden, and optimize Docker Engine on Ubuntu 24.04 and 22.04 LTS. Learn non-root user permissions, daemon.json limits, and visual container management.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Install &amp; Secure Redis on Ubuntu (24.04 &amp; 22.04 LTS): 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-install-redis-ubuntu-server-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-install-redis-ubuntu-server-guide.html</guid>
+      <description>Install, configure, and secure Redis on Ubuntu 24.04 and 22.04 LTS. Learn memory tuning, password auth, systemd supervision, and remote SSH tunneling.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Limit Process CPU &amp; Memory with Systemd Cgroups v2 (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-limit-process-cpu-memory-systemd-cgroups-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-limit-process-cpu-memory-systemd-cgroups-guide.html</guid>
+      <description>Prevent memory leaks and runaway processes from freezing Linux servers. Learn cgroups v2, systemd resource limits MemoryMax, CPUQuota, and OOMScoreAdjust.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Monitor Linux Disk I/O Bottlenecks (iostat, iotop &amp; pidstat): 2026</title>
+      <link>https://sshdesktop.com/blog/how-to-monitor-linux-disk-io-bottlenecks.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-monitor-linux-disk-io-bottlenecks.html</guid>
+      <description>Diagnose high iowait and Linux disk storage bottlenecks using iostat, iotop, and pidstat. Learn %util, await latency analysis, and visual disk telemetry.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Secure /tmp, /var/tmp, and /dev/shm on Linux (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-secure-tmp-dev-shm-fstab-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-secure-tmp-dev-shm-fstab-guide.html</guid>
+      <description>Harden Linux temporary directories against malware and privilege escalation. Learn /etc/fstab mount options nosuid, noexec, nodev, and CIS compliance.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up BorgBackup Over SSH for Linux Servers: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-borgbackup-over-ssh-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-borgbackup-over-ssh-guide.html</guid>
+      <description>Master deduplicated, encrypted offsite backups on Linux with BorgBackup over SSH. Learn repository initialization, pruning policies, and visual recovery.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Centralized Remote Logging with Rsyslog: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-centralized-logging-rsyslog-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-centralized-logging-rsyslog-guide.html</guid>
+      <description>Configure centralized remote logging on Linux using Rsyslog and TCP/TLS. Forward system logs, auth alerts, and application events securely to a central server.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up a Chroot SFTP Jail on Linux (Ubuntu &amp; Debian 2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-chroot-sftp-jail-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-chroot-sftp-jail-linux-guide.html</guid>
+      <description>Restrict Linux SFTP users strictly to their home directory without SSH shell access using OpenSSH ChrootDirectory and internal-sftp. Step-by-step 2026 guide.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Get Free Wildcard SSL with Let's Encrypt &amp; Certbot (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-letsencrypt-wildcard-ssl-certbot-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-letsencrypt-wildcard-ssl-certbot-guide.html</guid>
+      <description>Generate free wildcard SSL certificates (*.example.com) using Certbot and DNS-01 validation. Learn Cloudflare API automation, auto-renewal, and Nginx setup.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Logrotate on Linux: Rotation, Compression &amp; Retention (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-logrotate-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-logrotate-linux-guide.html</guid>
+      <description>Master logrotate on Ubuntu, Debian, and RHEL. Prevent full disks with automatic log rotation, gzip compression, date stamping, and visual log analytics.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Monit on Linux for Auto Service Recovery (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-monit-linux-automatic-service-recovery.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-monit-linux-automatic-service-recovery.html</guid>
+      <description>Configure Monit on Linux to automatically restart crashed services (Nginx, MySQL, Node). Master CPU/RAM thresholds, email alerts, and self-healing servers.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Nginx Brotli Compression: Complete 2026 Speed Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-nginx-brotli-compression-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-nginx-brotli-compression-guide.html</guid>
+      <description>Enable Google Brotli compression on Nginx to achieve 25% smaller file sizes than Gzip. Learn dynamic and static pre-compression, MIME types, and speed tests.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Nginx FastCGI Cache &amp; Microcaching: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-nginx-fastcgi-cache-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-nginx-fastcgi-cache-guide.html</guid>
+      <description>Accelerate dynamic PHP and WordPress sites with Nginx FastCGI caching. Master fastcgi_cache_path, bypass rules, purge modules, and visual performance monitoring.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Nginx HTTP/3 (QUIC) on Ubuntu: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-nginx-http3-quic-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-nginx-http3-quic-guide.html</guid>
+      <description>Enable HTTP/3 and QUIC over UDP on Nginx web servers. Learn 0-RTT handshakes, eliminating head-of-line blocking, Alt-Svc headers, and speed testing.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Configure Nginx Rate Limiting to Stop DDoS &amp; Brute-Force (2026)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-nginx-rate-limiting-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-nginx-rate-limiting-guide.html</guid>
+      <description>Protect your web applications from DDoS and login brute-force attacks with Nginx rate limiting. Master limit_req_zone, burst, nodelay, and visual reverse proxy monitoring.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Configure Nginx WebSocket Reverse Proxy (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-nginx-websocket-reverse-proxy-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-nginx-websocket-reverse-proxy-guide.html</guid>
+      <description>Configure Nginx as a reverse proxy for WebSockets (ws:// &amp; wss://). Fix 400 Bad Request errors, configure Upgrade headers, and eliminate 60s timeouts.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up PM2 for Node.js in Production on Linux (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-pm2-nodejs-production-linux-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-pm2-nodejs-production-linux-guide.html</guid>
+      <description>Master PM2 on Ubuntu and Debian for Node.js production. Learn cluster mode, zero-downtime hot reloads, systemd startup persistence, and visual monitoring.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up SSH 2FA (Two-Factor Authentication) on Linux: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ssh-2fa-google-authenticator-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ssh-2fa-google-authenticator-guide.html</guid>
+      <description>Harden Linux SSH with Two-Factor Authentication (2FA) using Google Authenticator and PAM. Learn TOTP setup, emergency backup codes, and visual key management.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up SSH Agent Forwarding Safely (ProxyJump vs Agent): 2026</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ssh-agent-forwarding-safely-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ssh-agent-forwarding-safely-guide.html</guid>
+      <description>Understand the security risks of SSH Agent Forwarding. Learn why ProxyJump is safer, how socket hijacking works, and how to configure secure bastion access.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up SSH Certificates for Scalable Fleet Access (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ssh-certificates-ca-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ssh-certificates-ca-guide.html</guid>
+      <description>Replace authorized_keys file sprawl with an SSH Certificate Authority (CA). Learn short-lived signed certificates, principals, and visual key vault management.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up SSH Port Knocking with knockd (2026 Security Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-ssh-port-knocking-knockd-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-ssh-port-knocking-knockd-guide.html</guid>
+      <description>Hide OpenSSH port 22 from Shodan and automated port scanners using knockd port knocking. Learn iptables sequences, timeout windows, and visual port auditing.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up TLS 1.3 &amp; HTTP/2 on Nginx (2026 Security Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-tls-1-3-http2-nginx-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-tls-1-3-http2-nginx-guide.html</guid>
+      <description>Configure TLS 1.3, HTTP/2, and modern cipher suites on Nginx web servers. Eliminate legacy TLS protocols, achieve SSL Labs A+, and monitor SSL visually.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Automatic Security Updates on Ubuntu &amp; Debian (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-unattended-upgrades-ubuntu-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-unattended-upgrades-ubuntu-guide.html</guid>
+      <description>Configure unattended-upgrades on Ubuntu and Debian servers. Learn automatic security patching, kernel reboot scheduling, email alerts, and visual server package management.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up a Webhook Server for Linux Deployments (2026 Guide)</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-webhook-server-linux-deployments-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-webhook-server-linux-deployments-guide.html</guid>
+      <description>Automate GitHub and GitLab deployments on Linux using a lightweight Go webhook daemon. Master HMAC SHA-256 secrets, systemd, and zero-downtime updates.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Set Up Zero-Downtime Deployments with Nginx: 2026 Guide</title>
+      <link>https://sshdesktop.com/blog/how-to-setup-zero-downtime-deployments-nginx-guide.html</link>
+      <guid isPermaLink="true">https://sshdesktop.com/blog/how-to-setup-zero-downtime-deployments-nginx-guide.html</guid>
+      <description>Deploy web apps with zero downtime using Nginx upstream switching, Blue-Green deployments, graceful reloads, and visual multi-server orchestration.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

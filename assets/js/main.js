@@ -409,31 +409,31 @@ function initCommandPalette() {
 
   const searchIndex = [
     // 25 Native Apps
-    { title: "macOS Sonoma Cloud Desktop Shell", desc: "Native Linux cloud desktop with dock, windows, and mission control", tag: "App 01", icon: "🖥️", url: "cloud-desktop.html" },
-    { title: "Interactive PTY Terminal (Xterm.js)", desc: "Hardware-accelerated terminal with TrueColor and command chips", tag: "App 02", icon: "💻", url: "terminal.html" },
-    { title: "Dual-Pane SFTP File Manager", desc: "Multi-stream file transfers, permissions, and remote editor", tag: "App 03", icon: "📁", url: "sftp-client.html" },
-    { title: "Monaco Code Editor & Cloud IDE", desc: "VS Code Monaco engine supporting 50+ languages with direct SFTP save", tag: "App 04", icon: "📝", url: "monaco-code-editor.html" },
-    { title: "Docker Container & Compose Hub", desc: "Manage containers, inspect networks, live logs, and spawn exec shells", tag: "App 05", icon: "🐳", url: "docker-web-gui.html" },
-    { title: "Universal Database Studio", desc: "PostgreSQL, MySQL, Redis, MongoDB over automatic SSH tunnels", tag: "App 06", icon: "🗄️", url: "database-gui-ssh-tunnel.html" },
-    { title: "Systemd Services & Daemons Manager", desc: "Start, stop, restart, inspect, and journal tail systemd unit files", tag: "App 07", icon: "⚙️", url: "systemd-gui.html" },
-    { title: "Visual Firewall (UFW & Iptables)", desc: "Rule management with Port 22 anti-lockout safety engine", tag: "App 08", icon: "🛡️", url: "linux-firewall-gui.html" },
-    { title: "System Monitor & Hardware Telemetry", desc: "Real-time CPU meters, RAM breakdown, disk I/O, and network gauges", tag: "App 09", icon: "📊", url: "system-monitor.html" },
-    { title: "Interactive Process Manager (htop)", desc: "Interactive process tree: sort by CPU/RAM, search daemons, kill tasks", tag: "App 10", icon: "⚡", url: "linux-process-manager.html" },
-    { title: "Universal Linux Package Manager", desc: "Unified GUI across APT, DNF, Pacman, Snap, and Flatpak", tag: "App 11", icon: "📦", url: "linux-package-manager.html" },
-    { title: "User & Sudo Accounts Administrator", desc: "Manage Linux users, groups, SSH authorized_keys, and sudoers", tag: "App 12", icon: "👥", url: "linux-user-manager.html" },
-    { title: "Visual Crontab Task Scheduler", desc: "Point-and-click cron schedule builder with syntax validation", tag: "App 13", icon: "⏰", url: "crontab-gui.html" },
-    { title: "Disk & Storage Analyzer", desc: "Interactive treemap of disk utilization, mount points, and inodes", tag: "App 14", icon: "💾", url: "linux-disk-manager.html" },
-    { title: "Network Port & Socket Auditor", desc: "Inspect listening ports, established sockets, and firewall bindings", tag: "App 15", icon: "🔌", url: "network-port-auditor.html" },
-    { title: "Security Audit & Lynis Scanner", desc: "Automated Lynis hardening checks and CIS benchmark auditing", tag: "App 16", icon: "🔒", url: "linux-security-auditor.html" },
-    { title: "Automated Backup & Disaster Recovery", desc: "Rsync snapshots, tar archives, and automated remote cloud backup", tag: "App 17", icon: "🔄", url: "backup-disaster-recovery.html" },
-    { title: "Environment Variables Manager", desc: "Safely edit /etc/environment, systemd environments, and user profiles", tag: "App 18", icon: "🌲", url: "env-variables-manager.html" },
-    { title: "SSL / TLS Certificate Manager", desc: "Let's Encrypt automated renewals, certbot hooks, and cert warnings", tag: "App 19", icon: "📜", url: "ssl-certificate-manager.html" },
-    { title: "Fast Log Analysis & Grep Studio", desc: "Regex grep search across /var/log with live color highlighting", tag: "App 20", icon: "🔍", url: "log-analysis-grep.html" },
-    { title: "Webhook & CI/CD Runner", desc: "Deploy upon git push with verified HMAC signatures and bash hooks", tag: "App 21", icon: "🪝", url: "webhook-server.html" },
-    { title: "REST API & Curl Studio", desc: "Construct HTTP/REST requests directly from the server network loopback", tag: "App 22", icon: "🚀", url: "api-studio.html" },
-    { title: "Reverse Proxy & Nginx Manager", desc: "Configure Nginx server blocks, virtual hosts, and upstream proxies", tag: "App 23", icon: "🔀", url: "reverse-proxy-browser.html" },
-    { title: "Multi-Server Automation Matrix", desc: "Execute commands across dozens of SSH hosts in parallel with broadcast", tag: "App 24", icon: "🌐", url: "multi-server-automation.html" },
-    { title: "Desktop Sticky Notes & Snippet Board", desc: "Persistent scratchpad notes and bash snippet boards on cloud desktop", tag: "App 25", icon: "📌", url: "sticky-notes.html" },
+    { title: "macOS Sonoma Cloud Desktop Shell", desc: "Native Linux cloud desktop with dock, windows, and mission control", tag: "App 01", icon: "🖥️", url: "docs/cloud-desktop.html" },
+    { title: "Interactive PTY Terminal (Xterm.js)", desc: "Hardware-accelerated terminal with TrueColor and command chips", tag: "App 02", icon: "💻", url: "docs/terminal.html" },
+    { title: "Dual-Pane SFTP File Manager", desc: "Multi-stream file transfers, permissions, and remote editor", tag: "App 03", icon: "📁", url: "docs/sftp-file-manager.html" },
+    { title: "Monaco Code Editor & Cloud IDE", desc: "VS Code Monaco engine supporting 50+ languages with direct SFTP save", tag: "App 04", icon: "📝", url: "docs/monaco-code-editor.html" },
+    { title: "Docker Container & Compose Hub", desc: "Manage containers, inspect networks, live logs, and spawn exec shells", tag: "App 05", icon: "🐳", url: "docs/docker-management.html" },
+    { title: "Universal Database Studio", desc: "PostgreSQL, MySQL, Redis, MongoDB over automatic SSH tunnels", tag: "App 06", icon: "🗄️", url: "docs/database-studio.html" },
+    { title: "Systemd Services & Daemons Manager", desc: "Start, stop, restart, inspect, and journal tail systemd unit files", tag: "App 07", icon: "⚙️", url: "docs/systemd-services.html" },
+    { title: "Visual Firewall (UFW & Iptables)", desc: "Rule management with Port 22 anti-lockout safety engine", tag: "App 08", icon: "🛡️", url: "docs/firewall-ufw.html" },
+    { title: "System Monitor & Hardware Telemetry", desc: "Real-time CPU meters, RAM breakdown, disk I/O, and network gauges", tag: "App 09", icon: "📊", url: "docs/hardware-telemetry.html" },
+    { title: "Interactive Process Manager (htop)", desc: "Interactive process tree: sort by CPU/RAM, search daemons, kill tasks", tag: "App 10", icon: "⚡", url: "docs/process-manager.html" },
+    { title: "Universal Linux Package Manager", desc: "Unified GUI across APT, DNF, Pacman, Snap, and Flatpak", tag: "App 11", icon: "📦", url: "docs/package-manager.html" },
+    { title: "User & Sudo Accounts Administrator", desc: "Manage Linux users, groups, SSH authorized_keys, and sudoers", tag: "App 12", icon: "👥", url: "docs/user-sudoers-admin.html" },
+    { title: "Visual Crontab Task Scheduler", desc: "Point-and-click cron schedule builder with syntax validation", tag: "App 13", icon: "⏰", url: "docs/crontab-scheduler.html" },
+    { title: "Disk & Storage Analyzer", desc: "Interactive treemap of disk utilization, mount points, and inodes", tag: "App 14", icon: "💾", url: "docs/disk-smart-manager.html" },
+    { title: "Network Port & Socket Auditor", desc: "Inspect listening ports, established sockets, and firewall bindings", tag: "App 15", icon: "🔌", url: "docs/network-port-auditor.html" },
+    { title: "Security Audit & Lynis Scanner", desc: "Automated Lynis hardening checks and CIS benchmark auditing", tag: "App 16", icon: "🔒", url: "docs/security-audit-lynis.html" },
+    { title: "Automated Backup & Disaster Recovery", desc: "Rsync snapshots, tar archives, and automated remote cloud backup", tag: "App 17", icon: "🔄", url: "docs/backup-disaster-recovery.html" },
+    { title: "Environment Variables Manager", desc: "Safely edit /etc/environment, systemd environments, and user profiles", tag: "App 18", icon: "🌲", url: "docs/env-variables-manager.html" },
+    { title: "SSL / TLS Certificate Manager", desc: "Let's Encrypt automated renewals, certbot hooks, and cert warnings", tag: "App 19", icon: "📜", url: "docs/ssl-certificates.html" },
+    { title: "Fast Log Analysis & Grep Studio", desc: "Regex grep search across /var/log with live color highlighting", tag: "App 20", icon: "🔍", url: "docs/log-analysis-grep.html" },
+    { title: "Webhook & CI/CD Runner", desc: "Deploy upon git push with verified HMAC signatures and bash hooks", tag: "App 21", icon: "🪝", url: "docs/multi-server-snippets.html" },
+    { title: "REST API & Curl Studio", desc: "Construct HTTP/REST requests directly from the server network loopback", tag: "App 22", icon: "🚀", url: "docs/api-studio.html" },
+    { title: "Reverse Proxy & Nginx Manager", desc: "Configure Nginx server blocks, virtual hosts, and upstream proxies", tag: "App 23", icon: "🔀", url: "docs/reverse-proxy-browser.html" },
+    { title: "Multi-Server Automation Matrix", desc: "Execute commands across dozens of SSH hosts in parallel with broadcast", tag: "App 24", icon: "🌐", url: "docs/multi-server-snippets.html" },
+    { title: "Desktop Sticky Notes & Snippet Board", desc: "Persistent scratchpad notes and bash snippet boards on cloud desktop", tag: "App 25", icon: "📌", url: "docs/sticky-notes.html" },
     // Downloads
     { title: "Download for Windows 11 / 10", desc: "Installer (.exe / MSI) with native OpenSSH integration and PuTTY migration", tag: "Download", icon: "🪟", url: "download-windows.html" },
     { title: "Download for macOS (Universal)", desc: "Native macOS app (.dmg) for Apple Silicon (M1/M2/M3/M4) and Intel", tag: "Download", icon: "🍏", url: "download-mac.html" },
@@ -443,7 +443,7 @@ function initCommandPalette() {
     { title: "Download Center", desc: "All platforms, checksums, GPG signatures, and release notes", tag: "Download", icon: "📥", url: "download.html" },
     // Core Pages & Guides
     { title: "25 Built-in Apps & Feature Suite", desc: "Complete encyclopedia of all 25 SSH Desktop server management apps", tag: "Suite", icon: "🧭", url: "apps.html" },
-    { title: "Features & Architecture", desc: "Zero-latency pipeline, client-side rendering, and security overview", tag: "Guide", icon: "✨", url: "features.html" },
+    { title: "Features & Architecture", desc: "Zero-latency pipeline, client-side rendering, and security overview", tag: "Guide", icon: "✨", url: "apps.html" },
     { title: "Documentation Hub", desc: "Getting started, SSH keys, ProxyJump, tunneling, and troubleshooting", tag: "Docs", icon: "📚", url: "docs/" },
     { title: "Pricing & Community Edition", desc: "100% Free Apache 2.0 Core vs SSH Desktop Pro & Team features", tag: "Pricing", icon: "🏷️", url: "pricing.html" },
     { title: "PuTTY Alternative", desc: "Why modern engineers are replacing legacy PuTTY with SSH Desktop", tag: "Comparison", icon: "🔄", url: "alternatives/putty-alternative.html" },
@@ -760,7 +760,7 @@ function initSonomaAppSlider() {
       tag: "Desktop Shell",
       icon: "🖥️",
       color: "#0071e3",
-      url: "cloud-desktop.html",
+      url: "docs/cloud-desktop.html",
       img: "assets/images/screenshots/screenshot-sonoma.webp",
       desc: "Turn any headless Linux server into a fluid, visual macOS Sonoma workspace with Mission Control, Dock, and 0% extra server RAM."
     },
@@ -770,7 +770,7 @@ function initSonomaAppSlider() {
       tag: "PTY Terminal",
       icon: "💻",
       color: "#30d158",
-      url: "terminal.html",
+      url: "docs/terminal.html",
       img: "assets/images/screenshots/screenshot-terminal.webp",
       desc: "Hardware-accelerated pseudo-terminal with 24-bit TrueColor, horizontal/vertical split panes, command chips, and low latency."
     },
@@ -780,7 +780,7 @@ function initSonomaAppSlider() {
       tag: "File Transfer",
       icon: "📁",
       color: "#0284c7",
-      url: "sftp-client.html",
+      url: "docs/sftp-file-manager.html",
       img: "assets/images/screenshots/screenshot-sftp.webp",
       desc: "Parallel multi-stream SFTP file manager with drag-and-drop transfers, remote chmod permissions, and inline code editing."
     },
@@ -790,7 +790,7 @@ function initSonomaAppSlider() {
       tag: "Code Editor",
       icon: "📝",
       color: "#ff9500",
-      url: "monaco-code-editor.html",
+      url: "docs/monaco-code-editor.html",
       img: "assets/images/screenshots/screenshot-monaco.webp",
       desc: "Full VS Code Monaco editor engine supporting 50+ programming languages with syntax highlighting, tabs, and direct SFTP save."
     },
@@ -800,7 +800,7 @@ function initSonomaAppSlider() {
       tag: "Containers",
       icon: "🐳",
       color: "#00c7be",
-      url: "docker-web-gui.html",
+      url: "docs/docker-management.html",
       img: "assets/images/screenshots/screenshot-docker.webp",
       desc: "Manage container lifecycles, stream live ANSI logs, inspect bridge networks, and spawn exec shells with zero daemon ports."
     },
@@ -810,7 +810,7 @@ function initSonomaAppSlider() {
       tag: "Databases",
       icon: "🗄️",
       color: "#af52de",
-      url: "database-gui-ssh-tunnel.html",
+      url: "docs/database-studio.html",
       img: "assets/images/screenshots/screenshot-database.webp",
       desc: "Connect to PostgreSQL, MySQL, Redis, SQLite, and MongoDB over automatic zero-config encrypted SSH tunnels."
     },
@@ -820,7 +820,7 @@ function initSonomaAppSlider() {
       tag: "System Daemons",
       icon: "⚙️",
       color: "#64748b",
-      url: "systemd-gui.html",
+      url: "docs/systemd-services.html",
       img: "assets/images/screenshots/screenshot-systemd.webp",
       desc: "Start, stop, restart, inspect, and journal tail systemd unit files and background daemons with live status pills."
     },
@@ -830,7 +830,7 @@ function initSonomaAppSlider() {
       tag: "Security & Firewall",
       icon: "🛡️",
       color: "#ff3b30",
-      url: "linux-firewall-gui.html",
+      url: "docs/firewall-ufw.html",
       img: "assets/images/screenshots/screenshot-firewall.webp",
       desc: "Point-and-click firewall rules management with built-in Port 22 anti-lockout safety engine and instant rate-limiting."
     },
@@ -840,7 +840,7 @@ function initSonomaAppSlider() {
       tag: "Hardware Telemetry",
       icon: "📊",
       color: "#34c759",
-      url: "system-monitor.html",
+      url: "docs/hardware-telemetry.html",
       img: "assets/images/screenshots/screenshot-system-monitor.webp",
       desc: "Real-time CPU core meters, RAM breakdown, disk I/O throughput, load averages, and live network bandwidth gauges."
     },
@@ -850,7 +850,7 @@ function initSonomaAppSlider() {
       tag: "Processes",
       icon: "⚡",
       color: "#ffcc00",
-      url: "linux-process-manager.html",
+      url: "docs/process-manager.html",
       img: "assets/images/screenshots/screenshot-process-manager.webp",
       desc: "Interactive process tree explorer: sort by CPU/RAM, search daemons, renice priority, and terminate rogue tasks."
     },
@@ -860,7 +860,7 @@ function initSonomaAppSlider() {
       tag: "Packages",
       icon: "📦",
       color: "#5856d6",
-      url: "linux-package-manager.html",
+      url: "docs/package-manager.html",
       img: "assets/images/screenshots/screenshot-package-manager.webp",
       desc: "Unified GUI package manager across APT (Ubuntu/Debian), DNF (Fedora/RHEL), Pacman (Arch), Snap, and Flatpak."
     },
@@ -870,7 +870,7 @@ function initSonomaAppSlider() {
       tag: "User Accounts",
       icon: "👥",
       color: "#bf5af2",
-      url: "linux-user-manager.html",
+      url: "docs/user-sudoers-admin.html",
       img: "assets/images/screenshots/screenshot-user-manager.webp",
       desc: "Linux user accounts management, sudoer privilege delegation, group membership audits, and authorized SSH key provisioning."
     },
@@ -880,7 +880,7 @@ function initSonomaAppSlider() {
       tag: "Network Auditor",
       icon: "🔍",
       color: "#5ac8fa",
-      url: "network-port-auditor.html",
+      url: "docs/network-port-auditor.html",
       img: "assets/images/screenshots/screenshot-network-auditor.webp",
       desc: "Live socket listener auditing: inspect all listening TCP/UDP ports, identifying bound addresses, processes, and PIDs."
     },
@@ -890,7 +890,7 @@ function initSonomaAppSlider() {
       tag: "Storage & Disks",
       icon: "💾",
       color: "#475569",
-      url: "linux-disk-manager.html",
+      url: "docs/disk-smart-manager.html",
       img: "assets/images/screenshots/screenshot-disk-manager.webp",
       desc: "Storage visualizer: filesystem mount points, df -h breakdown, inode usage health, and drive health indicators."
     },
@@ -900,7 +900,7 @@ function initSonomaAppSlider() {
       tag: "Cron Automation",
       icon: "⏱️",
       color: "#ff9500",
-      url: "crontab-gui.html",
+      url: "docs/crontab-scheduler.html",
       img: "assets/images/screenshots/screenshot-crontab.webp",
       desc: "Visual cron schedule builder: human-readable interval generator, syntax validation, and automated execution logging."
     },
@@ -910,7 +910,7 @@ function initSonomaAppSlider() {
       tag: "Log Analysis",
       icon: "📜",
       color: "#0071e3",
-      url: "log-analysis-grep.html",
+      url: "docs/log-analysis-grep.html",
       img: "assets/images/screenshots/screenshot-log-analysis.webp",
       desc: "Multi-stream log tailing and regex filtering across /var/log/syslog, auth.log, Nginx access logs, and systemd journalctl."
     },
@@ -920,7 +920,7 @@ function initSonomaAppSlider() {
       tag: "Secrets & Config",
       icon: "🔑",
       color: "#10b981",
-      url: "env-variables-manager.html",
+      url: "docs/env-variables-manager.html",
       img: "assets/images/screenshots/screenshot-env-manager.webp",
       desc: "Manage /etc/environment, systemd global env, and app .env files with masked secret protection and automatic backups."
     },
@@ -930,7 +930,7 @@ function initSonomaAppSlider() {
       tag: "API Testing",
       icon: "🌐",
       color: "#06b6d4",
-      url: "api-studio.html",
+      url: "docs/api-studio.html",
       img: "assets/images/screenshots/screenshot-api-studio.webp",
       desc: "Tunneled Postman alternative: test internal microservices and localhost:3000 APIs securely over encrypted SSH tunnels."
     },
@@ -940,7 +940,7 @@ function initSonomaAppSlider() {
       tag: "Security CIS",
       icon: "🔒",
       color: "#ef4444",
-      url: "linux-security-auditor.html",
+      url: "docs/security-audit-lynis.html",
       img: "assets/images/screenshots/screenshot-security-auditor.webp",
       desc: "Automated security posture scan: CIS Linux benchmarks, SSH root lockdown audits, and CVE vulnerability identification."
     },
@@ -950,7 +950,7 @@ function initSonomaAppSlider() {
       tag: "SSH Tunnels",
       icon: "🔀",
       color: "#8b5cf6",
-      url: "ssh-port-forwarding.html",
+      url: "docs/ssh-tunneling.html",
       img: "assets/images/screenshots/screenshot-tunnels.webp",
       desc: "Visual tunnel manager: configure Local (-L), Remote Reverse (-R), and Dynamic SOCKS5 (-D) proxies with automatic health checks."
     },
@@ -960,7 +960,7 @@ function initSonomaAppSlider() {
       tag: "Reverse Proxy",
       icon: "🧭",
       color: "#0284c7",
-      url: "reverse-proxy-browser.html",
+      url: "docs/reverse-proxy-browser.html",
       img: "assets/images/screenshots/screenshot-reverse-proxy.webp",
       desc: "Embedded client browser for previewing local development servers, Nginx virtual hosts, and tunneled web dashboards."
     },
@@ -970,7 +970,7 @@ function initSonomaAppSlider() {
       tag: "Productivity",
       icon: "📌",
       color: "#f59e0b",
-      url: "sticky-notes.html",
+      url: "docs/sticky-notes.html",
       img: "assets/images/screenshots/screenshot-sticky-notes.webp",
       desc: "Persistent scratchpad notes and bash snippet boards pinned directly to your virtual macOS cloud desktop."
     },
@@ -980,7 +980,7 @@ function initSonomaAppSlider() {
       tag: "SSL / Certbot",
       icon: "🔐",
       color: "#10b981",
-      url: "ssl-certificate-manager.html",
+      url: "docs/ssl-certificates.html",
       img: "assets/images/screenshots/screenshot-ssl-manager.webp",
       desc: "Automated Let's Encrypt HTTPS provisioning, certificate expiration countdowns, and automated web server renewal hooks."
     },
@@ -990,7 +990,7 @@ function initSonomaAppSlider() {
       tag: "Server Backups",
       icon: "💿",
       color: "#06b6d4",
-      url: "backup-disaster-recovery.html",
+      url: "docs/backup-disaster-recovery.html",
       img: "assets/images/screenshots/screenshot-backup.webp",
       desc: "Automated server snapshot engine: scheduled tar/rsync backups, remote S3 replication, and point-in-time restoration."
     },
@@ -1000,7 +1000,7 @@ function initSonomaAppSlider() {
       tag: "Fleet Automation",
       icon: "🚀",
       color: "#f97316",
-      url: "multi-server-automation.html",
+      url: "docs/multi-server-snippets.html",
       img: "assets/images/screenshots/screenshot-multi-server.webp",
       desc: "Broadcast bash tasks, playbook executions, and security updates across 100+ Linux servers simultaneously."
     }
