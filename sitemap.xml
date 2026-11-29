@@ -53,16 +53,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/cloud-desktop.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>macOS Sonoma Cloud Desktop Shell for Headless Linux Servers | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/download.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -73,16 +63,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/features.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>SSH Desktop Features - Multi-Tab Terminal, SFTP, Port Forwarding &amp; Key Vault</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/pricing.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -90,26 +70,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>Pricing &amp;amp; Licensing - 100% Free &amp;amp; Open Source | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/sftp-client.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Modern SFTP &amp; SCP Client GUI for Windows, Mac &amp; Linux | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/terminal.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Interactive PTY Terminal with Xterm.js &amp;amp; GPU Acceleration | SSH Desktop</image:title>
     </image:image>
   </url>
   <url>
@@ -753,16 +713,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/api-studio.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Integrated API Studio &amp;amp; REST Client GUI (Postman Alternative over SSH) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/aws-ec2-ssh-client.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -770,16 +720,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>AWS EC2 SSH Client &amp;amp; Linux VPS GUI | Connect with .pem &amp;amp; Bastion | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/backup-disaster-recovery.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Backup &amp;amp; Disaster Recovery Orchestrator GUI (Rsync, Restic) | SSH Desktop</image:title>
     </image:image>
   </url>
   <url>
@@ -1623,26 +1563,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/crontab-gui.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Visual Crontab &amp;amp; Scheduled Tasks Manager GUI | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/database-gui-ssh-tunnel.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Database GUI with Automatic SSH Tunnel (PostgreSQL, MySQL, Redis, MongoDB) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/devops.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1650,16 +1570,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>DevOps &amp;amp; SRE Server Management Suite | Incident Response &amp;amp; Automation GUI | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/docker-web-gui.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Docker Web GUI &amp;amp; Remote Container Management Interface | SSH Desktop</image:title>
     </image:image>
   </url>
   <url>
@@ -1713,16 +1623,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/env-variables-manager.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Environment Variables Manager GUI (.env &amp;amp; /etc/environment) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/installation.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1740,106 +1640,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>Linux Server Administration &amp;amp; SSH Troubleshooting Knowledge Base | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/linux-disk-manager.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Disk Manager, S.M.A.R.T. Health &amp;amp; Storage GUI | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/linux-firewall-gui.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Visual UFW &amp;amp; Iptables Firewall Manager for Ubuntu &amp;amp; Linux | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/linux-package-manager.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Package Manager GUI (APT, DNF, Pacman, APK) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/linux-process-manager.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Process Manager &amp;amp; Task Manager GUI (htop Alternative) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/linux-security-auditor.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Security Auditor &amp;amp; Server Hardening Inspector GUI | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/linux-user-manager.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux User &amp;amp; Group Accounts Manager GUI (Sudoers Admin) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/log-analysis-grep.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Log Analysis &amp;amp; Grep Studio GUI (journalctl &amp;amp; /var/log) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/monaco-code-editor.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Remote Code Editor over SSH (VS Code Monaco Engine) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/multi-server-automation.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Multi-Server Automation &amp;amp; Broadcast SSH Snippets GUI | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/network-port-auditor.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Network &amp;amp; Listening Port Auditor GUI (ss, netstat) | SSH Desktop</image:title>
     </image:image>
   </url>
   <url>
@@ -1873,16 +1673,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/reverse-proxy-browser.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Embedded Web Browser &amp;amp; Reverse Proxy GUI (View Localhost over SSH) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/security.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1903,16 +1693,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/ssh-port-forwarding.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Visual SSH Port Forwarding &amp; Tunnel Manager (Local, Remote, SOCKS5) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/ssh-remote-desktop.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1920,46 +1700,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>SSH Remote Desktop | Linux GUI &amp;amp; Cloud Desktop View over Pure SSH | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/ssl-certificate-manager.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>SSL/TLS Certificate Manager GUI (Let's Encrypt &amp;amp; Certbot) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/sticky-notes.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Desktop Sticky Notes &amp;amp; Sysadmin Scratchpad (Server Synced) | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/system-monitor.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Real-Time Linux System Monitor &amp;amp; Hardware Telemetry GUI | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/systemd-gui.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Linux Systemd GUI &amp;amp; Visual Service Manager (systemctl &amp;amp; journalctl) | SSH Desktop</image:title>
     </image:image>
   </url>
   <url>
@@ -1980,16 +1720,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>Web SSH Client &amp;amp; In-Browser Linux Terminal | Self-Hosted Cloud Desktop | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/webhook-server.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Webhook &amp;amp; CI/CD Automated Deployment Server | SSH Desktop</image:title>
     </image:image>
   </url>
   <url>

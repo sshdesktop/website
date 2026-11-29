@@ -21,7 +21,6 @@ Allow: /docs/
 Allow: /blog/
 Allow: /alternatives/
 Allow: /apps.html
-Allow: /features.html
 Allow: /download.html
 Allow: /pricing.html
 Allow: /changelog.html
