@@ -1,5 +1,8 @@
 # Production HTTP 301 Redirect Rules for SSH Desktop (Cloudflare Pages / Netlify)
 
+# API Rewrite Rules
+/api/version                    /api/version.json               200
+
 # Core Portal & Legacy Redirects
 /docs.html                      /docs/                          301
 /docs                           /docs/                          301

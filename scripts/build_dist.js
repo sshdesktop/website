@@ -79,6 +79,12 @@ fs.mkdirSync(DIST_DIR, { recursive: true });
 console.log('-> Copying optimized assets...');
 copyDirRecursive(path.join(ROOT_DIR, 'assets'), path.join(DIST_DIR, 'assets'));
 
+// Copy api directory if present
+if (fs.existsSync(path.join(ROOT_DIR, 'api'))) {
+  console.log('-> Copying api endpoints...');
+  copyDirRecursive(path.join(ROOT_DIR, 'api'), path.join(DIST_DIR, 'api'));
+}
+
 // Process all HTML files
 const htmlFiles = getAllHtmlFiles(ROOT_DIR);
 let originalBytes = 0;
@@ -103,9 +109,12 @@ for (const { fullPath, relPath } of htmlFiles) {
 const metaFiles = [
   'robots.txt',
   'sitemap.xml',
+  'feed.xml',
+  'ai.txt',
   'llms.txt',
   '_headers',
   '_redirects',
+  'nginx-production.conf',
   'site.webmanifest',
   'favicon.ico',
   'security.txt',
@@ -117,6 +126,13 @@ for (const file of metaFiles) {
   if (fs.existsSync(src)) {
     fs.copyFileSync(src, path.join(DIST_DIR, file));
   }
+}
+
+// Copy blog/feed.xml if exists
+if (fs.existsSync(path.join(ROOT_DIR, 'blog', 'feed.xml'))) {
+  const blogDist = path.join(DIST_DIR, 'blog');
+  if (!fs.existsSync(blogDist)) fs.mkdirSync(blogDist, { recursive: true });
+  fs.copyFileSync(path.join(ROOT_DIR, 'blog', 'feed.xml'), path.join(blogDist, 'feed.xml'));
 }
 
 const savedKB = ((originalBytes - minifiedBytes) / 1024).toFixed(1);
