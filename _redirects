@@ -12,8 +12,8 @@
 /tutorial.html                  /tutorials.html                 301
 /tutorial                       /tutorials.html                 301
 /tutorials                      /tutorials.html                 301
-/linux-disk-space-manager.html  /linux-disk-manager.html        301
-/linux-disk-space-manager       /linux-disk-manager.html        301
+/linux-disk-space-manager.html  /docs/disk-smart-manager.html   301
+/linux-disk-space-manager       /docs/disk-smart-manager.html   301
 
 # Documentation Deep-link 301 Redirects
 /docs/tutorial.html             /docs/tutorials.html            301
@@ -103,61 +103,33 @@
 
 # Root Canonical Extensionless URL 301 Redirects
 /about                              /about.html 301
-/api-studio                         /api-studio.html 301
 /apps                               /apps.html 301
 /aws-ec2-ssh-client                 /aws-ec2-ssh-client.html 301
-/backup-disaster-recovery           /backup-disaster-recovery.html 301
 /changelog                          /changelog.html 301
 /cheat-sheet                        /cheat-sheet.html 301
-/cloud-desktop                      /cloud-desktop.html 301
 /cloud                              /cloud.html 301
 /contact                            /contact.html 301
-/crontab-gui                        /crontab-gui.html 301
-/database-gui-ssh-tunnel            /database-gui-ssh-tunnel.html 301
 /devops                             /devops.html 301
-/docker-web-gui                     /docker-web-gui.html 301
 /download-linux-cli                 /download-linux-cli.html 301
 /download-linux-desktop             /download-linux-desktop.html 301
 /download-mac                       /download-mac.html 301
 /download-windows                   /download-windows.html 301
 /download                           /download.html 301
 /enterprise                         /enterprise.html 301
-/env-variables-manager              /env-variables-manager.html 301
 /faq                                /faq.html 301
-/features                           /features.html 301
 /installation                       /installation.html 301
 /knowledge-base                     /knowledge-base.html 301
-/linux-disk-manager                 /linux-disk-manager.html 301
-/linux-firewall-gui                 /linux-firewall-gui.html 301
-/linux-package-manager              /linux-package-manager.html 301
-/linux-process-manager              /linux-process-manager.html 301
-/linux-security-auditor             /linux-security-auditor.html 301
-/linux-user-manager                 /linux-user-manager.html 301
-/log-analysis-grep                  /log-analysis-grep.html 301
-/monaco-code-editor                 /monaco-code-editor.html 301
-/multi-server-automation            /multi-server-automation.html 301
-/network-port-auditor               /network-port-auditor.html 301
 /pricing                            /pricing.html 301
 /privacy                            /privacy.html 301
 /quickstart                         /quickstart.html 301
 /raspberry-pi-ssh-remote-desktop    /raspberry-pi-ssh-remote-desktop.html 301
 /rdp-over-ssh                       /rdp-over-ssh.html 301
-/reverse-proxy-browser              /reverse-proxy-browser.html 301
 /search-queries                     /search-queries.html 301
 /security                           /security.html 301
-/sftp-client                        /sftp-client.html 301
 /ssh-client-windows-11              /ssh-client-windows-11.html 301
-/ssh-port-forwarding                /ssh-port-forwarding.html 301
 /ssh-remote-desktop                 /ssh-remote-desktop.html 301
-/ssl-certificate-manager            /ssl-certificate-manager.html 301
-/sticky-notes                       /sticky-notes.html 301
-/system-monitor                     /system-monitor.html 301
-/systemd-gui                        /systemd-gui.html 301
-/terminal                           /terminal.html 301
 /terms                              /terms.html 301
-/tutorials                          /tutorials.html 301
 /web-ssh-client                     /web-ssh-client.html 301
-/webhook-server                     /webhook-server.html 301
 
 # 301 Redirects for Deleted Features & App Pages to /docs/ & /apps.html
 /cloud-desktop.html                 /docs/cloud-desktop.html 301
