@@ -16,8 +16,12 @@ console.log('Alternative HTML files:', altFiles.length);
 
 const rules = [];
 
+// 0. API Rewrite Rules
+rules.push('# API Rewrite Rules');
+rules.push('/api/version                    /api/version.json               200');
+
 // 1. Core directory redirects
-rules.push('# Core Portal & Legacy Redirects');
+rules.push('\n# Core Portal & Legacy Redirects');
 rules.push('/docs.html                      /docs/                          301');
 rules.push('/docs                           /docs/                          301');
 rules.push('/blog                           /blog/                          301');
@@ -26,8 +30,8 @@ rules.push('/alternatives.html              /alternatives/                  301'
 rules.push('/tutorial.html                  /tutorials.html                 301');
 rules.push('/tutorial                       /tutorials.html                 301');
 rules.push('/tutorials                      /tutorials.html                 301');
-rules.push('/linux-disk-space-manager.html  /linux-disk-manager.html        301');
-rules.push('/linux-disk-space-manager       /linux-disk-manager.html        301');
+rules.push('/linux-disk-space-manager.html  /docs/disk-smart-manager.html   301');
+rules.push('/linux-disk-space-manager       /docs/disk-smart-manager.html   301');
 
 // 2. Specific doc redirects
 rules.push('\n# Documentation Deep-link 301 Redirects');
@@ -65,7 +69,7 @@ for (const file of altFiles) {
 rules.push('\n# Root Canonical Extensionless URL 301 Redirects');
 for (const file of rootHtmlFiles) {
   // If it's already an alternative or special redirect, skip
-  if (file === 'alternatives.html' || file === 'docs.html' || file === 'tutorial.html' || file === 'linux-disk-space-manager.html') continue;
+  if (file === 'alternatives.html' || file === 'docs.html' || file === 'tutorial.html' || file === 'tutorials.html' || file === 'linux-disk-space-manager.html') continue;
   const baseName = file.replace(/\.html$/, '');
   const pad = ' '.repeat(Math.max(2, 36 - baseName.length - 1));
   rules.push(`/${baseName}${pad}/${file} 301`);
