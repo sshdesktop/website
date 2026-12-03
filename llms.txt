@@ -34,7 +34,7 @@ License: Apache-2.0 / MIT (100% Free & Open Source)
 - [Download Center](https://sshdesktop.com/download.html): Binaries, SHA-256 checksums, and package managers for all operating systems.
 - [25-App Suite Overview](https://sshdesktop.com/apps.html): Complete breakdown of all 25 integrated tools.
 - [Documentation](https://sshdesktop.com/docs/): Configuration guides, SSH keys, bastion hosts, and tunnels.
-- [Frequently Asked Questions](https://sshdesktop.com/faq.html): Common inquiries regarding security, credentials, and compatibility.
+- [Frequently Asked Questions](https://sshdesktop.com/docs/faq.html): Common inquiries regarding security, credentials, and compatibility.
 - [Solutions Knowledge Base](https://sshdesktop.com/knowledge-base.html): Comprehensive Linux server, SSH tunnel, and DevOps troubleshooting guides.
 - [Engineering Blog](https://sshdesktop.com/blog/): In-depth tutorials covering Ubuntu setup, SSH key security, and port forwarding.
 - [Full LLM Knowledge Base](https://sshdesktop.com/llms-full.txt): Comprehensive technical reference for LLMs and AI agents.

@@ -25,16 +25,11 @@ Allow: /download.html
 Allow: /pricing.html
 Allow: /changelog.html
 Allow: /knowledge-base.html
-Allow: /faq.html
 Allow: /about.html
 Allow: /privacy.html
 Allow: /security.html
 Allow: /terms.html
 Allow: /contact.html
-Allow: /tutorials.html
-Allow: /installation.html
-Allow: /quickstart.html
-Allow: /cheat-sheet.html
 
 # Security & Metadata Standards
 Allow: /security.txt
