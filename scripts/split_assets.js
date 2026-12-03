@@ -32,6 +32,9 @@ function minifyJS(js) {
 
 console.log('--- Step 1: Code-Splitting JavaScript ---');
 const mainJs = fs.readFileSync(path.join(JS_DIR, 'main.js'), 'utf8');
+const minMainJs = minifyJS(mainJs);
+fs.writeFileSync(path.join(JS_DIR, 'main.min.js'), minMainJs, 'utf8');
+console.log(`  -> assets/js/main.min.js: ${(Buffer.byteLength(minMainJs) / 1024).toFixed(1)} KB`);
 
 // 1. Core JS (Mobile menu, OS detection, copy buttons, announcement, back to top, FAQ)
 const coreJs = `/**

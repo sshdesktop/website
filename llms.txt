@@ -33,10 +33,9 @@ License: Apache-2.0 / MIT (100% Free & Open Source)
 
 - [Download Center](https://sshdesktop.com/download.html): Binaries, SHA-256 checksums, and package managers for all operating systems.
 - [25-App Suite Overview](https://sshdesktop.com/apps.html): Complete breakdown of all 25 integrated tools.
-- [Technical Features](https://sshdesktop.com/features.html): Security, performance, and architecture details.
 - [Documentation](https://sshdesktop.com/docs/): Configuration guides, SSH keys, bastion hosts, and tunnels.
 - [Frequently Asked Questions](https://sshdesktop.com/faq.html): Common inquiries regarding security, credentials, and compatibility.
-- [Solutions Knowledge Base](https://sshdesktop.com/search-queries.html): Comprehensive Linux server, SSH tunnel, and DevOps troubleshooting guides.
+- [Solutions Knowledge Base](https://sshdesktop.com/knowledge-base.html): Comprehensive Linux server, SSH tunnel, and DevOps troubleshooting guides.
 - [Engineering Blog](https://sshdesktop.com/blog/): In-depth tutorials covering Ubuntu setup, SSH key security, and port forwarding.
 - [Full LLM Knowledge Base](https://sshdesktop.com/llms-full.txt): Comprehensive technical reference for LLMs and AI agents.
 
@@ -54,31 +53,31 @@ License: Apache-2.0 / MIT (100% Free & Open Source)
 
 ## 25 Integrated Applications
 
-- [App 01: macOS Sonoma Cloud Desktop](https://sshdesktop.com/cloud-desktop.html): Client-side desktop shell with Mission Control.
-- [App 02: Hardware PTY Terminal](https://sshdesktop.com/terminal.html): GPU-accelerated terminal with tabs and split panes.
-- [App 03: Dual-Pane SFTP Manager](https://sshdesktop.com/sftp-client.html): Dual-pane file transfers, permissions, and archives.
-- [App 04: Monaco Code Editor](https://sshdesktop.com/monaco-code-editor.html): VS Code-grade remote editor with syntax highlighting.
-- [App 05: Docker Hub & Compose](https://sshdesktop.com/docker-web-gui.html): Container metrics, restart controls, and live log streaming.
-- [App 06: Database Studio](https://sshdesktop.com/database-gui-ssh-tunnel.html): 12+ SQL & NoSQL engines via SSH tunnels.
-- [App 07: Systemd Services Manager](https://sshdesktop.com/systemd-gui.html): Start, stop, enable services and view unit logs.
-- [App 08: Visual Firewall (UFW)](https://sshdesktop.com/linux-firewall-gui.html): UFW, Iptables, and Nftables rule builder.
-- [App 09: System Telemetry Monitor](https://sshdesktop.com/system-monitor.html): Real-time CPU, RAM, disk I/O, and load metrics.
-- [App 10: Process Manager](https://sshdesktop.com/linux-process-manager.html): Htop-style interactive process tree and kill tool.
-- [App 11: Package Manager](https://sshdesktop.com/linux-package-manager.html): Apt, Dnf, Pacman, and Snap visual manager.
-- [App 12: User & Group Manager](https://sshdesktop.com/linux-user-manager.html): Sudoers, user accounts, and SSH key authorized_keys.
-- [App 13: Network Port Auditor](https://sshdesktop.com/network-port-auditor.html): Active listening sockets and open port scanner.
-- [App 14: Disk & Storage Manager](https://sshdesktop.com/linux-disk-manager.html): Mount points, SMART diagnostics, and storage analyzer.
-- [App 15: Visual Crontab Editor](https://sshdesktop.com/crontab-gui.html): Visual cron schedule builder with syntax validation.
-- [App 16: Log Analysis & Grep](https://sshdesktop.com/log-analysis-grep.html): Multi-stream journalctl and syslog aggregator.
-- [App 17: Environment Variables Vault](https://sshdesktop.com/env-variables-manager.html): Server-wide and session env vars manager.
-- [App 18: REST & GraphQL API Studio](https://sshdesktop.com/api-studio.html): Test local API endpoints directly over SSH.
-- [App 19: Security Auditor & Hardener](https://sshdesktop.com/linux-security-auditor.html): CIS benchmarks, Lynis checks, and SSH audit.
-- [App 20: SSH Port Forwarding Canvas](https://sshdesktop.com/ssh-port-forwarding.html): Visual diagram for Local, Remote, and SOCKS5 tunnels.
-- [App 21: Embedded Browser & Proxy](https://sshdesktop.com/reverse-proxy-browser.html): Test web servers and reverse proxies locally.
-- [App 22: Desktop Sticky Notes](https://sshdesktop.com/sticky-notes.html): Server-specific notes and scratchpad.
-- [App 23: SSL/TLS Certificate Manager](https://sshdesktop.com/ssl-certificate-manager.html): Certbot Let's Encrypt renewal GUI.
-- [App 24: Backup & Disaster Recovery](https://sshdesktop.com/backup-disaster-recovery.html): Automated Restic / Rclone server backups.
-- [App 25: Multi-Server Automation](https://sshdesktop.com/multi-server-automation.html): Parallel keystroke broadcasting across servers.
+- [App 01: macOS Sonoma Cloud Desktop](https://sshdesktop.com/docs/cloud-desktop.html): Client-side desktop shell with Mission Control.
+- [App 02: Hardware PTY Terminal](https://sshdesktop.com/docs/terminal.html): GPU-accelerated terminal with tabs and split panes.
+- [App 03: Dual-Pane SFTP Manager](https://sshdesktop.com/docs/sftp-file-manager.html): Dual-pane file transfers, permissions, and archives.
+- [App 04: Monaco Code Editor](https://sshdesktop.com/docs/monaco-code-editor.html): VS Code-grade remote editor with syntax highlighting.
+- [App 05: Docker Hub & Compose](https://sshdesktop.com/docs/docker-management.html): Container metrics, restart controls, and live log streaming.
+- [App 06: Database Studio](https://sshdesktop.com/docs/database-studio.html): 12+ SQL & NoSQL engines via SSH tunnels.
+- [App 07: Systemd Services Manager](https://sshdesktop.com/docs/systemd-services.html): Start, stop, enable services and view unit logs.
+- [App 08: Visual Firewall (UFW)](https://sshdesktop.com/docs/firewall-ufw.html): UFW, Iptables, and Nftables rule builder.
+- [App 09: System Telemetry Monitor](https://sshdesktop.com/docs/hardware-telemetry.html): Real-time CPU, RAM, disk I/O, and load metrics.
+- [App 10: Process Manager](https://sshdesktop.com/docs/process-manager.html): Htop-style interactive process tree and kill tool.
+- [App 11: Package Manager](https://sshdesktop.com/docs/package-manager.html): Apt, Dnf, Pacman, and Snap visual manager.
+- [App 12: User & Group Manager](https://sshdesktop.com/docs/user-sudoers-admin.html): Sudoers, user accounts, and SSH key authorized_keys.
+- [App 13: Network Port Auditor](https://sshdesktop.com/docs/network-port-auditor.html): Active listening sockets and open port scanner.
+- [App 14: Disk & Storage Manager](https://sshdesktop.com/docs/disk-smart-manager.html): Mount points, SMART diagnostics, and storage analyzer.
+- [App 15: Visual Crontab Editor](https://sshdesktop.com/docs/crontab-scheduler.html): Visual cron schedule builder with syntax validation.
+- [App 16: Log Analysis & Grep](https://sshdesktop.com/docs/log-analysis-grep.html): Multi-stream journalctl and syslog aggregator.
+- [App 17: Environment Variables Vault](https://sshdesktop.com/docs/env-variables-manager.html): Server-wide and session env vars manager.
+- [App 18: REST & GraphQL API Studio](https://sshdesktop.com/docs/api-studio.html): Test local API endpoints directly over SSH.
+- [App 19: Security Auditor & Hardener](https://sshdesktop.com/docs/security-audit-lynis.html): CIS benchmarks, Lynis checks, and SSH audit.
+- [App 20: SSH Port Forwarding Canvas](https://sshdesktop.com/docs/ssh-tunneling.html): Visual diagram for Local, Remote, and SOCKS5 tunnels.
+- [App 21: Embedded Browser & Proxy](https://sshdesktop.com/docs/reverse-proxy-browser.html): Test web servers and reverse proxies locally.
+- [App 22: Desktop Sticky Notes](https://sshdesktop.com/docs/sticky-notes.html): Server-specific notes and scratchpad.
+- [App 23: SSL/TLS Certificate Manager](https://sshdesktop.com/docs/ssl-certificates.html): Certbot Let's Encrypt renewal GUI.
+- [App 24: Backup & Disaster Recovery](https://sshdesktop.com/docs/backup-disaster-recovery.html): Automated Restic / Rclone server backups.
+- [App 25: Multi-Server Automation](https://sshdesktop.com/docs/multi-server-snippets.html): Parallel keystroke broadcasting across servers.
 
 ## Competitor Alternatives & Comparisons
 

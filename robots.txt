@@ -36,8 +36,6 @@ Allow: /installation.html
 Allow: /quickstart.html
 Allow: /cheat-sheet.html
 
-Disallow: /search-queries.html
-
 # Security & Metadata Standards
 Allow: /security.txt
 Allow: /.well-known/security.txt
