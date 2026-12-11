@@ -1,6 +1,6 @@
 {
   "name": "sshdesktop-website",
-  "version": "2.4.2",
+  "version": "1.0.0",
   "description": "Official website for SSH Desktop - Free GUI SSH Client & Linux Remote Desktop",
   "scripts": {
     "build": "node scripts/build.js",

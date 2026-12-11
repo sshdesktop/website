@@ -492,26 +492,24 @@ function initCommandPalette() {
     if (!overlay) {
       overlay = document.createElement('div');
       overlay.id = 'commandPaletteOverlay';
-      overlay.className = 'command-palette-overlay';
+      overlay.className = 'position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 d-none justify-content-center align-items-start pt-5';
+      overlay.style.zIndex = '1080';
       overlay.setAttribute('role', 'dialog');
       overlay.setAttribute('aria-modal', 'true');
       overlay.setAttribute('aria-label', 'Command Palette and Global Search');
-      overlay.style.display = 'none';
       overlay.innerHTML = `
-        <div class="command-palette-card" role="document">
-          <div class="command-palette-header">
-            <span class="command-search-icon">&#128269;</span>
-            <input type="text" id="commandPaletteInput" class="command-palette-input" placeholder="Type a command, app, or guide... (e.g. Docker, SFTP, Postgres, UFW)" autocomplete="off" spellcheck="false">
-            <div class="command-palette-header-actions">
-              <kbd class="command-esc-badge" id="commandEscBadge" title="Press Escape to close">ESC</kbd>
-              <button type="button" class="command-palette-close-btn" id="commandPaletteClose" aria-label="Close search">&times;</button>
-            </div>
+        <div class="card shadow-lg w-100 mx-3 border-0 rounded-4 overflow-hidden" style="max-width: 640px;" role="document">
+          <div class="card-header bg-white d-flex align-items-center gap-2 py-3 px-3 border-bottom">
+            <i class="fa-solid fa-magnifying-glass text-secondary"></i>
+            <input type="text" id="commandPaletteInput" class="form-control border-0 shadow-none" placeholder="Type a command, app, or guide... (e.g. Docker, SFTP, Postgres, UFW)" autocomplete="off" spellcheck="false">
+            <kbd class="badge text-bg-light border text-secondary command-esc-badge" id="commandEscBadge" title="Press Escape to close" style="cursor:pointer;">ESC</kbd>
+            <button type="button" class="btn-close" id="commandPaletteClose" aria-label="Close search"></button>
           </div>
-          <div class="command-palette-results" id="commandPaletteResults"></div>
-          <div class="command-palette-footer">
-            <span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> Navigate</span>
-            <span><kbd>&crarr;</kbd> Open</span>
-            <span><kbd>ESC</kbd> Close</span>
+          <div class="list-group list-group-flush overflow-auto" id="commandPaletteResults" style="max-height: 380px;"></div>
+          <div class="card-footer bg-light d-flex justify-content-between small text-secondary py-2 px-3">
+            <span><kbd class="text-bg-secondary">&uarr;</kbd> <kbd class="text-bg-secondary">&darr;</kbd> Navigate</span>
+            <span><kbd class="text-bg-secondary">&crarr;</kbd> Open</span>
+            <span><kbd class="text-bg-secondary">ESC</kbd> Close</span>
           </div>
         </div>
       `;
@@ -557,6 +555,8 @@ function initCommandPalette() {
   function openPalette() {
     ensurePaletteModal();
     if (!overlay) return;
+    overlay.classList.remove('d-none');
+    overlay.classList.add('d-flex');
     overlay.style.display = 'flex';
     document.body.style.overflow = 'hidden';
     if (input) {
@@ -568,6 +568,8 @@ function initCommandPalette() {
 
   function closePalette() {
     if (overlay) {
+      overlay.classList.add('d-none');
+      overlay.classList.remove('d-flex');
       overlay.style.display = 'none';
       document.body.style.overflow = '';
     }
@@ -589,20 +591,20 @@ function initCommandPalette() {
 
     selectedIndex = 0;
     if (currentResults.length === 0) {
-      resultsContainer.innerHTML = `<div style="padding: 28px 20px; text-align: center; color: #64748b; font-size: 0.92rem;">No results found for "<strong>${query}</strong>".<br><span style="font-size: 0.82rem; color: #94a3b8; margin-top: 6px; display: inline-block;">Try searching for <em>Docker</em>, <em>SFTP</em>, <em>Database</em>, <em>Terminal</em>, or <em>Windows</em>.</span></div>`;
+      resultsContainer.innerHTML = `<div class="p-4 text-center text-secondary small">No results found for "<strong>${query}</strong>".<br><span class="text-muted mt-1 d-inline-block">Try searching for <em>Docker</em>, <em>SFTP</em>, <em>Database</em>, <em>Terminal</em>, or <em>Windows</em>.</span></div>`;
       return;
     }
 
     resultsContainer.innerHTML = currentResults.map((item, idx) => `
-      <a href="${item.url}" class="command-item ${idx === 0 ? 'selected' : ''}" data-idx="${idx}">
-        <div class="command-item-left">
-          <span class="command-item-icon">${item.icon}</span>
-          <div class="command-item-text">
-            <span class="command-item-title">${item.title}</span>
-            <span class="command-item-desc">${item.desc}</span>
+      <a href="${item.url}" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-2 px-3 command-item ${idx === 0 ? 'active' : ''}" data-idx="${idx}">
+        <div class="d-flex align-items-center gap-3 overflow-hidden">
+          <span class="fs-5">${item.icon}</span>
+          <div class="overflow-hidden">
+            <div class="fw-semibold text-truncate">${item.title}</div>
+            <div class="small opacity-75 text-truncate">${item.desc}</div>
           </div>
         </div>
-        <span class="command-item-tag">${item.tag}</span>
+        <span class="badge rounded-pill ${idx === 0 ? 'text-bg-light text-primary' : 'text-bg-secondary'} ms-2">${item.tag}</span>
       </a>
     `).join('');
   }
@@ -611,9 +613,8 @@ function initCommandPalette() {
     if (!resultsContainer) return;
     const items = resultsContainer.querySelectorAll('.command-item');
     items.forEach((item, idx) => {
-      item.classList.toggle('selected', idx === selectedIndex);
+      item.classList.toggle('active', idx === selectedIndex);
       if (idx === selectedIndex) {
-        // Horizontally/vertically scroll inside the results container without scrolling the window
         item.scrollIntoView({ block: 'nearest' });
       }
     });
@@ -700,10 +701,13 @@ function initBackToTop() {
   if (!floatBtn) {
     floatBtn = document.createElement('button');
     floatBtn.id = 'floatingBackToTop';
-    floatBtn.className = 'floating-back-to-top';
+    floatBtn.className = 'btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4 d-none d-flex align-items-center justify-content-center';
+    floatBtn.style.width = '44px';
+    floatBtn.style.height = '44px';
+    floatBtn.style.zIndex = '1050';
     floatBtn.setAttribute('aria-label', 'Scroll to top of page');
     floatBtn.title = 'Back to top';
-    floatBtn.innerHTML = '&#8593;';
+    floatBtn.innerHTML = '<i class="fa-solid fa-arrow-up"></i>';
     document.body.appendChild(floatBtn);
   }
 
@@ -722,9 +726,9 @@ function initBackToTop() {
     if (!scrollTimeout) {
       scrollTimeout = setTimeout(() => {
         if (window.scrollY > 400) {
-          floatBtn.classList.add('visible');
+          floatBtn.classList.remove('d-none');
         } else {
-          floatBtn.classList.remove('visible');
+          floatBtn.classList.add('d-none');
         }
         scrollTimeout = null;
       }, 50);
@@ -1072,10 +1076,13 @@ function initSonomaAppSlider() {
       dockItems.forEach((item, idx) => {
         const isActive = (idx === currentIndex);
         item.classList.toggle('active', isActive);
+        item.classList.toggle('bg-primary', isActive);
+        item.classList.toggle('bg-opacity-25', isActive);
+        item.classList.toggle('border', isActive);
+        item.classList.toggle('border-primary', isActive);
       });
       const activeItem = dockContainer.querySelector('.dock-item-25.active');
       if (activeItem) {
-        // Horizontally scroll ONLY the dock container without ever affecting window scroll position
         const containerRect = dockContainer.getBoundingClientRect();
         const itemRect = activeItem.getBoundingClientRect();
         const targetScrollLeft = dockContainer.scrollLeft + (itemRect.left - containerRect.left) - (dockContainer.clientWidth / 2) + (itemRect.width / 2);
@@ -1088,7 +1095,10 @@ function initSonomaAppSlider() {
 
     // Reset progress track
     progress = 0;
-    if (progressEl) progressEl.style.transform = 'scaleX(0)';
+    if (progressEl) {
+      progressEl.style.width = '0%';
+      progressEl.style.transform = '';
+    }
   }
 
   // Timer loop
@@ -1101,7 +1111,7 @@ function initSonomaAppSlider() {
       currentIndex = (currentIndex + 1) % apps.length;
       renderApp(currentIndex);
     } else {
-      if (progressEl) progressEl.style.transform = `scaleX(${progress / 100})`;
+      if (progressEl) progressEl.style.width = `${progress}%`;
     }
   }, INTERVAL_MS);
 
@@ -1214,7 +1224,7 @@ function initSonomaAppSlider() {
   function togglePlayPause() {
     isPaused = !isPaused;
     if (pauseBtn) {
-      pauseBtn.innerHTML = isPaused ? '&#9654;' : '&#10074;&#10074;';
+      pauseBtn.innerHTML = isPaused ? '<i class="fa-solid fa-play"></i>' : '<i class="fa-solid fa-pause"></i>';
       pauseBtn.title = isPaused ? 'Resume Auto-Play' : 'Pause Auto-Play';
     }
     if (timerPill) timerPill.classList.toggle('paused', isPaused);
@@ -1275,17 +1285,26 @@ function initSonomaDesktop() {
 
     // Update toolbar buttons
     segmentBtns.forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.app === appKey);
+      const isAct = btn.dataset.app === appKey;
+      btn.classList.toggle('active', isAct);
+      btn.classList.toggle('btn-primary', isAct);
+      btn.classList.toggle('btn-outline-secondary', !isAct);
     });
 
     // Update dock items
     dockItems.forEach(item => {
-      item.classList.toggle('active', item.dataset.app === appKey);
+      dockItems.forEach(() => {});
+      const isAct = item.dataset.app === appKey;
+      item.classList.toggle('active', isAct);
+      item.classList.toggle('bg-primary', isAct);
+      item.classList.toggle('bg-opacity-25', isAct);
     });
 
     // Switch view
     views.forEach(v => {
-      v.classList.toggle('active', v.id === `view-${appKey}`);
+      const isAct = v.id === `view-${appKey}`;
+      v.classList.toggle('active', isAct);
+      v.classList.toggle('d-none', !isAct);
     });
   }
 

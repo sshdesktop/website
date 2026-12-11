@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,13 +22,9 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Icons -->
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
 
-  <!-- CSS (Optimized: Modular Base + Docs Bundle) -->
-  <link rel="stylesheet" href="../assets/css/base.min.css">
-  <link rel="stylesheet" href="../assets/css/docs.min.css">
 
   <!-- JSON-LD -->
   <script type="application/ld+json">
@@ -75,90 +71,88 @@
         "url": "https://sshdesktop.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://sshdesktop.com/assets/images/favicon.svg"
+          "url": "https://sshdesktop.com/assets/images/icon-192.png"
         }
       }
     }
   ]
 }
   </script>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased">
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="../index.html" class="brand" aria-label="SSH Desktop Homepage">
-        <img src="../assets/images/logo.svg" alt="SSH Desktop" width="180" height="38">
+<body class="bg-dark text-light">
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
+        <span>SSH Desktop</span>
       </a>
-      <nav aria-label="Main Navigation">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="../apps.html">Apps</a></li>
-          <li><a href="index.html" class="active">Docs</a></li>
-          <li><a href="../blog/index.html">Blog</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link active fw-semibold">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
         </ul>
-      </nav>
-      <div class="header-actions">
-        <a href="https://github.com/sshdesktop/sshdesktop" class="header-github-btn" target="_blank" rel="noopener" aria-label="Star on GitHub">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-          </svg>
-          <span class="gh-star-label">Star</span>
-        </a>
-        <a href="../download.html" class="btn btn-primary btn-sm header-cta-btn">
-          <span>Download Free</span>
-        </a>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-secondary gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
       </div>
     </div>
   </header>
 
   <!-- Docs Layout -->
-  <main class="container docs-layout">
+  <main class="container py-4"><div class="row g-4">
     <!-- Sticky Mobile Navigation Bar -->
-    <div class="docs-mobile-header" id="docsMobileHeader">
-      <button type="button" class="docs-mobile-btn" id="docsMobileToggle" aria-expanded="false" aria-controls="docsSidebar" aria-label="Open documentation navigation">
-        <span style="display: flex; align-items: center; gap: 8px;">
-          <span style="font-size: 1.1rem;">☰</span>
-          <span>Documentation Menu (43 Guides)</span>
-        </span>
-        <span style="font-size: 0.8rem; opacity: 0.7;">▼</span>
+    <div class="col-12 d-lg-none" id="docsMobileHeader">
+      <button type="button" class="btn btn-outline-info w-100 d-flex justify-content-between align-items-center" id="docsMobileToggle" data-bs-toggle="offcanvas" data-bs-target="#docsSidebar" aria-controls="docsSidebar" aria-label="Open documentation navigation">
+        <span><i class="fa-solid fa-bars me-2"></i>Documentation Menu (43 Guides)</span>
+        <i class="fa-solid fa-chevron-down small"></i>
       </button>
     </div>
 
-    <!-- Mobile Drawer Backdrop -->
-    <div class="docs-sidebar-backdrop" id="docsSidebarBackdrop"></div>
+    <aside class="col-lg-3 offcanvas-lg offcanvas-start bg-dark text-light border-end border-secondary" tabindex="-1" id="docsSidebar" aria-label="Documentation Table of Contents">
 
-    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation Table of Contents">
-
-    <div class="docs-sidebar-header">
-      <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-        <a href="index.html" class="docs-back-link">
-          <span>&larr; Docs Overview</span>
-        </a>
-        <button type="button" class="docs-sidebar-close" id="docsSidebarClose" aria-label="Close navigation drawer">&times;</button>
+    <div class="p-3 border-bottom border-secondary sticky-top bg-dark">
+      <div class="d-flex align-items-center justify-content-between mb-2">
+        <a href="index.html" class="link-info text-decoration-none fw-semibold small"><i class="fa-solid fa-arrow-left me-1"></i>Docs Overview</a>
+        <button type="button" class="btn-close btn-close-white d-lg-none" id="docsSidebarClose" data-bs-dismiss="offcanvas" data-bs-target="#docsSidebar" aria-label="Close navigation drawer"></button>
       </div>
-      <div class="docs-sidebar-filter-wrap">
-        <span class="docs-sidebar-filter-icon">&#128269;</span>
-        <input type="text" class="docs-sidebar-filter" id="docsSidebarFilter" placeholder="Filter 43 topics..." aria-label="Filter documentation topics">
+      <div class="position-relative">
+        <i class="fa-solid fa-magnifying-glass text-secondary position-absolute top-50 start-0 translate-middle-y ms-2 small"></i>
+        <input type="text" class="form-control form-control-sm bg-body-tertiary text-light border-secondary ps-4" id="docsSidebarFilter" placeholder="Filter 43 topics..." aria-label="Filter documentation topics">
       </div>
     </div>
-    <nav class="docs-sidebar-nav" aria-label="Documentation chapters"><div class="docs-nav-group-title">Getting Started & Core</div><ul class="docs-nav-list"><li><a href="getting-started.html">🚀 Getting Started & SSH Keys</a></li><li><a href="architecture.html">🏗️ Architecture & Security Model</a></li><li><a href="web-mode.html">🌐 Web Mode & Headless Daemon</a></li><li><a href="installation.html">💿 Installation & Platform Support</a></li><li><a href="connection-manager.html">🔑 Connection Manager & SSH Keys</a></li><li><a href="settings-preferences.html">⚙️ Settings, Themes & Preferences</a></li><li><a href="quickstart.html">⚡ 3-Minute Quickstart Guide</a></li><li><a href="security-model.html">🛡️ Security Model & Zero-Agent Trust</a></li></ul><div class="docs-nav-group-title">25 Native Apps: Desktop & Terminal</div><ul class="docs-nav-list"><li><a href="cloud-desktop.html">🖥️ macOS Sonoma Desktop Shell</a></li><li><a href="terminal.html">⌨️ Interactive PTY Terminal (Xterm.js)</a></li><li><a href="sftp-file-manager.html">📁 Dual-Pane SFTP File Manager</a></li><li><a href="monaco-code-editor.html">📝 Monaco Code Editor & Diff Viewer</a></li><li><a href="sticky-notes.html">📌 Desktop Sticky Notes & Scratchpad</a></li></ul><div class="docs-nav-group-title">25 Native Apps: Containers & Databases</div><ul class="docs-nav-list"><li><a href="docker-management.html">🐳 Docker Container Management Hub</a></li><li><a href="database-studio.html">🗄️ Multi-Engine Database Studio</a></li><li><a href="ssh-tunneling.html">🔀 SSH Port Forwarding & Tunnels</a></li></ul><div class="docs-nav-group-title">25 Native Apps: System Administration</div><ul class="docs-nav-list"><li><a href="systemd-services.html">⚙️ Systemd Services & Timers</a></li><li><a href="hardware-telemetry.html">📊 Hardware Telemetry & Monitor</a></li><li><a href="process-manager.html">⚡ Process Manager (htop Alternative)</a></li><li><a href="package-manager.html" class="active">📦 Multi-Distro Package Manager</a></li><li><a href="user-sudoers-admin.html">👥 User & Sudoers Administration</a></li><li><a href="disk-smart-manager.html">💾 Disk, LVM & S.M.A.R.T. Manager</a></li><li><a href="crontab-scheduler.html">⏰ Visual Crontab Scheduler</a></li></ul><div class="docs-nav-group-title">25 Native Apps: Security & Networking</div><ul class="docs-nav-list"><li><a href="firewall-ufw.html">🛡️ Visual Firewall (UFW & Iptables)</a></li><li><a href="network-port-auditor.html">🔍 Network & Port Auditor</a></li><li><a href="ssl-certificates.html">🔒 SSL/TLS Certificates (Certbot)</a></li><li><a href="security-audit-lynis.html">🚨 Security & Lynis Auditor</a></li></ul><div class="docs-nav-group-title">25 Native Apps: Automation & Tools</div><ul class="docs-nav-list"><li><a href="env-variables-manager.html">🔑 Environment Variables & Secrets</a></li><li><a href="backup-disaster-recovery.html">💾 Backup & Disaster Recovery</a></li><li><a href="multi-server-snippets.html">🌐 Multi-Server Automation</a></li><li><a href="log-analysis-grep.html">📜 Remote Log Analysis & Grep</a></li><li><a href="reverse-proxy-browser.html">🔄 Reverse Proxy Browser (Nginx)</a></li><li><a href="api-studio.html">🔌 API Studio (REST/GraphQL/WS)</a></li></ul><div class="docs-nav-group-title">Guides, Tutorials & Homelab</div><ul class="docs-nav-list"><li><a href="faq.html">❓ Frequently Asked Questions (FAQ)</a></li><li><a href="keyboard-shortcuts.html">⌨️ Master Keyboard Shortcuts</a></li><li><a href="raspberry-pi-desktop.html">🍓 Raspberry Pi Remote Desktop & Homelab</a></li><li><a href="troubleshooting.html">🛠️ Troubleshooting & Connection Fixes</a></li><li><a href="rdp-over-ssh.html">🔒 RDP Over SSH Tunneling Guide</a></li><li><a href="aws-ec2-guide.html">☁️ AWS EC2 SSH Connection Guide</a></li><li><a href="cloud-vps-guide.html">🌐 Multi-Cloud VPS Management Guide</a></li><li><a href="tutorials.html">📚 Server Management Tutorials</a></li><li><a href="cheat-sheet.html">📋 Linux Server & SSH Cheat Sheet</a></li></ul></nav>
+    <nav class="docs-sidebar-nav p-2" aria-label="Documentation chapters"><div class="docs-nav-group-title text-info text-uppercase fw-bold small mt-3 mb-1 px-2">Getting Started & Core</div><ul class="docs-nav-list nav flex-column nav-pills gap-1 small mb-2"><li><a href="getting-started.html" class="nav-link text-light py-1 px-2">🚀 Getting Started & SSH Keys</a></li><li><a href="architecture.html" class="nav-link text-light py-1 px-2">🏗️ Architecture & Security Model</a></li><li><a href="web-mode.html" class="nav-link text-light py-1 px-2">🌐 Web Mode & Headless Daemon</a></li><li><a href="installation.html" class="nav-link text-light py-1 px-2">💿 Installation & Platform Support</a></li><li><a href="connection-manager.html" class="nav-link text-light py-1 px-2">🔑 Connection Manager & SSH Keys</a></li><li><a href="settings-preferences.html" class="nav-link text-light py-1 px-2">⚙️ Settings, Themes & Preferences</a></li><li><a href="quickstart.html" class="nav-link text-light py-1 px-2">⚡ 3-Minute Quickstart Guide</a></li><li><a href="security-model.html" class="nav-link text-light py-1 px-2">🛡️ Security Model & Zero-Agent Trust</a></li></ul><div class="docs-nav-group-title text-info text-uppercase fw-bold small mt-3 mb-1 px-2">25 Native Apps: Desktop & Terminal</div><ul class="docs-nav-list nav flex-column nav-pills gap-1 small mb-2"><li><a href="cloud-desktop.html" class="nav-link text-light py-1 px-2">🖥️ macOS Sonoma Desktop Shell</a></li><li><a href="terminal.html" class="nav-link text-light py-1 px-2">⌨️ Interactive PTY Terminal (Xterm.js)</a></li><li><a href="sftp-file-manager.html" class="nav-link text-light py-1 px-2">📁 Dual-Pane SFTP File Manager</a></li><li><a href="monaco-code-editor.html" class="nav-link text-light py-1 px-2">📝 Monaco Code Editor & Diff Viewer</a></li><li><a href="sticky-notes.html" class="nav-link text-light py-1 px-2">📌 Desktop Sticky Notes & Scratchpad</a></li></ul><div class="docs-nav-group-title text-info text-uppercase fw-bold small mt-3 mb-1 px-2">25 Native Apps: Containers & Databases</div><ul class="docs-nav-list nav flex-column nav-pills gap-1 small mb-2"><li><a href="docker-management.html" class="nav-link text-light py-1 px-2">🐳 Docker Container Management Hub</a></li><li><a href="database-studio.html" class="nav-link text-light py-1 px-2">🗄️ Multi-Engine Database Studio</a></li><li><a href="ssh-tunneling.html" class="nav-link text-light py-1 px-2">🔀 SSH Port Forwarding & Tunnels</a></li></ul><div class="docs-nav-group-title text-info text-uppercase fw-bold small mt-3 mb-1 px-2">25 Native Apps: System Administration</div><ul class="docs-nav-list nav flex-column nav-pills gap-1 small mb-2"><li><a href="systemd-services.html" class="nav-link text-light py-1 px-2">⚙️ Systemd Services & Timers</a></li><li><a href="hardware-telemetry.html" class="nav-link text-light py-1 px-2">📊 Hardware Telemetry & Monitor</a></li><li><a href="process-manager.html" class="nav-link text-light py-1 px-2">⚡ Process Manager (htop Alternative)</a></li><li><a href="package-manager.html" class="nav-link active bg-primary text-white fw-semibold py-1 px-2">📦 Multi-Distro Package Manager</a></li><li><a href="user-sudoers-admin.html" class="nav-link text-light py-1 px-2">👥 User & Sudoers Administration</a></li><li><a href="disk-smart-manager.html" class="nav-link text-light py-1 px-2">💾 Disk, LVM & S.M.A.R.T. Manager</a></li><li><a href="crontab-scheduler.html" class="nav-link text-light py-1 px-2">⏰ Visual Crontab Scheduler</a></li></ul><div class="docs-nav-group-title text-info text-uppercase fw-bold small mt-3 mb-1 px-2">25 Native Apps: Security & Networking</div><ul class="docs-nav-list nav flex-column nav-pills gap-1 small mb-2"><li><a href="firewall-ufw.html" class="nav-link text-light py-1 px-2">🛡️ Visual Firewall (UFW & Iptables)</a></li><li><a href="network-port-auditor.html" class="nav-link text-light py-1 px-2">🔍 Network & Port Auditor</a></li><li><a href="ssl-certificates.html" class="nav-link text-light py-1 px-2">🔒 SSL/TLS Certificates (Certbot)</a></li><li><a href="security-audit-lynis.html" class="nav-link text-light py-1 px-2">🚨 Security & Lynis Auditor</a></li></ul><div class="docs-nav-group-title text-info text-uppercase fw-bold small mt-3 mb-1 px-2">25 Native Apps: Automation & Tools</div><ul class="docs-nav-list nav flex-column nav-pills gap-1 small mb-2"><li><a href="env-variables-manager.html" class="nav-link text-light py-1 px-2">🔑 Environment Variables & Secrets</a></li><li><a href="backup-disaster-recovery.html" class="nav-link text-light py-1 px-2">💾 Backup & Disaster Recovery</a></li><li><a href="multi-server-snippets.html" class="nav-link text-light py-1 px-2">🌐 Multi-Server Automation</a></li><li><a href="log-analysis-grep.html" class="nav-link text-light py-1 px-2">📜 Remote Log Analysis & Grep</a></li><li><a href="reverse-proxy-browser.html" class="nav-link text-light py-1 px-2">🔄 Reverse Proxy Browser (Nginx)</a></li><li><a href="api-studio.html" class="nav-link text-light py-1 px-2">🔌 API Studio (REST/GraphQL/WS)</a></li></ul><div class="docs-nav-group-title text-info text-uppercase fw-bold small mt-3 mb-1 px-2">Guides, Tutorials & Homelab</div><ul class="docs-nav-list nav flex-column nav-pills gap-1 small mb-2"><li><a href="faq.html" class="nav-link text-light py-1 px-2">❓ Frequently Asked Questions (FAQ)</a></li><li><a href="keyboard-shortcuts.html" class="nav-link text-light py-1 px-2">⌨️ Master Keyboard Shortcuts</a></li><li><a href="raspberry-pi-desktop.html" class="nav-link text-light py-1 px-2">🍓 Raspberry Pi Remote Desktop & Homelab</a></li><li><a href="troubleshooting.html" class="nav-link text-light py-1 px-2">🛠️ Troubleshooting & Connection Fixes</a></li><li><a href="rdp-over-ssh.html" class="nav-link text-light py-1 px-2">🔒 RDP Over SSH Tunneling Guide</a></li><li><a href="aws-ec2-guide.html" class="nav-link text-light py-1 px-2">☁️ AWS EC2 SSH Connection Guide</a></li><li><a href="cloud-vps-guide.html" class="nav-link text-light py-1 px-2">🌐 Multi-Cloud VPS Management Guide</a></li><li><a href="tutorials.html" class="nav-link text-light py-1 px-2">📚 Server Management Tutorials</a></li><li><a href="cheat-sheet.html" class="nav-link text-light py-1 px-2">📋 Linux Server & SSH Cheat Sheet</a></li></ul></nav>
     </aside>
 
-    <div class="docs-content">
+    <div class="col-lg-9 docs-content">
       <!-- Breadcrumb -->
       <nav class="blog-breadcrumb" aria-label="Breadcrumb" style="margin-bottom: 16px;">
-        <ol style="display: flex; gap: 8px; list-style: none; padding: 0; font-size: 0.88rem; color: var(--text-dim); flex-wrap: wrap;">
-          <li><a href="../index.html" style="color: var(--text-dim);">Home</a></li>
+        <ol style="display: flex; gap: 8px; list-style: none; padding: 0; font-size: 0.88rem; color: #94a3b8; flex-wrap: wrap;">
+          <li><a href="../index.html" style="color: #94a3b8;">Home</a></li>
           <li>/</li>
-          <li><a href="index.html" style="color: var(--text-dim);">Docs</a></li>
+          <li><a href="index.html" style="color: #94a3b8;">Docs</a></li>
           <li>/</li>
-          <li aria-current="page" style="color: var(--accent-cyan); font-weight: 600;">Multi-Distro Package Manager</li>
+          <li aria-current="page" style="color: #0d6efd; font-weight: 600;">Multi-Distro Package Manager</li>
         </ol>
       </nav>
 
       <!-- App Meta Pill -->
       <div class="code-ref-pill" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; background: #1e293b; border: 1px solid #334155; border-radius: 20px; font-size: 0.82rem; margin-bottom: 18px; color: #cbd5e1;">
-        <span style="color: var(--accent-cyan); font-weight: 700;">Category:</span>
+        <span style="color: #0d6efd; font-weight: 700;">Category:</span>
         <span>25 Native Apps: System Administration</span>
         <span style="color: #64748b;">•</span>
         <span style="color: #10b981; font-weight: 600;">100% Agentless GUI</span>
@@ -168,21 +162,21 @@
 
       <!-- Chapter Header -->
       <div style="margin-bottom: 24px;">
-        <span class="chapter-badge">25 Native Apps: System Administration</span>
-        <h1 class="docs-article-title">📦 Multi-Distro Package Manager</h1>
-        <p class="docs-lead">Visual package manager supporting APT (Ubuntu/Debian), DNF/YUM (RHEL/CentOS/Rocky), and Pacman (Arch). Search, install, update, and remove packages.</p>
+        <span class="badge rounded-pill text-bg-info mb-2">25 Native Apps: System Administration</span>
+        <h1 class="display-6 fw-bold text-white mb-3">📦 Multi-Distro Package Manager</h1>
+        <p class="lead text-secondary mb-4">Visual package manager supporting APT (Ubuntu/Debian), DNF/YUM (RHEL/CentOS/Rocky), and Pacman (Arch). Search, install, update, and remove packages.</p>
       </div>
 
       <!-- App Screenshot -->
-      <div class="doc-screenshot-frame" style="margin-bottom: 32px;">
+      <div class="card bg-body-tertiary border-secondary overflow-hidden shadow mb-4" style="margin-bottom: 32px;">
         <picture>
           <source srcset="../assets/images/screenshots/screenshot-package-manager.webp" type="image/webp">
-          <img src="../assets/images/screenshots/screenshot-package-manager.jpg" alt="Multi-Distro Package Manager Interface Screenshot" width="1366" height="767" loading="lazy" decoding="async">
+          <img src="../assets/images/screenshots/screenshot-package-manager.jpg" alt="Multi-Distro Package Manager Interface Screenshot" width="1366" height="767" loading="lazy" decoding="async" class="img-fluid w-100">
         </picture>
-        <div class="screenshot-caption">Figure: Real-time visual interface of Multi-Distro Package Manager in SSH Desktop.</div>
+        <div class="card-footer small text-secondary text-center py-2">Figure: Real-time visual interface of Multi-Distro Package Manager in SSH Desktop.</div>
       </div>
 
-      <div class="docs-body" style="font-size: 1rem; line-height: 1.7; color: var(--text-main);">
+      <div class="docs-body" style="font-size: 1rem; line-height: 1.7; color: #f8fafc;">
         <!-- What Is It & Problem Solved -->
         <section style="margin-bottom: 32px;">
           <h2 style="font-size: 1.35rem; font-weight: 700; color: #f8fafc; margin-bottom: 12px; border-bottom: 2px solid #334155; padding-bottom: 8px;">
@@ -288,7 +282,7 @@
             <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8; text-transform: uppercase; margin-bottom: 6px;">
               Primary Commands / Virtual Files Executed Over SSH:
             </div>
-            <code style="font-size: 0.88rem; color: #38bdf8; font-family: var(--font-mono);">
+            <code style="font-size: 0.88rem; color: #38bdf8; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;">
               apt update && apt list --upgradable, dnf check-update, pacman -Syu
             </code>
           </div>
@@ -299,7 +293,7 @@
           <h2 style="font-size: 1.35rem; font-weight: 700; color: #f8fafc; margin-bottom: 12px; border-bottom: 2px solid #334155; padding-bottom: 8px;">
             ⌨️ Keyboard Shortcuts &amp; Productivity Tips
           </h2>
-          <table class="shortcut-table">
+          <table class="table table-dark table-striped table-hover table-bordered align-middle">
             <thead>
               <tr>
                 <th style="width: 35%;">Action / Function</th>
@@ -309,11 +303,11 @@
             <tbody>
               <tr>
                 <td style="font-weight: 600; color: #f8fafc;">Check for Package Updates</td>
-                <td><kbd style="background: #334155; padding: 3px 8px; border-radius: 4px; font-size: 0.82rem; font-family: var(--font-mono); color: #38bdf8;">Cmd/Ctrl + U</kbd></td>
+                <td><kbd style="background: #334155; padding: 3px 8px; border-radius: 4px; font-size: 0.82rem; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; color: #38bdf8;">Cmd/Ctrl + U</kbd></td>
               </tr>
               <tr>
                 <td style="font-weight: 600; color: #f8fafc;">Apply Selected Package Updates</td>
-                <td><kbd style="background: #334155; padding: 3px 8px; border-radius: 4px; font-size: 0.82rem; font-family: var(--font-mono); color: #38bdf8;">Cmd/Ctrl + Enter</kbd></td>
+                <td><kbd style="background: #334155; padding: 3px 8px; border-radius: 4px; font-size: 0.82rem; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; color: #38bdf8;">Cmd/Ctrl + Enter</kbd></td>
               </tr>
             </tbody>
           </table>
@@ -339,33 +333,33 @@
       </div>
 
       <!-- Chapter Pager (Previous / Next) -->
-      <nav class="chapter-pager" aria-label="Documentation Chapter Navigation">
+      <nav class="row g-3 my-4" aria-label="Documentation Chapter Navigation">
         
-        <a href="process-manager.html" class="pager-card">
-          <span class="pager-direction">&larr; Previous Chapter</span>
-          <span class="pager-title">⚡ Process Manager (htop Alternative)</span>
-        </a>
+        <div class="col-md-6"><a href="process-manager.html" class="card bg-body-tertiary border-secondary text-decoration-none p-3 h-100">
+          <span class="small text-secondary mb-1 d-block">&larr; Previous Chapter</span>
+          <span class="fw-semibold text-info">⚡ Process Manager (htop Alternative)</span>
+        </a></div>
         
-        <a href="user-sudoers-admin.html" class="pager-card" style="text-align: right; margin-left: auto;">
-          <span class="pager-direction">Next Chapter &rarr;</span>
-          <span class="pager-title">👥 User & Sudoers Administration</span>
-        </a>
+        <div class="col-md-6"><a href="user-sudoers-admin.html" class="card bg-body-tertiary border-secondary text-decoration-none p-3 h-100" style="text-align: right; margin-left: auto;">
+          <span class="small text-secondary mb-1 d-block">Next Chapter &rarr;</span>
+          <span class="fw-semibold text-info">👥 User & Sudoers Administration</span>
+        </a></div>
       </nav>
 
       <!-- Conversion CTA -->
-      <div class="blog-cta-box" style="margin-top: 36px;">
+      <div class="card bg-primary bg-opacity-10 border-primary rounded-4 p-4 my-4" style="margin-top: 36px;">
         <h3>Try SSH Desktop Free</h3>
         <p>Experience the macOS-inspired visual desktop for Linux servers. Hardware-accelerated terminal, dual-pane SFTP, Docker GUI, and background tunnels — 100% agentless.</p>
         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="../download.html" class="blog-cta-button">Download App &rarr;</a>
+          <a href="../download.html" class="btn btn-primary fw-semibold">Download App &rarr;</a>
           <a href="https://github.com/sshdesktop/sshdesktop" target="_blank" rel="noopener" class="btn btn-secondary" style="border-radius: 8px;">View on GitHub</a>
         </div>
       </div>
     </div>
-  </main>
+  </div></main>
 
-  <footer class="site-footer">
-    <div class="container footer-bottom" style="display: flex; justify-content: space-between; align-items: center; padding: 24px 0; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--text-dim);">
+  <footer class="bg-dark text-light border-top border-secondary py-5 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small text-secondary">
       <p>&copy; 2026 SSH Desktop. All rights reserved. Open source and privacy focused.</p>
       <div style="display: flex; gap: 20px;">
         <a href="../privacy.html">Privacy</a>
@@ -375,81 +369,38 @@
     </div>
   </footer>
 
-  <!-- Sidebar & Navigation JavaScript -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      // 1. Mobile Drawer Toggle
-      const mobileToggle = document.getElementById('docsMobileToggle');
       const sidebar = document.getElementById('docsSidebar');
-      const backdrop = document.getElementById('docsSidebarBackdrop');
-      const closeBtn = document.getElementById('docsSidebarClose');
-
-      function openSidebar() {
-        if (sidebar && backdrop) {
-          sidebar.classList.add('open');
-          backdrop.classList.add('open');
-          document.body.style.overflow = 'hidden';
-        }
-      }
-
-      function closeSidebar() {
-        if (sidebar && backdrop) {
-          sidebar.classList.remove('open');
-          backdrop.classList.remove('open');
-          document.body.style.overflow = '';
-        }
-      }
-
-      if (mobileToggle) mobileToggle.addEventListener('click', openSidebar);
-      if (closeBtn) closeBtn.addEventListener('click', closeSidebar);
-      if (backdrop) backdrop.addEventListener('click', closeSidebar);
-
-      // Close mobile drawer on ESC key
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && sidebar && sidebar.classList.contains('open')) {
-          closeSidebar();
-        }
-      });
-
-      // 2. Auto-scroll active chapter into view inside the sticky sidebar
       const activeLink = document.querySelector('.docs-nav-list a.active');
       if (sidebar && activeLink) {
         setTimeout(() => {
-          const sidebarRect = sidebar.getBoundingClientRect();
-          const activeRect = activeLink.getBoundingClientRect();
-          if (activeRect.top < sidebarRect.top || activeRect.bottom > sidebarRect.bottom) {
+          const sr = sidebar.getBoundingClientRect();
+          const ar = activeLink.getBoundingClientRect();
+          if (ar.top < sr.top || ar.bottom > sr.bottom) {
             sidebar.scrollTop = activeLink.offsetTop - sidebar.offsetTop - (sidebar.clientHeight / 2) + 20;
           }
         }, 80);
       }
-
-      // 3. Instant Search Filter in Sidebar
       const filterInput = document.getElementById('docsSidebarFilter');
       if (filterInput && sidebar) {
         filterInput.addEventListener('input', (e) => {
-          const query = e.target.value.toLowerCase().trim();
+          const q = e.target.value.toLowerCase().trim();
           const groups = sidebar.querySelectorAll('.docs-nav-group-title');
           const lists = sidebar.querySelectorAll('.docs-nav-list');
-
           lists.forEach((list, idx) => {
             let hasVisible = false;
-            const items = list.querySelectorAll('li');
-            items.forEach(li => {
-              const text = li.textContent.toLowerCase();
-              if (!query || text.includes(query)) {
-                li.style.display = '';
-                hasVisible = true;
-              } else {
-                li.style.display = 'none';
-              }
+            list.querySelectorAll('li').forEach(li => {
+              const show = !q || li.textContent.toLowerCase().includes(q);
+              li.classList.toggle('d-none', !show);
+              if (show) hasVisible = true;
             });
-            if (groups[idx]) {
-              groups[idx].style.display = hasVisible ? '' : 'none';
-            }
+            if (groups[idx]) groups[idx].classList.toggle('d-none', !hasVisible);
           });
         });
       }
     });
   </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

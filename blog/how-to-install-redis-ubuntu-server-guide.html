@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,12 +24,8 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Icons -->
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="../assets/css/style.min.css">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -63,7 +59,7 @@
         "url": "https://sshdesktop.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://sshdesktop.com/assets/images/favicon.svg"
+          "url": "https://sshdesktop.com/assets/images/icon-192.png"
         }
       },
       "image": {
@@ -130,28 +126,45 @@
   ]
 }
   </script>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased">
-  <!-- Navigation Header -->
-  <header class="blog-nav-header">
-    <div class="blog-nav-container">
-      <a href="../index.html" class="blog-nav-logo">
-        <img src="../assets/images/favicon.svg" alt="SSH Desktop Logo" width="32" height="32" class="blog-logo-img">
+<body class="bg-dark text-light">
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
         <span>SSH Desktop</span>
       </a>
-      <nav class="blog-nav-links">
-        <a href="../apps.html">Features</a>
-        <a href="../docs/">Docs</a>
-        <a href="index.html" class="active">Blog</a>
-        <a href="../download.html" class="blog-btn-cta">Download App</a>
-      </nav>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link active fw-semibold">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary text-light d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-secondary gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- Main Article Body -->
-  <main class="blog-article-wrapper">
+  <main class="container py-5" style="max-width: 900px;">
     <!-- Breadcrumb -->
-    <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb small mb-3" aria-label="Breadcrumb">
       <ol>
         <li><a href="../index.html">Home</a></li>
         <li><a href="index.html">Blog</a></li>
@@ -160,25 +173,25 @@
     </nav>
 
     <article class="blog-post-content">
-      <header class="blog-post-header">
-        <div class="blog-post-meta">
-          <span class="blog-post-tag">Database & Caching</span>
+      <header class="border-bottom border-secondary pb-4 mb-4">
+        <div class="d-flex flex-wrap align-items-center gap-3 small text-secondary mb-2">
+          <span class="badge rounded-pill text-bg-primary">Database & Caching</span>
           <time datetime="2026-11-16">2026-11-16</time>
           <span>&bull;</span>
           <span>10 min read</span>
         </div>
-        <h1 class="blog-post-h1">How to Install & Secure Redis Server on Ubuntu (2026 Guide)</h1>
+        <h1 class="display-5 fw-bold mb-3">How to Install & Secure Redis Server on Ubuntu (2026 Guide)</h1>
       </header>
 
-      <div class="blog-post-body">
+      <div class="lh-lg fs-6">
         
-      <p class="blog-lead">
+      <p class="lead mb-4">
         Redis is the industry standard for high-performance in-memory caching, pub/sub messaging, and session storage. However, default out-of-the-box installations often lack basic authentication and memory limits, making them vulnerable to memory exhaustion and cryptojacking attacks. Learn how to install, harden, and optimize Redis on Ubuntu 24.04 and 22.04 LTS in 2026.
       </p>
 
       <h2>Step 1: Install Official Redis Packages</h2>
       <p>Install the latest stable Redis release from the official repository:</p>
-      <pre><code># Install prerequisites
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Install prerequisites
 sudo apt update
 sudo apt install -y lsb-release curl gpg
 
@@ -192,30 +205,30 @@ sudo apt install -y redis</code></pre>
 
       <h2>Step 2: Configure Systemd Supervision &amp; Memory Allocation</h2>
       <p>Edit the main Redis configuration file:</p>
-      <pre><code>sudo nano /etc/redis/redis.conf</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo nano /etc/redis/redis.conf</code></pre>
       <p>1. Enable systemd supervision:</p>
-      <pre><code># Change supervised no to systemd
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Change supervised no to systemd
 supervised systemd</code></pre>
       <p>2. Set memory ceiling and eviction policy (e.g., 2GB on an 8GB server):</p>
-      <pre><code>maxmemory 2gb
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>maxmemory 2gb
 maxmemory-policy allkeys-lru</code></pre>
 
       <h2>Step 3: Enforce Network Isolation &amp; Password Authentication</h2>
       <p>
         Security is paramount. Never change the bind address to <code>0.0.0.0</code> without strict firewall rules:
       </p>
-      <pre><code># Ensure Redis binds only to localhost
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Ensure Redis binds only to localhost
 bind 127.0.0.1 -::1
 
 # Set a strong, cryptographically generated password
 requirepass "SuperSecureRandom64CharPassphrase"</code></pre>
       <p>Save changes and restart Redis:</p>
-      <pre><code>sudo systemctl restart redis-server
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo systemctl restart redis-server
 sudo systemctl enable redis-server</code></pre>
 
       <h2>Step 4: Verify Redis Operation</h2>
       <p>Test the installation with <code>redis-cli</code>:</p>
-      <pre><code>redis-cli
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>redis-cli
 127.0.0.1:6379> ping
 (error) NOAUTH Authentication required.
 127.0.0.1:6379> auth "SuperSecureRandom64CharPassphrase"
@@ -227,7 +240,7 @@ PONG</code></pre>
       <p>
         Redis requires two critical kernel optimizations to prevent memory overcommit errors and latency spikes:
       </p>
-      <pre><code># Add overcommit_memory and somaxconn to sysctl.conf
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Add overcommit_memory and somaxconn to sysctl.conf
 echo "vm.overcommit_memory = 1" | sudo tee -a /etc/sysctl.conf
 echo "net.core.somaxconn = 65535" | sudo tee -a /etc/sysctl.conf
 
@@ -254,42 +267,43 @@ echo never | sudo tee /sys/kernel/mm/transparent_hugepage/enabled</code></pre>
         <h2>Frequently Asked Questions</h2>
         <div class="faq-accordion">
           
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">Why should I never expose Redis directly to the public internet on port 6379?</h3>
           <p class="faq-answer">Redis is designed for maximum speed and lacks defensive hardening against brute-force attacks or network fuzzing. An exposed Redis instance with weak or no authentication allows attackers to write arbitrary SSH keys to /root/.ssh/authorized_keys or overwrite system files.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">How do I securely connect to a remote Redis server from my local machine?</h3>
           <p class="faq-answer">Keep Redis bound to 127.0.0.1 on the remote server and create an encrypted SSH tunnel: ssh -N -L 6379:localhost:6379 user@remote-server-ip. Your local Redis GUI (like SSH Desktop Database Explorer) can then connect to localhost:6379 safely.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">What is the recommended maxmemory-policy for Redis caching?</h3>
           <p class="faq-answer">For caching workloads, allkeys-lru (Least Recently Used) or volatile-lru is recommended. When RAM hits maxmemory, Redis automatically evicts older cached keys instead of throwing Out of Memory (OOM) write errors.</p>
         </div>
         </div>
 
         <!-- Conversion Card -->
-        <div class="blog-cta-box">
+        <div class="card bg-primary bg-opacity-10 border-primary rounded-4 p-4 text-center my-4">
           <h3>Manage Linux Servers with Visual Simplicity</h3>
           <p>
             Tired of juggling terminal windows and typing repetitive commands? SSH Desktop combines an ultra-fast terminal with native SFTP, background tunnels, visual reverse proxy management, and real-time system monitoring.
           </p>
-          <a href="../download.html" class="blog-cta-button">Download SSH Desktop Free &rarr;</a>
+          <a href="../download.html" class="btn btn-primary fw-semibold">Download SSH Desktop Free &rarr;</a>
         </div>
       </div>
     </article>
   </main>
 
   <!-- Footer -->
-  <footer class="blog-footer">
-    <div class="blog-footer-container">
+  <footer class="bg-dark text-light border-top border-secondary py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small text-secondary">
       <p>&copy; 2026 SSH Desktop. All rights reserved. Free, open, and privacy-focused Linux management.</p>
-      <div class="blog-footer-links">
+      <div class="d-flex flex-wrap gap-3">
         <a href="../privacy.html">Privacy Policy</a>
         <a href="../terms.html">Terms of Service</a>
         <a href="../contact.html">Contact Us</a>
       </div>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

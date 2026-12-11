@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
   <!-- Google tag (gtag.js) -->
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
@@ -46,15 +46,11 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Favicon & Touch Icons -->
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
   <meta name="theme-color" content="#0a0c10">
-
-  <!-- Modular Stylesheet -->
-  <link rel="stylesheet" href="../assets/css/style.min.css">
 
   <!-- Structured Data: TechArticle & BreadcrumbList & FAQPage -->
   <script type="application/ld+json">
@@ -146,221 +142,44 @@
     ]
   }
   </script>
-
-  <style>
-    .blog-article-wrapper {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 40px 20px 80px;
-    }
-    .blog-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.88rem;
-      color: var(--text-muted, #8b949e);
-      margin-bottom: 24px;
-    }
-    .blog-breadcrumb a {
-      color: var(--accent, #58a6ff);
-      text-decoration: none;
-    }
-    .blog-breadcrumb a:hover {
-      text-decoration: underline;
-    }
-    .blog-header {
-      margin-bottom: 36px;
-      border-bottom: 1px solid var(--border-color, #30363d);
-      padding-bottom: 28px;
-    }
-    .blog-post-title {
-      font-size: 2.35rem;
-      font-weight: 800;
-      line-height: 1.25;
-      color: #f0f6fc;
-      margin-bottom: 16px;
-      letter-spacing: -0.02em;
-    }
-    .blog-meta {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      font-size: 0.9rem;
-      color: #8b949e;
-      flex-wrap: wrap;
-    }
-    .blog-meta-tag {
-      background: rgba(56, 139, 253, 0.15);
-      color: #58a6ff;
-      padding: 3px 10px;
-      border-radius: 12px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      border: 1px solid rgba(56, 139, 253, 0.3);
-    }
-    .blog-content {
-      font-size: 1.05rem;
-      line-height: 1.75;
-      color: #c9d1d9;
-    }
-    .blog-content h2 {
-      font-size: 1.65rem;
-      font-weight: 700;
-      color: #f0f6fc;
-      margin: 44px 0 18px;
-      border-bottom: 1px solid #21262d;
-      padding-bottom: 8px;
-    }
-    .blog-content h3 {
-      font-size: 1.28rem;
-      font-weight: 600;
-      color: #e6edf3;
-      margin: 30px 0 14px;
-    }
-    .blog-content p {
-      margin-bottom: 20px;
-    }
-    .blog-content ul, .blog-content ol {
-      margin-bottom: 22px;
-      padding-left: 28px;
-    }
-    .blog-content li {
-      margin-bottom: 8px;
-    }
-    .blog-content pre {
-      background: #0d1117;
-      border: 1px solid #30363d;
-      border-radius: 8px;
-      padding: 16px 20px;
-      overflow-x: auto;
-      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 0.92rem;
-      color: #e6edf3;
-      margin: 22px 0 24px;
-      line-height: 1.55;
-    }
-    .blog-content code {
-      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-      font-size: 0.9em;
-      background: rgba(110, 118, 129, 0.2);
-      padding: 2px 6px;
-      border-radius: 4px;
-      color: #58a6ff;
-    }
-    .blog-content pre code {
-      background: transparent;
-      padding: 0;
-      color: inherit;
-    }
-    .callout-box {
-      background: rgba(56, 139, 253, 0.08);
-      border-left: 4px solid #58a6ff;
-      border-radius: 0 8px 8px 0;
-      padding: 18px 22px;
-      margin: 26px 0;
-      color: #c9d1d9;
-    }
-    .callout-box.tip {
-      background: rgba(46, 160, 67, 0.1);
-      border-left-color: #2ea043;
-    }
-    .callout-box.warning {
-      background: rgba(210, 153, 34, 0.1);
-      border-left-color: #d29922;
-    }
-    .comparison-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 26px 0;
-      font-size: 0.94rem;
-    }
-    .comparison-table th, .comparison-table td {
-      border: 1px solid #30363d;
-      padding: 12px 14px;
-      text-align: left;
-    }
-    .comparison-table th {
-      background: #161b22;
-      color: #f0f6fc;
-      font-weight: 600;
-    }
-    .comparison-table tr:nth-child(even) {
-      background: #0d1117;
-    }
-    .gui-banner {
-      background: linear-gradient(135deg, rgba(88, 166, 255, 0.12) 0%, rgba(137, 87, 229, 0.12) 100%);
-      border: 1px solid rgba(88, 166, 255, 0.3);
-      border-radius: 12px;
-      padding: 24px;
-      margin: 36px 0;
-      text-align: center;
-    }
-    .gui-banner h3 {
-      font-size: 1.35rem;
-      color: #f0f6fc;
-      margin-top: 0;
-      margin-bottom: 10px;
-    }
-    .gui-banner p {
-      color: #8b949e;
-      margin-bottom: 18px;
-      font-size: 0.98rem;
-    }
-    .gui-banner a.cta-btn {
-      display: inline-block;
-      background: #238636;
-      color: #ffffff;
-      padding: 10px 22px;
-      border-radius: 6px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background 0.2s;
-    }
-    .gui-banner a.cta-btn:hover {
-      background: #2ea043;
-    }
-    .faq-item {
-      background: #161b22;
-      border: 1px solid #30363d;
-      border-radius: 8px;
-      padding: 18px 22px;
-      margin-bottom: 16px;
-    }
-    .faq-item h4 {
-      margin: 0 0 10px;
-      color: #f0f6fc;
-      font-size: 1.08rem;
-    }
-    .faq-item p {
-      margin: 0;
-      color: #8b949e;
-    }
-  </style>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
 <body class="bg-dark text-light">
-  <!-- Top Global Navigation Bar -->
-  <header>
-    <nav class="nav-container" aria-label="Main Navigation">
-      <div class="nav-inner">
-        <a href="../index.html" class="nav-logo" aria-label="SSH Desktop Home">
-          <img src="../assets/images/favicon.svg" alt="SSH Desktop Logo" width="32" height="32" class="nav-logo-img">
-          <span class="nav-logo-text">SSH Desktop</span>
-        </a>
-        <div class="nav-links">
-          <a href="../apps.html" class="nav-link">Features</a>
-          <a href="../alternatives/index.html" class="nav-link">Alternatives</a>
-          <a href="../docs/" class="nav-link">Documentation</a>
-          <a href="index.html" class="nav-link active">Blog</a>
-          <a href="../pricing.html" class="nav-link">Pricing</a>
-          <a href="../download.html" class="btn-primary nav-download-btn">Download</a>
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
+        <span>SSH Desktop</span>
+      </a>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link active fw-semibold">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary text-light d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-secondary gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
         </div>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <main class="blog-article-wrapper">
+  <main class="container py-5" style="max-width: 900px;">
     <!-- Breadcrumb Navigation -->
-    <nav class="blog-breadcrumb" aria-label="Breadcrumbs">
+    <nav class="breadcrumb small mb-3" aria-label="Breadcrumbs">
       <a href="../index.html">Home</a>
       <span>&rsaquo;</span>
       <a href="index.html">Blog</a>
@@ -368,10 +187,10 @@
       <span>PostgreSQL Tuning Guide</span>
     </nav>
 
-    <header class="blog-header">
-      <h1 class="blog-post-title">PostgreSQL Performance Tuning on Linux: 10 Critical Optimizations (2026)</h1>
-      <div class="blog-meta">
-        <span class="blog-meta-tag">Database Performance</span>
+    <header class="border-bottom border-secondary pb-4 mb-4">
+      <h1 class="display-5 fw-bold mb-3">PostgreSQL Performance Tuning on Linux: 10 Critical Optimizations (2026)</h1>
+      <div class="d-flex flex-wrap align-items-center gap-3 small text-secondary">
+        <span class="badge rounded-pill text-bg-primary">Database Performance</span>
         <span>By SSH Desktop Engineering Team</span>
         <span>&bull;</span>
         <span>Updated November 2026</span>
@@ -380,12 +199,12 @@
       </div>
     </header>
 
-    <article class="blog-content">
+    <article class="lh-lg fs-6">
       <p>
         PostgreSQL is renowned for data integrity and feature richness. However, default installations ship with configuration values dating back to hardware standards from the early 2000s—often allocating a meager 128 MB of RAM to shared buffers. In modern production environments with SSD storage and multi-gigabyte memory banks, tuning <code>postgresql.conf</code> can yield a 5x to 20x improvement in query execution speeds.
       </p>
 
-      <div class="callout-box">
+      <div class="alert alert-info border-start border-4 border-info my-4">
         <h4>Executive Summary</h4>
         <p>
           PostgreSQL tuning centers on balancing memory allocations (<code>shared_buffers</code>, <code>work_mem</code>, <code>effective_cache_size</code>) with write-ahead log (WAL) checkpoint thresholds and autovacuum aggression. In this guide, we provide concrete calculation formulas for 8 GB, 16 GB, and 32 GB RAM servers alongside visual database management via <a href="../docs/database-studio.html">SSH Desktop Database GUI</a>.
@@ -398,7 +217,7 @@
       <p>
         Sets the amount of memory PostgreSQL uses for shared memory buffers. Recommended setting: <strong>25% of total server RAM</strong>.
       </p>
-      <pre><code># 8GB RAM Server:
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># 8GB RAM Server:
 shared_buffers = 2GB
 
 # 16GB RAM Server:
@@ -411,27 +230,27 @@ shared_buffers = 8GB</code></pre>
       <p>
         Provides an estimate of memory available for disk caching by both PostgreSQL and the OS kernel. Recommended: <strong>50% to 75% of total server RAM</strong>.
       </p>
-      <pre><code>effective_cache_size = 12GB  # For 16GB RAM server</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>effective_cache_size = 12GB  # For 16GB RAM server</code></pre>
 
       <h3>3. work_mem (Per-Operation Sort Memory)</h3>
       <p>
         Used for internal sort operations and hash tables before writing to temporary disk files.
       </p>
-      <pre><code># Formula: (Total RAM - shared_buffers) / (max_connections * 3)
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Formula: (Total RAM - shared_buffers) / (max_connections * 3)
 work_mem = 32MB</code></pre>
 
       <h3>4. maintenance_work_mem</h3>
       <p>
         Specifies the maximum amount of memory to be used by maintenance operations like <code>VACUUM</code>, <code>CREATE INDEX</code>, and <code>ALTER TABLE</code>:
       </p>
-      <pre><code>maintenance_work_mem = 1GB</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>maintenance_work_mem = 1GB</code></pre>
 
       <h2>2. Write-Ahead Log (WAL) &amp; Checkpoint Tuning</h2>
       <p>
         Aggressive checkpointing causes sudden I/O spikes that stall queries. Smoothing checkpoint execution avoids disk thrashing:
       </p>
 
-      <pre><code># Spread out checkpoints across 90% of the checkpoint interval
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Spread out checkpoints across 90% of the checkpoint interval
 checkpoint_completion_target = 0.9
 
 # Increase maximum WAL volume between automatic checkpoints
@@ -446,34 +265,34 @@ random_page_cost = 1.1</code></pre>
         PostgreSQL uses Multi-Version Concurrency Control (MVCC). Dead row versions must be vacuumed frequently to maintain index density:
       </p>
 
-      <pre><code>autovacuum = on
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>autovacuum = on
 autovacuum_max_workers = 4
 autovacuum_vacuum_scale_factor = 0.05
 autovacuum_analyze_scale_factor = 0.02</code></pre>
 
       <!-- Visual GUI Banner Callout -->
-      <div class="gui-banner">
+      <div class="card bg-primary bg-opacity-10 border-primary rounded-4 p-4 text-center my-4">
         <h3>Connect, Query &amp; Inspect PostgreSQL Over SSH</h3>
         <p>
           Stop struggling with command-line psql tables. SSH Desktop includes a built-in <a href="../docs/database-studio.html" style="color: #58a6ff; font-weight: 600;">PostgreSQL &amp; Database GUI</a> with automated SSH tunneling, table schema visualization, and real-time query execution metrics.
         </p>
-        <a href="../docs/database-studio.html" class="cta-btn">Explore Visual Database GUI &rarr;</a>
+        <a href="../docs/database-studio.html" class="btn btn-success fw-semibold">Explore Visual Database GUI &rarr;</a>
       </div>
 
       <h2>4. Frequently Asked Questions</h2>
-      <div class="faq-item">
+      <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
         <h4>Why is the default postgresql.conf so conservative?</h4>
         <p>
           The default PostgreSQL configuration is deliberately designed to run on virtually any hardware—including minimal 512 MB embedded devices—without failing to start. In production servers with 8 GB to 64+ GB of RAM, running default settings leaves over 90% of available memory unutilized.
         </p>
       </div>
-      <div class="faq-item">
+      <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
         <h4>What percentage of RAM should be assigned to shared_buffers?</h4>
         <p>
           On dedicated Linux database servers, standard practice is to allocate 25% of total physical RAM to shared_buffers. Allocating more than 40% usually leads to diminishing returns and double-buffering contention with the Linux kernel page cache.
         </p>
       </div>
-      <div class="faq-item">
+      <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
         <h4>What is the danger of setting work_mem too high?</h4>
         <p>
           Unlike shared_buffers which is allocated once at startup, work_mem is allocated PER SORT AND HASH OPERATION per active connection. If you set work_mem = 256MB with max_connections = 100, a complex query involving multiple join sorts can exhaust physical RAM and trigger the Linux OOM Killer.
@@ -482,11 +301,11 @@ autovacuum_analyze_scale_factor = 0.02</code></pre>
     </article>
   </main>
 
-  <footer class="site-footer">
+  <footer class="bg-dark text-light border-top border-secondary py-5 mt-5">
     <div class="footer-bottom">
-      <div class="footer-bottom-inner">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small text-secondary">
         <p class="copyright">&copy; 2026 SSH Desktop. All rights reserved.</p>
-        <div class="footer-legal-links">
+        <div class="d-flex flex-wrap gap-3">
           <a href="../privacy.html">Privacy Policy</a>
           <a href="../security.html">Security</a>
           <a href="../changelog.html">Changelog</a>
@@ -494,5 +313,6 @@ autovacuum_analyze_scale_factor = 0.02</code></pre>
       </div>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

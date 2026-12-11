@@ -40,16 +40,12 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Favicon & PWA -->
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#ffffff">
 
-  <!-- Preload & Stylesheet -->
-  <link rel="preload" href="assets/css/style.min.css" as="style">
-  <link rel="stylesheet" href="assets/css/style.min.css">
 
   <!-- Structured Data: SoftwareApplication & FAQPage -->
   <script type="application/ld+json">
@@ -62,7 +58,7 @@
         "name": "SSH Desktop - Raspberry Pi Remote Desktop & SSH Client",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Windows 11, Windows 10, macOS, Linux, Raspberry Pi OS",
-        "softwareVersion": "v2.4.2",
+        "softwareVersion": "v1.0.0",
         "offers": {
           "@type": "Offer",
           "price": "0.00",
@@ -118,89 +114,52 @@
     ]
   }
   </script>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body>
-  <!-- Site Header (Apple-Style Clean) -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="/" class="brand" aria-label="SSH Desktop Homepage">
-        <img src="assets/images/logo.svg" alt="SSH Desktop" width="180" height="38" decoding="async" fetchpriority="high">
+<body class="bg-white text-dark">
+  <header class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top shadow-sm">
+    <div class="container">
+      <a href="/" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
+        <span>SSH Desktop</span>
       </a>
-
-      <!-- Navigation Links -->
-      <nav aria-label="Main Navigation">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="apps.html">Apps</a></li>
-          <li><a href="docs/">Docs</a></li>
-          <li><a href="pricing.html">Pricing</a></li>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="blog/" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
         </ul>
-      </nav>
-
-      <!-- Actions CTA -->
-      <div class="header-actions">
-        <!-- Compact Search Icon Trigger -->
-        <button class="header-search-icon-btn" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)">
-          <span class="search-icon">&#128269;</span>
-          <kbd class="search-kbd">&#8984;K</kbd>
-        </button>
-
-        <!-- GitHub Star Badge -->
-        <a href="https://github.com/sshdesktop/sshdesktop" class="header-github-btn" target="_blank" rel="noopener" aria-label="Star on GitHub">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-          </svg>
-          <span class="gh-star-label">Star</span>
-          <span class="gh-counter" id="navGhStars">14.2k</span>
-        </a>
-
-        <!-- Download CTA -->
-        <a href="download.html" class="btn btn-primary btn-sm header-cta-btn">
-          <span>Download Free</span>
-        </a>
-
-        <!-- Mobile Menu Toggle -->
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-        </button>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-dark d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-light border text-dark gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- Global Command Palette Modal (Ctrl + K) -->
-  <div class="command-palette-overlay" id="commandPaletteOverlay" role="dialog" aria-modal="true" aria-label="Command search" style="display: none;">
-    <div class="command-palette-card">
-      <div class="command-palette-header">
-        <span class="command-search-icon">&#128269;</span>
-        <input type="text" id="commandPaletteInput" class="command-palette-input" placeholder="Type a command, app, or guide... (e.g. Raspberry Pi, Docker, SFTP)" autocomplete="off" spellcheck="false">
-        <div class="command-palette-header-actions">
-          <kbd class="command-esc-badge" id="commandEscBadge" title="Press Escape to close">ESC</kbd>
-          <button type="button" class="command-palette-close-btn" id="commandPaletteClose" aria-label="Close search (ESC)">&times;</button>
-        </div>
-      </div>
-      <div class="command-palette-results" id="commandPaletteResults">
-        <!-- Live dynamic search items -->
-      </div>
-      <div class="command-palette-footer">
-        <span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to navigate</span>
-        <span><kbd>&crarr;</kbd> to open</span>
-        <span><kbd>ESC</kbd> to close</span>
-      </div>
-    </div>
-  </div>
+  
 
   <main>
     <!-- Breadcrumb Bar -->
-    <div class="container breadcrumb-nav">
-      <ol class="breadcrumb-list">
-        <li><a href="/">Home</a></li>
-        <li class="breadcrumb-separator">/</li>
-        <li><a href="enterprise.html">Solutions</a></li>
-        <li class="breadcrumb-separator">/</li>
+    <nav class="container pt-3" aria-label="Breadcrumb"><ol class="breadcrumb small mb-0">
+        <li class="breadcrumb-item"><a href="/">Home</a></li>
+        
+        <li class="breadcrumb-item"><a href="enterprise.html">Solutions</a></li>
+        
         <li class="breadcrumb-active" aria-current="page">Raspberry Pi Remote Desktop &amp; SSH Client</li>
-      </ol>
-    </div>
+      </ol></nav>
 
     <!-- Hero Section -->
     <section class="page-hero" style="padding: 3rem 0 2.5rem; text-align: center;">
@@ -221,7 +180,7 @@
           <a href="download.html" class="btn btn-primary" style="padding: 0.85rem 1.85rem; font-size: 1rem; font-weight: 600; border-radius: 10px; background: #e11d48; border-color: #e11d48;">
             <span>&#128230; Download Free for Windows &amp; Mac</span>
           </a>
-          <a href="#quickstart" class="btn btn-secondary" style="padding: 0.85rem 1.75rem; font-size: 1rem; font-weight: 600; border-radius: 10px;">
+          <a href="#quickstart" class="btn btn-outline-secondary" style="padding: 0.85rem 1.75rem; font-size: 1rem; font-weight: 600; border-radius: 10px;">
             <span>How to Connect from Windows &rarr;</span>
           </a>
         </div>
@@ -249,7 +208,7 @@
     </section>
 
     <!-- Quickstart Runbook -->
-    <section class="section" id="quickstart" style="padding: 3.5rem 0; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+    <section class="py-5" id="quickstart" style="padding: 3.5rem 0; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
       <div class="container">
         <div style="max-width: 900px; margin: 0 auto;">
           <div style="text-align: center; margin-bottom: 2.5rem;">
@@ -305,7 +264,7 @@
     </section>
 
     <!-- Why SSH Desktop is Superior for Raspberry Pi -->
-    <section class="section" style="padding: 3.5rem 0;">
+    <section class="py-5" style="padding: 3.5rem 0;">
       <div class="container">
         <div style="max-width: 900px; margin: 0 auto;">
           <div style="text-align: center; margin-bottom: 2.5rem;">
@@ -349,7 +308,7 @@
     </section>
 
     <!-- FAQ Section -->
-    <section class="section" style="padding: 3.5rem 0; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+    <section class="py-5" style="padding: 3.5rem 0; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
       <div class="container">
         <div style="max-width: 860px; margin: 0 auto;">
           <div style="text-align: center; margin-bottom: 2.5rem;">
@@ -392,9 +351,9 @@
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
           <a href="download.html" class="btn btn-primary" style="padding: 0.85rem 2rem; font-size: 1.05rem; font-weight: 700; background: #e11d48; border-color: #e11d48;">
-            Download Free v2.4.2
+            Download Free v1.0.0
           </a>
-          <a href="ssh-remote-desktop.html" class="btn btn-secondary" style="padding: 0.85rem 1.75rem; font-size: 1.05rem; font-weight: 600; color: #ffffff; border-color: #fda4af;">
+          <a href="ssh-remote-desktop.html" class="btn btn-outline-secondary" style="padding: 0.85rem 1.75rem; font-size: 1.05rem; font-weight: 600; color: #ffffff; border-color: #fda4af;">
             Explore SSH Remote Desktop &rarr;
           </a>
         </div>
@@ -403,28 +362,28 @@
   </main>
 
   <!-- Site Footer Placeholder -->
-  <footer class="site-footer">
+  <footer class="bg-light text-dark border-top py-5 mt-5">
     <div class="container">
       <!-- Pre-Footer Call to Action Card -->
-      <div class="footer-cta-card">
+      <div class="card bg-primary text-white rounded-4 p-4 p-md-5 mb-5 border-0 shadow">
         <div class="footer-cta-content">
-          <div class="footer-cta-badge"><span class="status-pulse-dot"></span> Next-Gen Linux Administration</div>
-          <h3 class="footer-cta-title">Manage Your Entire Linux Fleet with macOS Elegance</h3>
-          <p class="footer-cta-desc">Agentless, client-side macOS Sonoma desktop shell with 25 built-in server administration tools. Connect directly over pure, encrypted SSH &mdash; zero open web ports and zero idle server RAM.</p>
-          <div class="footer-cta-tags">
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> 0% Idle Server RAM</span>
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> 256-Bit AES SSH Encryption</span>
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> Windows &bull; macOS &bull; Linux</span>
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> 100% Free &amp; Open Source</span>
+          <div class="badge rounded-pill text-bg-light text-primary mb-2"><span class="status-pulse-dot"></span> Next-Gen Linux Administration</div>
+          <h3 class="h3 fw-bold mb-2">Manage Your Entire Linux Fleet with macOS Elegance</h3>
+          <p class="opacity-75 mb-3">Agentless, client-side macOS Sonoma desktop shell with 25 built-in server administration tools. Connect directly over pure, encrypted SSH &mdash; zero open web ports and zero idle server RAM.</p>
+          <div class="d-flex flex-wrap gap-2 mb-3 small">
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> 0% Idle Server RAM</span>
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> 256-Bit AES SSH Encryption</span>
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> Windows &bull; macOS &bull; Linux</span>
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> 100% Free &amp; Open Source</span>
           </div>
         </div>
-        <div class="footer-cta-actions">
-          <a href="download.html" class="footer-download-btn">
+        <div class="d-flex flex-wrap gap-2">
+          <a href="download.html" class="btn btn-light fw-bold text-primary">
             <span>&#128230; Download Free</span>
-            <small>v2.4.2 &bull; All Operating Systems</small>
+            <small>v1.0.0 &bull; All Operating Systems</small>
           </a>
-          <a href="https://github.com/sshdesktop/sshdesktop" class="footer-github-btn" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-outline-light fw-semibold" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
             <span>Star on GitHub</span>
             <span class="gh-counter">14.2k</span>
           </a>
@@ -432,14 +391,14 @@
       </div>
 
       <!-- Main 5-Column Navigation Grid -->
-      <div class="footer-grid">
+      <div class="row g-4">
         <!-- Brand & Mission Column -->
-        <div class="footer-brand-col">
-          <a href="/" class="footer-brand-logo" aria-label="SSH Desktop Homepage">
-            <img src="assets/images/logo.svg" alt="SSH Desktop" width="180" height="38" loading="lazy" decoding="async">
-            <span class="footer-version-tag">v2.4.2</span>
+        <div class="col-12 col-lg-4">
+          <a href="/" class="d-inline-flex align-items-center text-decoration-none fw-bold mb-2" aria-label="SSH Desktop Homepage">
+            <img src="assets/images/icon-192.png" alt="SSH Desktop Logo" width="32" height="32" class="rounded-2">
+            <span class="badge text-bg-primary ms-2">v1.0.0</span>
           </a>
-          <p class="footer-mission-text">
+          <p class="small text-secondary my-2">
             The open-source, client-side macOS Sonoma desktop shell for Linux servers. Manage 10+ remote servers with full PTY terminal, dual-pane SFTP, Monaco editor, Docker GUI, and 12+ database engines over pure SSH.
           </p>
 
@@ -448,22 +407,22 @@
             <span>Client Engine: <strong>All Systems Operational</strong></span>
           </div>
 
-          <div class="footer-distro-chips">
-            <span class="distro-chip">Ubuntu</span>
-            <span class="distro-chip">Debian</span>
-            <span class="distro-chip">RHEL</span>
-            <span class="distro-chip">CentOS</span>
-            <span class="distro-chip">Fedora</span>
-            <span class="distro-chip">Rocky</span>
-            <span class="distro-chip">Arch</span>
-            <span class="distro-chip">Alpine</span>
-            <span class="distro-chip">macOS</span>
-            <span class="distro-chip">Windows 11</span>
+          <div class="d-flex flex-wrap gap-1 mt-2">
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Ubuntu</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Debian</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">RHEL</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">CentOS</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Fedora</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Rocky</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Arch</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Alpine</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">macOS</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Windows 11</span>
           </div>
         </div>
 
         <!-- Col 2: 25-App Suite (Core) -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>25-App Suite (Core)</h4>
           <ul>
             <li><a href="docs/cloud-desktop.html">App 01: macOS Sonoma Shell</a></li>
@@ -483,7 +442,7 @@
         </div>
 
         <!-- Col 3: Advanced App Suite -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>Advanced Apps</h4>
           <ul>
             <li><a href="docs/network-port-auditor.html">App 13: Port &amp; Socket Auditor</a></li>
@@ -503,7 +462,7 @@
         </div>
 
         <!-- Col 4: Solutions & Comparisons -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>Enterprise &amp; Solutions</h4>
           <ul>
                         <li><a href="rdp-over-ssh.html">RDP over SSH Tunnel Manager</a></li>
@@ -526,7 +485,7 @@
         </div>
 
         <!-- Col 5: Downloads & Resources -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>Downloads &amp; Docs</h4>
           <ul>
             <li><a href="download.html">Download Center (All OS)</a></li>
@@ -538,12 +497,13 @@
             <li><a href="security.html">Zero-Knowledge Security</a></li>
             <li><a href="pricing.html">Open-Source License</a></li>
             <li><a href="privacy.html">Privacy &amp; Security Policy</a></li>
-            <li><a href="faq.html">Frequently Asked Questions</a></li>
+            <li><a href="docs/faq.html">Frequently Asked Questions</a></li>
           </ul>
         </div>
       </div>
   </footer>
 
   <script src="assets/js/core.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

@@ -10,16 +10,6 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const CSS_DIR = path.join(ROOT_DIR, 'assets', 'css');
 const JS_DIR = path.join(ROOT_DIR, 'assets', 'js');
 
-function minifyCSS(css) {
-  return css
-    .replace(/\/\*[\s\S]*?\*\//g, '')
-    .replace(/\s*([\{\}\:\;\,])\s*/g, '$1')
-    .replace(/\r?\n|\r/g, '')
-    .replace(/\s+/g, ' ')
-    .replace(/;\}/g, '}')
-    .trim();
-}
-
 function minifyJS(js) {
   return js
     .replace(/\/\*[\s\S]*?\*\//g, '')
@@ -32,6 +22,9 @@ function minifyJS(js) {
 
 console.log('--- Step 1: Code-Splitting JavaScript ---');
 const mainJs = fs.readFileSync(path.join(JS_DIR, 'main.js'), 'utf8');
+const minMainJs = minifyJS(mainJs);
+fs.writeFileSync(path.join(JS_DIR, 'main.min.js'), minMainJs, 'utf8');
+console.log(`  -> assets/js/main.min.js: ${(Buffer.byteLength(minMainJs) / 1024).toFixed(1)} KB`);
 
 // 1. Core JS (Mobile menu, OS detection, copy buttons, announcement, back to top, FAQ)
 const coreJs = `/**
@@ -44,7 +37,32 @@ document.addEventListener('DOMContentLoaded', () => {
   detectUserOS();
   initBackToTop();
   initFAQAccordion();
+  initLazyCommandPalette();
 });
+
+function initLazyCommandPalette() {
+  const triggerBtn = document.getElementById('headerSearchTrigger');
+  let loading = false;
+  function loadPalette(openAfter) {
+    if (typeof initCommandPalette === 'function') return;
+    if (loading) return;
+    loading = true;
+    const isSubdir = /\/(docs|blog|alternatives)\//.test(window.location.pathname);
+    const s = document.createElement('script');
+    s.src = (isSubdir ? '../' : '') + 'assets/js/command-palette.min.js';
+    s.onload = () => { if (openAfter && triggerBtn) triggerBtn.click(); };
+    document.body.appendChild(s);
+  }
+  if (triggerBtn) triggerBtn.addEventListener('click', () => loadPalette(true), { once: true });
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      if (typeof initCommandPalette !== 'function') {
+        e.preventDefault();
+        loadPalette(true);
+      }
+    }
+  });
+}
 
 function initMobileMenu() {
   const mobileToggle = document.getElementById('mobileToggle');
@@ -230,10 +248,10 @@ function initTerminalTabs() {
     tab.addEventListener('click', () => {
       const target = tab.getAttribute('data-tab');
       tabs.forEach(t => t.classList.remove('active'));
-      panes.forEach(p => p.classList.remove('active'));
+      panes.forEach(p => { p.classList.remove('active'); p.classList.add('d-none'); });
       tab.classList.add('active');
       const targetPane = document.getElementById('pane-' + target);
-      if (targetPane) targetPane.classList.add('active');
+      if (targetPane) { targetPane.classList.add('active'); targetPane.classList.remove('d-none'); }
     });
   });
 }
@@ -246,10 +264,4 @@ ${sonomaCode}
   console.log(`  -> assets/js/homepage.min.js: ${(Buffer.byteLength(minHomeJs) / 1024).toFixed(1)} KB`);
 }
 
-console.log('\n--- Step 2: Code-Splitting CSS ---');
-const styleCss = fs.readFileSync(path.join(CSS_DIR, 'style.css'), 'utf8');
-const minStyleCss = minifyCSS(styleCss);
-fs.writeFileSync(path.join(CSS_DIR, 'style.min.css'), minStyleCss, 'utf8');
-console.log(`  -> assets/css/style.min.css: ${(Buffer.byteLength(minStyleCss) / 1024).toFixed(1)} KB`);
-
-console.log('\n✅ Code splitting completed successfully!');
+console.log('\n✅ JS Code splitting completed successfully!');

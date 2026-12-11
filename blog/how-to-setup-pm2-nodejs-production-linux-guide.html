@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,12 +24,8 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Icons -->
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="../assets/css/style.min.css">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -63,7 +59,7 @@
         "url": "https://sshdesktop.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://sshdesktop.com/assets/images/favicon.svg"
+          "url": "https://sshdesktop.com/assets/images/icon-192.png"
         }
       },
       "image": {
@@ -130,28 +126,45 @@
   ]
 }
   </script>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased">
-  <!-- Navigation Header -->
-  <header class="blog-nav-header">
-    <div class="blog-nav-container">
-      <a href="../index.html" class="blog-nav-logo">
-        <img src="../assets/images/favicon.svg" alt="SSH Desktop Logo" width="32" height="32" class="blog-logo-img">
+<body class="bg-dark text-light">
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
         <span>SSH Desktop</span>
       </a>
-      <nav class="blog-nav-links">
-        <a href="../apps.html">Features</a>
-        <a href="../docs/">Docs</a>
-        <a href="index.html" class="active">Blog</a>
-        <a href="../download.html" class="blog-btn-cta">Download App</a>
-      </nav>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link active fw-semibold">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary text-light d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-secondary gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- Main Article Body -->
-  <main class="blog-article-wrapper">
+  <main class="container py-5" style="max-width: 900px;">
     <!-- Breadcrumb -->
-    <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb small mb-3" aria-label="Breadcrumb">
       <ol>
         <li><a href="../index.html">Home</a></li>
         <li><a href="index.html">Blog</a></li>
@@ -160,25 +173,25 @@
     </nav>
 
     <article class="blog-post-content">
-      <header class="blog-post-header">
-        <div class="blog-post-meta">
-          <span class="blog-post-tag">Node.js & DevOps</span>
+      <header class="border-bottom border-secondary pb-4 mb-4">
+        <div class="d-flex flex-wrap align-items-center gap-3 small text-secondary mb-2">
+          <span class="badge rounded-pill text-bg-primary">Node.js & DevOps</span>
           <time datetime="2026-11-16">2026-11-16</time>
           <span>&bull;</span>
           <span>11 min read</span>
         </div>
-        <h1 class="blog-post-h1">How to Set Up PM2 for Node.js in Production on Linux: 2026 Guide</h1>
+        <h1 class="display-5 fw-bold mb-3">How to Set Up PM2 for Node.js in Production on Linux: 2026 Guide</h1>
       </header>
 
-      <div class="blog-post-body">
+      <div class="lh-lg fs-6">
         
-      <p class="blog-lead">
+      <p class="lead mb-4">
         Node.js is blazingly fast for asynchronous I/O, but by default it runs as a single-threaded process. If an unhandled exception triggers a crash or if heavy CPU work blocks the event loop, your entire application goes down. <strong>PM2</strong> is the production process manager of choice for Node.js, providing built-in clustering across CPU cores, zero-downtime hot reloads, automatic systemd resurrection, and log rotation. Learn how to configure PM2 on Linux in 2026.
       </p>
 
       <h2>Step 1: Install PM2 Globally via npm</h2>
       <p>Ensure Node.js and npm are installed, then install PM2 globally:</p>
-      <pre><code>sudo npm install -g pm2
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo npm install -g pm2
 
 # Verify version
 pm2 -v</code></pre>
@@ -187,10 +200,10 @@ pm2 -v</code></pre>
       <p>
         Instead of running in single-threaded fork mode, launch your application utilizing all available CPU cores:
       </p>
-      <pre><code># Start application using all CPU cores with automatic load balancing
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Start application using all CPU cores with automatic load balancing
 pm2 start server.js --name "api-backend" -i max</code></pre>
       <p>Or create a declarative production configuration file (<code>ecosystem.config.js</code>):</p>
-      <pre><code>module.exports = {
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>module.exports = {
   apps: [{
     name: 'api-backend',
     script: './dist/index.js',
@@ -204,20 +217,20 @@ pm2 start server.js --name "api-backend" -i max</code></pre>
   }]
 };</code></pre>
       <p>Start using the ecosystem file:</p>
-      <pre><code>pm2 start ecosystem.config.js --env production</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>pm2 start ecosystem.config.js --env production</code></pre>
 
       <h2>Step 3: Enable Zero-Downtime Hot Reloads</h2>
       <p>
         When deploying new code releases, never use <code>pm2 restart</code> which drops connections. Use rolling reloads:
       </p>
-      <pre><code># Rolling reload: zero dropped HTTP packets
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Rolling reload: zero dropped HTTP packets
 pm2 reload api-backend</code></pre>
 
       <h2>Step 4: Configure Automatic Reboot Persistence with Systemd</h2>
       <p>
         To ensure PM2 resurrects your Node.js processes automatically after server reboots or kernel upgrades:
       </p>
-      <pre><code># Generate and install systemd startup hook
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Generate and install systemd startup hook
 pm2 startup systemd
 
 # (Copy and execute the sudo command PM2 outputs, for example:)
@@ -230,14 +243,14 @@ pm2 save</code></pre>
       <p>
         PM2 writes application stdout and stderr logs to <code>~/.pm2/logs/</code>. Install the official logrotate module to prevent disk exhaustion:
       </p>
-      <pre><code>pm2 install pm2-logrotate
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>pm2 install pm2-logrotate
 pm2 set pm2-logrotate:max_size 50M
 pm2 set pm2-logrotate:retain 10
 pm2 set pm2-logrotate:compress true</code></pre>
 
       <h2>Step 6: Real-Time Process Monitoring</h2>
       <p>View CPU and memory metrics per worker in real time:</p>
-      <pre><code>pm2 monit</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>pm2 monit</code></pre>
 
       <h2>Manage Node.js Fleets Visually with SSH Desktop</h2>
       <p>
@@ -256,42 +269,43 @@ pm2 set pm2-logrotate:compress true</code></pre>
         <h2>Frequently Asked Questions</h2>
         <div class="faq-accordion">
           
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">Why should I run Node.js with PM2 in Cluster Mode instead of Fork Mode?</h3>
           <p class="faq-answer">Node.js runs on a single thread by default. On a 4-core or 8-core CPU, Fork mode only utilizes 1 core, wasting 75%–87% of server compute capacity. PM2 Cluster mode (pm2 start app.js -i max) spawns worker processes across all available CPU cores, sharing the network port and multiplying request throughput.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">What is the difference between pm2 restart and pm2 reload?</h3>
           <p class="faq-answer">pm2 restart terminates all worker processes simultaneously and restarts them, causing brief downtime. pm2 reload performs a rolling zero-downtime reload: it spawns a new worker, waits for it to listen, and then shuts down the old worker sequentially.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">How do I ensure PM2 restarts all Node.js applications after a server reboot?</h3>
           <p class="faq-answer">Run pm2 startup to generate and configure a systemd service unit. Then run pm2 save to freeze your current active process list into ~/.pm2/dump.pm2. Upon system reboot, systemd automatically resurrects your entire process tree.</p>
         </div>
         </div>
 
         <!-- Conversion Card -->
-        <div class="blog-cta-box">
+        <div class="card bg-primary bg-opacity-10 border-primary rounded-4 p-4 text-center my-4">
           <h3>Manage Linux Servers with Visual Simplicity</h3>
           <p>
             Tired of juggling terminal windows and typing repetitive commands? SSH Desktop combines an ultra-fast terminal with native SFTP, background tunnels, visual reverse proxy management, and real-time system monitoring.
           </p>
-          <a href="../download.html" class="blog-cta-button">Download SSH Desktop Free &rarr;</a>
+          <a href="../download.html" class="btn btn-primary fw-semibold">Download SSH Desktop Free &rarr;</a>
         </div>
       </div>
     </article>
   </main>
 
   <!-- Footer -->
-  <footer class="blog-footer">
-    <div class="blog-footer-container">
+  <footer class="bg-dark text-light border-top border-secondary py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small text-secondary">
       <p>&copy; 2026 SSH Desktop. All rights reserved. Free, open, and privacy-focused Linux management.</p>
-      <div class="blog-footer-links">
+      <div class="d-flex flex-wrap gap-3">
         <a href="../privacy.html">Privacy Policy</a>
         <a href="../terms.html">Terms of Service</a>
         <a href="../contact.html">Contact Us</a>
       </div>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

@@ -113,7 +113,6 @@ const metaFiles = [
   'ai.txt',
   'llms.txt',
   '_headers',
-  '_redirects',
   'nginx-production.conf',
   'site.webmanifest',
   'favicon.ico',

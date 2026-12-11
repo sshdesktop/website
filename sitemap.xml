@@ -1543,16 +1543,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/cheat-sheet.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>The Ultimate Linux Server &amp; SSH Key Cheat Sheet (2026 Reference)</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/cloud.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1623,16 +1613,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/installation.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Install SSH Desktop on macOS, Windows &amp; Linux - Setup Guide</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/knowledge-base.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1640,16 +1620,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>Linux Server Administration &amp;amp; SSH Troubleshooting Knowledge Base | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/quickstart.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>SSH Desktop 3-Minute Quickstart Guide - Fast Server Onboarding</image:title>
     </image:image>
   </url>
   <url>
@@ -1703,16 +1673,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sshdesktop.com/tutorials.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>SSH Desktop Step-by-Step Tutorials &amp; Server Management Guides</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sshdesktop.com/web-ssh-client.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1750,16 +1710,6 @@
     <image:image>
       <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
       <image:title>Contact &amp;amp; Support - GitHub Issues &amp;amp; Inquiries | SSH Desktop</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://sshdesktop.com/faq.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.60</priority>
-    <image:image>
-      <image:loc>https://sshdesktop.com/assets/images/og-image.png</image:loc>
-      <image:title>Frequently Asked Questions (FAQ) &amp;amp; Knowledge Base | SSH Desktop</image:title>
     </image:image>
   </url>
   <url>

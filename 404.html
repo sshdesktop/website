@@ -7,122 +7,69 @@
   <meta name="description" content="The page you're looking for doesn't exist. Return to SSH Desktop to explore the free GUI SSH client for Windows, macOS and Linux.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://sshdesktop.com/404.html">
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.min.css">
-  <style>
-    .error-page {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 70vh;
-      text-align: center;
-      padding: 40px 20px;
-    }
-    .error-code {
-      font-size: 8rem;
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1;
-      background: linear-gradient(135deg, #0071e3 0%, #ff5e3a 50%, #ff9500 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 16px;
-    }
-    .error-title {
-      font-size: 1.75rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 12px;
-    }
-    .error-desc {
-      font-size: 1.1rem;
-      color: var(--text-muted);
-      max-width: 520px;
-      margin: 0 auto 32px;
-      line-height: 1.6;
-    }
-    .error-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      justify-content: center;
-    }
-    .error-links {
-      margin-top: 40px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px 28px;
-      justify-content: center;
-      font-size: 0.95rem;
-    }
-    .error-links a {
-      color: var(--accent-cyan);
-      font-weight: 500;
-    }
-    @media (max-width: 480px) {
-      .error-code { font-size: 5rem; }
-      .error-title { font-size: 1.35rem; }
-      .error-actions { flex-direction: column; width: 100%; max-width: 280px; }
-      .error-actions .btn { width: 100%; }
-    }
-  </style>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body>
+<body class="bg-white text-dark">
 
-  <!-- Site Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="/" class="brand" aria-label="SSH Desktop Homepage">
-        <img src="assets/images/logo.svg" alt="SSH Desktop" width="180" height="38" decoding="async">
+  <header class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top shadow-sm">
+    <div class="container">
+      <a href="/" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
+        <span>SSH Desktop</span>
       </a>
-      <nav aria-label="Main Navigation">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="apps.html">Apps</a></li>
-          <li><a href="docs/">Docs</a></li>
-          <li><a href="pricing.html">Pricing</a></li>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="blog/" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
         </ul>
-      </nav>
-      <div class="header-actions">
-        <a href="download.html" class="btn btn-primary btn-sm header-cta-btn">
-          <span>Download Free</span>
-        </a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-        </button>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-dark d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-light border text-dark gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="error-page">
-      <div class="error-code">404</div>
-      <h1 class="error-title">Page Not Found</h1>
-      <p class="error-desc">
+    <section class="container py-5 text-center my-5">
+      <div class="display-1 fw-bold text-primary mb-2">404</div>
+      <h1 class="h2 fw-bold mb-3">Page Not Found</h1>
+      <p class="lead text-secondary mx-auto mb-4" style="max-width:520px;">
         The page you're looking for doesn't exist or has been moved. Let's get you back on track.
       </p>
-      <div class="error-actions">
+      <div class="d-flex justify-content-center gap-3 flex-wrap mb-4">
         <a href="/" class="btn btn-primary btn-lg">Back to Homepage</a>
-        <a href="download.html" class="btn btn-secondary btn-lg">Download SSH Desktop</a>
+        <a href="download.html" class="btn btn-outline-secondary btn-lg">Download SSH Desktop</a>
       </div>
-      <div class="error-links">
+      <div class="d-flex justify-content-center gap-4 flex-wrap small">
         <a href="apps.html">25 Built-in Apps</a>
         <a href="apps.html">Features</a>
         <a href="docs/">Documentation</a>
-        <a href="faq.html">FAQ</a>
+        <a href="docs/faq.html">FAQ</a>
         <a href="https://github.com/sshdesktop/sshdesktop" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="bg-light text-dark border-top py-5 mt-5">
     <div class="container">
-      <div class="footer-bottom-bar">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-3 border-top small text-secondary">
         <div class="footer-bottom-left">
           <p>&copy; 2026 SSH Desktop Inc. Licensed under Apache 2.0 / MIT.</p>
         </div>
@@ -131,5 +78,6 @@
   </footer>
 
   <script src="assets/js/core.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

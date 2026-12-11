@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,12 +24,8 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Icons -->
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="../assets/css/style.min.css">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -63,7 +59,7 @@
         "url": "https://sshdesktop.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://sshdesktop.com/assets/images/favicon.svg"
+          "url": "https://sshdesktop.com/assets/images/icon-192.png"
         }
       },
       "image": {
@@ -130,28 +126,45 @@
   ]
 }
   </script>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased">
-  <!-- Navigation Header -->
-  <header class="blog-nav-header">
-    <div class="blog-nav-container">
-      <a href="../index.html" class="blog-nav-logo">
-        <img src="../assets/images/favicon.svg" alt="SSH Desktop Logo" width="32" height="32" class="blog-logo-img">
+<body class="bg-dark text-light">
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
         <span>SSH Desktop</span>
       </a>
-      <nav class="blog-nav-links">
-        <a href="../apps.html">Features</a>
-        <a href="../docs/">Docs</a>
-        <a href="index.html" class="active">Blog</a>
-        <a href="../download.html" class="blog-btn-cta">Download App</a>
-      </nav>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link active fw-semibold">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary text-light d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-secondary gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- Main Article Body -->
-  <main class="blog-article-wrapper">
+  <main class="container py-5" style="max-width: 900px;">
     <!-- Breadcrumb -->
-    <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb small mb-3" aria-label="Breadcrumb">
       <ol>
         <li><a href="../index.html">Home</a></li>
         <li><a href="index.html">Blog</a></li>
@@ -160,19 +173,19 @@
     </nav>
 
     <article class="blog-post-content">
-      <header class="blog-post-header">
-        <div class="blog-post-meta">
-          <span class="blog-post-tag">SSL & Domains</span>
+      <header class="border-bottom border-secondary pb-4 mb-4">
+        <div class="d-flex flex-wrap align-items-center gap-3 small text-secondary mb-2">
+          <span class="badge rounded-pill text-bg-primary">SSL & Domains</span>
           <time datetime="2026-11-16">2026-11-16</time>
           <span>&bull;</span>
           <span>11 min read</span>
         </div>
-        <h1 class="blog-post-h1">How to Set Up Let's Encrypt Wildcard SSL with Certbot (DNS-01 Guide)</h1>
+        <h1 class="display-5 fw-bold mb-3">How to Set Up Let's Encrypt Wildcard SSL with Certbot (DNS-01 Guide)</h1>
       </header>
 
-      <div class="blog-post-body">
+      <div class="lh-lg fs-6">
         
-      <p class="blog-lead">
+      <p class="lead mb-4">
         When managing SaaS platforms, multi-tenant customer applications, or staging environments, requesting separate SSL certificates for every new subdomain is tedious and triggers Let's Encrypt rate limits. A single wildcard certificate (<code>*.example.com</code>) covers unlimited subdomains under one cryptographic key. Learn how to automate wildcard SSL generation using Certbot and DNS-01 validation in 2026.
       </p>
 
@@ -183,7 +196,7 @@
 
       <h2>Step 1: Install Certbot and Cloudflare DNS Plugin</h2>
       <p>Install the certbot snap package with the official Cloudflare plugin:</p>
-      <pre><code>sudo snap install --classic certbot
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo snap install --classic certbot
 sudo snap set certbot trust-plugin-with-root=ok
 sudo snap install certbot-dns-cloudflare</code></pre>
 
@@ -192,16 +205,16 @@ sudo snap install certbot-dns-cloudflare</code></pre>
         In your Cloudflare dashboard, navigate to <strong>My Profile &gt; API Tokens &gt; Create Token</strong>. Use the <em>Edit Zone DNS</em> template, restrict permissions to <code>Zone - DNS - Edit</code>, and restrict Zone Resources to your specific domain.
       </p>
       <p>Store the token on your server with strict permissions:</p>
-      <pre><code>sudo mkdir -p /etc/letsencrypt
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo mkdir -p /etc/letsencrypt
 sudo nano /etc/letsencrypt/cloudflare.ini</code></pre>
       <p>Add your API token:</p>
-      <pre><code>dns_cloudflare_api_token = 1234567890abcdef1234567890abcdef12345678</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>dns_cloudflare_api_token = 1234567890abcdef1234567890abcdef12345678</code></pre>
       <p>Protect the file so only root can read it:</p>
-      <pre><code>sudo chmod 600 /etc/letsencrypt/cloudflare.ini</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo chmod 600 /etc/letsencrypt/cloudflare.ini</code></pre>
 
       <h2>Step 3: Request the Wildcard Certificate</h2>
       <p>Execute Certbot targeting both the apex domain and the wildcard pattern:</p>
-      <pre><code>sudo certbot certonly \
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo certbot certonly \
   --dns-cloudflare \
   --dns-cloudflare-credentials /etc/letsencrypt/cloudflare.ini \
   --dns-cloudflare-propagation-seconds 30 \
@@ -217,7 +230,7 @@ sudo nano /etc/letsencrypt/cloudflare.ini</code></pre>
 
       <h2>Step 4: Configure Nginx to Use the Wildcard Certificate</h2>
       <p>You can now reference this single certificate across all server blocks:</p>
-      <pre><code># Handles api.example.com, app.example.com, admin.example.com, etc.
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Handles api.example.com, app.example.com, admin.example.com, etc.
 server {
     listen 443 ssl http2;
     server_name ~^(?&lt;subdomain&gt;.+)\.example\.com$;
@@ -233,11 +246,11 @@ server {
 
       <h2>Step 5: Automated Renewal Hook</h2>
       <p>Test automatic renewal with a dry run:</p>
-      <pre><code>sudo certbot renew --dry-run</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo certbot renew --dry-run</code></pre>
       <p>Configure Nginx to reload automatically after renewals in <code>/etc/letsencrypt/renewal-hooks/deploy/reload-nginx.sh</code>:</p>
-      <pre><code>#!/usr/bin/env bash
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>#!/usr/bin/env bash
 systemctl reload nginx</code></pre>
-      <pre><code>sudo chmod +x /etc/letsencrypt/renewal-hooks/deploy/reload-nginx.sh</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo chmod +x /etc/letsencrypt/renewal-hooks/deploy/reload-nginx.sh</code></pre>
 
       <h2>Manage Multi-Domain SSL Fleets with SSH Desktop</h2>
       <p>
@@ -256,42 +269,43 @@ systemctl reload nginx</code></pre>
         <h2>Frequently Asked Questions</h2>
         <div class="faq-accordion">
           
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">Why can't I generate a wildcard certificate using HTTP-01 webroot challenge?</h3>
           <p class="faq-answer">The ACME specification strictly mandates DNS-01 verification for wildcard certificates (*.domain.com). Proving ownership of an arbitrary subdomain requires creating a TXT record (_acme-challenge.domain.com) in the authoritative DNS zone, which standard webroot file placement cannot prove.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">Can Certbot automatically renew wildcard certificates without manual DNS intervention?</h3>
           <p class="faq-answer">Yes. By installing a DNS plugin (such as certbot-dns-cloudflare or certbot-dns-route53) and providing scoped DNS API credentials, Certbot creates the TXT record, validates ownership, deletes the record, and reloads Nginx automatically every 60 days.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">Does a wildcard certificate for *.example.com also cover the root apex domain example.com?</h3>
           <p class="faq-answer">No. A certificate for *.example.com only covers subdomains (e.g., app.example.com, api.example.com). Always request both domains in a single command: -d example.com -d "*.example.com".</p>
         </div>
         </div>
 
         <!-- Conversion Card -->
-        <div class="blog-cta-box">
+        <div class="card bg-primary bg-opacity-10 border-primary rounded-4 p-4 text-center my-4">
           <h3>Manage Linux Servers with Visual Simplicity</h3>
           <p>
             Tired of juggling terminal windows and typing repetitive commands? SSH Desktop combines an ultra-fast terminal with native SFTP, background tunnels, visual reverse proxy management, and real-time system monitoring.
           </p>
-          <a href="../download.html" class="blog-cta-button">Download SSH Desktop Free &rarr;</a>
+          <a href="../download.html" class="btn btn-primary fw-semibold">Download SSH Desktop Free &rarr;</a>
         </div>
       </div>
     </article>
   </main>
 
   <!-- Footer -->
-  <footer class="blog-footer">
-    <div class="blog-footer-container">
+  <footer class="bg-dark text-light border-top border-secondary py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small text-secondary">
       <p>&copy; 2026 SSH Desktop. All rights reserved. Free, open, and privacy-focused Linux management.</p>
-      <div class="blog-footer-links">
+      <div class="d-flex flex-wrap gap-3">
         <a href="../privacy.html">Privacy Policy</a>
         <a href="../terms.html">Terms of Service</a>
         <a href="../contact.html">Contact Us</a>
       </div>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>
