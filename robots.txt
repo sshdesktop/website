@@ -11,7 +11,6 @@ Allow: /assets/css/
 Allow: /assets/js/
 Allow: /assets/images/
 Allow: /site.webmanifest
-Allow: /favicon.svg
 Allow: /feed.xml
 Allow: /blog/feed.xml
 

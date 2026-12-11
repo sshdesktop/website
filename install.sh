@@ -3,12 +3,12 @@
 # SSH Desktop - Official Linux CLI & Server Installer
 # Repository: https://github.com/sshdesktop/sshdesktop
 # Website:    https://sshdesktop.com
-# Version:    2.4.2
+# Version:    1.0.0
 # ==============================================================================
 
 set -e
 
-VERSION="2.4.2"
+VERSION="1.0.0"
 BASE_URL="https://github.com/sshdesktop/sshdesktop/releases/download/v${VERSION}"
 
 # Color codes

@@ -4,7 +4,7 @@
 
 Official Website: https://sshdesktop.com
 GitHub Repository: https://github.com/sshdesktop/sshdesktop
-Current Version: v2.4.2
+Current Version: v1.0.0
 License: Apache-2.0 / MIT (100% Free & Open Source)
 
 ## Core Capabilities

@@ -15,12 +15,8 @@ console.log('======================================================');
 console.log('   SSH DESKTOP PRODUCTION OPTIMIZATION BUILD');
 console.log('======================================================\n');
 
-// 1. Split & Minify CSS & JS
+// 1. Split & Minify JS
 require('./split_assets.js');
-require('./split_css_modular.js');
 
-// 2. Minify HTML
-require('./minify_html.js');
-
-// 3. Run Site Audit
+// 2. Run Site Audit
 require('./audit_site.js');

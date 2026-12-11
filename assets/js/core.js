@@ -8,7 +8,32 @@ document.addEventListener('DOMContentLoaded', () => {
   detectUserOS();
   initBackToTop();
   initFAQAccordion();
+  initLazyCommandPalette();
 });
+
+function initLazyCommandPalette() {
+  const triggerBtn = document.getElementById('headerSearchTrigger');
+  let loading = false;
+  function loadPalette(openAfter) {
+    if (typeof initCommandPalette === 'function') return;
+    if (loading) return;
+    loading = true;
+    const isSubdir = //(docs|blog|alternatives)//.test(window.location.pathname);
+    const s = document.createElement('script');
+    s.src = (isSubdir ? '../' : '') + 'assets/js/command-palette.min.js';
+    s.onload = () => { if (openAfter && triggerBtn) triggerBtn.click(); };
+    document.body.appendChild(s);
+  }
+  if (triggerBtn) triggerBtn.addEventListener('click', () => loadPalette(true), { once: true });
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      if (typeof initCommandPalette !== 'function') {
+        e.preventDefault();
+        loadPalette(true);
+      }
+    }
+  });
+}
 
 function initMobileMenu() {
   const mobileToggle = document.getElementById('mobileToggle');

@@ -22,14 +22,21 @@ function initAppFilters() {
       const matchesCat = (category === 'all' || cardCat.toLowerCase() === category.toLowerCase());
       const matchesSearch = (!query || cardTitle.includes(query) || cardDesc.includes(query));
 
-      card.style.display = (matchesCat && matchesSearch) ? 'flex' : 'none';
+      card.classList.toggle('d-none', !(matchesCat && matchesSearch));
+      if (card.parentElement && card.parentElement.classList.contains('col')) {
+        card.parentElement.classList.toggle('d-none', !(matchesCat && matchesSearch));
+      }
     });
   }
 
   filterPills.forEach(pill => {
     pill.addEventListener('click', () => {
-      filterPills.forEach(p => p.classList.remove('active'));
-      pill.classList.add('active');
+      filterPills.forEach(p => {
+        p.classList.remove('active', 'btn-primary');
+        if (!p.classList.contains('btn-outline-secondary')) p.classList.add('btn-outline-secondary');
+      });
+      pill.classList.add('active', 'btn-primary');
+      pill.classList.remove('btn-outline-secondary');
       const cat = pill.getAttribute('data-category') || 'all';
       const q = searchInput ? searchInput.value.toLowerCase().trim() : '';
       applyFilter(cat, q);

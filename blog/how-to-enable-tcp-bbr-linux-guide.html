@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,12 +24,8 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Icons -->
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="../assets/css/style.min.css">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -63,7 +59,7 @@
         "url": "https://sshdesktop.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://sshdesktop.com/assets/images/favicon.svg"
+          "url": "https://sshdesktop.com/assets/images/icon-192.png"
         }
       },
       "image": {
@@ -130,28 +126,45 @@
   ]
 }
   </script>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased">
-  <!-- Navigation Header -->
-  <header class="blog-nav-header">
-    <div class="blog-nav-container">
-      <a href="../index.html" class="blog-nav-logo">
-        <img src="../assets/images/favicon.svg" alt="SSH Desktop Logo" width="32" height="32" class="blog-logo-img">
+<body class="bg-dark text-light">
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
         <span>SSH Desktop</span>
       </a>
-      <nav class="blog-nav-links">
-        <a href="../apps.html">Features</a>
-        <a href="../docs/">Docs</a>
-        <a href="index.html" class="active">Blog</a>
-        <a href="../download.html" class="blog-btn-cta">Download App</a>
-      </nav>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link active fw-semibold">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary text-light d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-secondary gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- Main Article Body -->
-  <main class="blog-article-wrapper">
+  <main class="container py-5" style="max-width: 900px;">
     <!-- Breadcrumb -->
-    <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb small mb-3" aria-label="Breadcrumb">
       <ol>
         <li><a href="../index.html">Home</a></li>
         <li><a href="index.html">Blog</a></li>
@@ -160,19 +173,19 @@
     </nav>
 
     <article class="blog-post-content">
-      <header class="blog-post-header">
-        <div class="blog-post-meta">
-          <span class="blog-post-tag">Network & Kernel</span>
+      <header class="border-bottom border-secondary pb-4 mb-4">
+        <div class="d-flex flex-wrap align-items-center gap-3 small text-secondary mb-2">
+          <span class="badge rounded-pill text-bg-primary">Network & Kernel</span>
           <time datetime="2026-11-16">2026-11-16</time>
           <span>&bull;</span>
           <span>10 min read</span>
         </div>
-        <h1 class="blog-post-h1">How to Enable TCP BBR on Linux for Faster Network Speed (2026 Guide)</h1>
+        <h1 class="display-5 fw-bold mb-3">How to Enable TCP BBR on Linux for Faster Network Speed (2026 Guide)</h1>
       </header>
 
-      <div class="blog-post-body">
+      <div class="lh-lg fs-6">
         
-      <p class="blog-lead">
+      <p class="lead mb-4">
         Traditional TCP congestion algorithms (like Cubic and Reno) date back to an era of wired Ethernet networks where packet loss was assumed to be buffer overflows. On modern cloud networks and mobile devices, random packet loss frequently causes Cubic to throttle download speeds unnecessarily. Developed by Google, <strong>BBR (Bottleneck Bandwidth and RTT)</strong> optimizes network throughput and minimizes bufferbloat. Learn how to enable BBR on Ubuntu, Debian, and RHEL in 2026.
       </p>
 
@@ -188,12 +201,12 @@
 
       <h2>Step 1: Verify Linux Kernel Compatibility</h2>
       <p>TCP BBR requires Linux kernel 4.9 or later. Verify your current kernel version:</p>
-      <pre><code>uname -r</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>uname -r</code></pre>
       <p>If running Ubuntu 22.04/24.04 or Debian 11/12, your kernel is 5.15+ or 6.8+, which fully supports BBR.</p>
 
       <h2>Step 2: Check Available Congestion Control Algorithms</h2>
       <p>Query available and currently active algorithms:</p>
-      <pre><code># Check available modules
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Check available modules
 sysctl net.ipv4.tcp_available_congestion_control
 
 # Check current active algorithm (defaults to cubic or reno)
@@ -201,7 +214,7 @@ sysctl net.ipv4.tcp_congestion_control</code></pre>
 
       <h2>Step 3: Enable TCP BBR in sysctl.conf</h2>
       <p>BBR requires the Fair Queueing (<code>fq</code>) packet scheduler to pace outbound TCP packets accurately. Add both parameters to <code>/etc/sysctl.conf</code>:</p>
-      <pre><code># Append settings to /etc/sysctl.conf
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Append settings to /etc/sysctl.conf
 echo "net.core.default_qdisc = fq" | sudo tee -a /etc/sysctl.conf
 echo "net.ipv4.tcp_congestion_control = bbr" | sudo tee -a /etc/sysctl.conf
 
@@ -210,15 +223,15 @@ sudo sysctl -p</code></pre>
 
       <h2>Step 4: Verify That BBR Is Active</h2>
       <p>Confirm the new congestion control setting:</p>
-      <pre><code>sysctl net.ipv4.tcp_congestion_control
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sysctl net.ipv4.tcp_congestion_control
 # Output: net.ipv4.tcp_congestion_control = bbr</code></pre>
       <p>Verify that the BBR kernel module is loaded into memory:</p>
-      <pre><code>lsmod | grep bbr
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>lsmod | grep bbr
 # Output: tcp_bbr                20480  1</code></pre>
 
       <h2>Step 5: Measure Network Performance with iperf3</h2>
       <p>Benchmark network throughput to verify the speed improvements:</p>
-      <pre><code># Run iperf3 client test
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Run iperf3 client test
 iperf3 -c speedtest.server.net -P 4</code></pre>
 
       <h2>Monitor Server Network Throughput Visually with SSH Desktop</h2>
@@ -238,42 +251,43 @@ iperf3 -c speedtest.server.net -P 4</code></pre>
         <h2>Frequently Asked Questions</h2>
         <div class="faq-accordion">
           
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">What is Google TCP BBR, and how is it better than Cubic?</h3>
           <p class="faq-answer">Traditional congestion algorithms like Cubic interpret packet loss as network congestion, drastically throttling transmission speed even on lossy wireless or long-distance transatlantic fiber. BBR (Bottleneck Bandwidth and RTT) models the physical bottleneck bandwidth and minimum round-trip time, maximizing throughput without unnecessary throttling.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">Does enabling TCP BBR require installing third-party kernel modules?</h3>
           <p class="faq-answer">No. BBR has been built directly into the mainline Linux kernel since version 4.9. Any modern Ubuntu (20.04, 22.04, 24.04), Debian, or RHEL 9 installation can enable BBR with two lines in /etc/sysctl.conf.</p>
         </div>
-        <div class="faq-item">
+        <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
           <h3 class="faq-question">Does TCP BBR improve download speed for my website visitors?</h3>
           <p class="faq-answer">Yes, significantly. For visitors connecting over high-latency networks (e.g., mobile networks, cross-continent users), BBR delivers up to 2x to 10x faster download throughput and drastically reduces YouTube/video streaming buffering.</p>
         </div>
         </div>
 
         <!-- Conversion Card -->
-        <div class="blog-cta-box">
+        <div class="card bg-primary bg-opacity-10 border-primary rounded-4 p-4 text-center my-4">
           <h3>Manage Linux Servers with Visual Simplicity</h3>
           <p>
             Tired of juggling terminal windows and typing repetitive commands? SSH Desktop combines an ultra-fast terminal with native SFTP, background tunnels, visual reverse proxy management, and real-time system monitoring.
           </p>
-          <a href="../download.html" class="blog-cta-button">Download SSH Desktop Free &rarr;</a>
+          <a href="../download.html" class="btn btn-primary fw-semibold">Download SSH Desktop Free &rarr;</a>
         </div>
       </div>
     </article>
   </main>
 
   <!-- Footer -->
-  <footer class="blog-footer">
-    <div class="blog-footer-container">
+  <footer class="bg-dark text-light border-top border-secondary py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small text-secondary">
       <p>&copy; 2026 SSH Desktop. All rights reserved. Free, open, and privacy-focused Linux management.</p>
-      <div class="blog-footer-links">
+      <div class="d-flex flex-wrap gap-3">
         <a href="../privacy.html">Privacy Policy</a>
         <a href="../terms.html">Terms of Service</a>
         <a href="../contact.html">Contact Us</a>
       </div>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

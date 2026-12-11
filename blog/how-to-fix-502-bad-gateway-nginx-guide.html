@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
   <!-- Google tag (gtag.js) -->
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
@@ -46,15 +46,11 @@
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/og-image.png">
 
   <!-- Favicon & Touch Icons -->
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
   <meta name="theme-color" content="#0a0c10">
-
-  <!-- Modular Stylesheet -->
-  <link rel="stylesheet" href="../assets/css/style.min.css">
 
   <!-- Structured Data: TechArticle & BreadcrumbList & FAQPage -->
   <script type="application/ld+json">
@@ -146,221 +142,44 @@
     ]
   }
   </script>
-
-  <style>
-    .blog-article-wrapper {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 40px 20px 80px;
-    }
-    .blog-breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.88rem;
-      color: var(--text-muted, #8b949e);
-      margin-bottom: 24px;
-    }
-    .blog-breadcrumb a {
-      color: var(--accent, #58a6ff);
-      text-decoration: none;
-    }
-    .blog-breadcrumb a:hover {
-      text-decoration: underline;
-    }
-    .blog-header {
-      margin-bottom: 36px;
-      border-bottom: 1px solid var(--border-color, #30363d);
-      padding-bottom: 28px;
-    }
-    .blog-post-title {
-      font-size: 2.35rem;
-      font-weight: 800;
-      line-height: 1.25;
-      color: #f0f6fc;
-      margin-bottom: 16px;
-      letter-spacing: -0.02em;
-    }
-    .blog-meta {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      font-size: 0.9rem;
-      color: #8b949e;
-      flex-wrap: wrap;
-    }
-    .blog-meta-tag {
-      background: rgba(56, 139, 253, 0.15);
-      color: #58a6ff;
-      padding: 3px 10px;
-      border-radius: 12px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      border: 1px solid rgba(56, 139, 253, 0.3);
-    }
-    .blog-content {
-      font-size: 1.05rem;
-      line-height: 1.75;
-      color: #c9d1d9;
-    }
-    .blog-content h2 {
-      font-size: 1.65rem;
-      font-weight: 700;
-      color: #f0f6fc;
-      margin: 44px 0 18px;
-      border-bottom: 1px solid #21262d;
-      padding-bottom: 8px;
-    }
-    .blog-content h3 {
-      font-size: 1.28rem;
-      font-weight: 600;
-      color: #e6edf3;
-      margin: 30px 0 14px;
-    }
-    .blog-content p {
-      margin-bottom: 20px;
-    }
-    .blog-content ul, .blog-content ol {
-      margin-bottom: 22px;
-      padding-left: 28px;
-    }
-    .blog-content li {
-      margin-bottom: 8px;
-    }
-    .blog-content pre {
-      background: #0d1117;
-      border: 1px solid #30363d;
-      border-radius: 8px;
-      padding: 16px 20px;
-      overflow-x: auto;
-      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 0.92rem;
-      color: #e6edf3;
-      margin: 22px 0 24px;
-      line-height: 1.55;
-    }
-    .blog-content code {
-      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-      font-size: 0.9em;
-      background: rgba(110, 118, 129, 0.2);
-      padding: 2px 6px;
-      border-radius: 4px;
-      color: #58a6ff;
-    }
-    .blog-content pre code {
-      background: transparent;
-      padding: 0;
-      color: inherit;
-    }
-    .callout-box {
-      background: rgba(56, 139, 253, 0.08);
-      border-left: 4px solid #58a6ff;
-      border-radius: 0 8px 8px 0;
-      padding: 18px 22px;
-      margin: 26px 0;
-      color: #c9d1d9;
-    }
-    .callout-box.tip {
-      background: rgba(46, 160, 67, 0.1);
-      border-left-color: #2ea043;
-    }
-    .callout-box.danger {
-      background: rgba(248, 81, 73, 0.1);
-      border-left-color: #f85149;
-    }
-    .comparison-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 26px 0;
-      font-size: 0.94rem;
-    }
-    .comparison-table th, .comparison-table td {
-      border: 1px solid #30363d;
-      padding: 12px 14px;
-      text-align: left;
-    }
-    .comparison-table th {
-      background: #161b22;
-      color: #f0f6fc;
-      font-weight: 600;
-    }
-    .comparison-table tr:nth-child(even) {
-      background: #0d1117;
-    }
-    .gui-banner {
-      background: linear-gradient(135deg, rgba(88, 166, 255, 0.12) 0%, rgba(137, 87, 229, 0.12) 100%);
-      border: 1px solid rgba(88, 166, 255, 0.3);
-      border-radius: 12px;
-      padding: 24px;
-      margin: 36px 0;
-      text-align: center;
-    }
-    .gui-banner h3 {
-      font-size: 1.35rem;
-      color: #f0f6fc;
-      margin-top: 0;
-      margin-bottom: 10px;
-    }
-    .gui-banner p {
-      color: #8b949e;
-      margin-bottom: 18px;
-      font-size: 0.98rem;
-    }
-    .gui-banner a.cta-btn {
-      display: inline-block;
-      background: #238636;
-      color: #ffffff;
-      padding: 10px 22px;
-      border-radius: 6px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background 0.2s;
-    }
-    .gui-banner a.cta-btn:hover {
-      background: #2ea043;
-    }
-    .faq-item {
-      background: #161b22;
-      border: 1px solid #30363d;
-      border-radius: 8px;
-      padding: 18px 22px;
-      margin-bottom: 16px;
-    }
-    .faq-item h4 {
-      margin: 0 0 10px;
-      color: #f0f6fc;
-      font-size: 1.08rem;
-    }
-    .faq-item p {
-      margin: 0;
-      color: #8b949e;
-    }
-  </style>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
 <body class="bg-dark text-light">
-  <!-- Top Global Navigation Bar -->
-  <header>
-    <nav class="nav-container" aria-label="Main Navigation">
-      <div class="nav-inner">
-        <a href="../index.html" class="nav-logo" aria-label="SSH Desktop Home">
-          <img src="../assets/images/favicon.svg" alt="SSH Desktop Logo" width="32" height="32" class="nav-logo-img">
-          <span class="nav-logo-text">SSH Desktop</span>
-        </a>
-        <div class="nav-links">
-          <a href="../apps.html" class="nav-link">Features</a>
-          <a href="../alternatives/index.html" class="nav-link">Alternatives</a>
-          <a href="../docs/" class="nav-link">Documentation</a>
-          <a href="index.html" class="nav-link active">Blog</a>
-          <a href="../pricing.html" class="nav-link">Pricing</a>
-          <a href="../download.html" class="btn-primary nav-download-btn">Download</a>
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
+        <span>SSH Desktop</span>
+      </a>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link active fw-semibold">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary text-light d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-secondary gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
         </div>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <main class="blog-article-wrapper">
+  <main class="container py-5" style="max-width: 900px;">
     <!-- Breadcrumb Navigation -->
-    <nav class="blog-breadcrumb" aria-label="Breadcrumbs">
+    <nav class="breadcrumb small mb-3" aria-label="Breadcrumbs">
       <a href="../index.html">Home</a>
       <span>&rsaquo;</span>
       <a href="index.html">Blog</a>
@@ -368,10 +187,10 @@
       <span>Fix 502 Bad Gateway Guide</span>
     </nav>
 
-    <header class="blog-header">
-      <h1 class="blog-post-title">How to Fix 502 Bad Gateway &amp; 504 Gateway Timeout in Nginx (2026 Guide)</h1>
-      <div class="blog-meta">
-        <span class="blog-meta-tag">Troubleshooting</span>
+    <header class="border-bottom border-secondary pb-4 mb-4">
+      <h1 class="display-5 fw-bold mb-3">How to Fix 502 Bad Gateway &amp; 504 Gateway Timeout in Nginx (2026 Guide)</h1>
+      <div class="d-flex flex-wrap align-items-center gap-3 small text-secondary">
+        <span class="badge rounded-pill text-bg-primary">Troubleshooting</span>
         <span>By SSH Desktop Engineering Team</span>
         <span>&bull;</span>
         <span>Updated November 2026</span>
@@ -380,12 +199,12 @@
       </div>
     </header>
 
-    <article class="blog-content">
+    <article class="lh-lg fs-6">
       <p>
         Few HTTP error codes cause more developer panic than <strong>502 Bad Gateway</strong>. Unlike a 500 Internal Server Error, which originates within your application code, a 502 error means that Nginx—acting as your edge reverse proxy—attempted to communicate with your backend application (Node.js, Python Gunicorn, PHP-FPM, or Docker container) and received an invalid response, connection refusal, or abrupt socket closure.
       </p>
 
-      <div class="callout-box">
+      <div class="alert alert-info border-start border-4 border-info my-4">
         <h4>Executive Summary</h4>
         <p>
           Diagnosing a 502 error requires checking three points of failure: (1) Is the upstream application process alive? (2) Is Nginx pointing to the exact listening port or UNIX socket? (3) Are there file permission mismatches on socket files? In this guide, we provide a step-by-step diagnostic playbook and visual troubleshooting via <a href="../docs/log-analysis-grep.html">SSH Desktop Log Analysis</a> and <a href="../docs/process-manager.html">Process Manager</a>.
@@ -394,7 +213,7 @@
 
       <h2>1. The 4 Most Common Causes of 502 Bad Gateway</h2>
 
-      <table class="comparison-table">
+      <table class="table table-dark table-striped table-bordered align-middle">
         <thead>
           <tr>
             <th>Error Log Message</th>
@@ -432,10 +251,10 @@
       <p>
         The error log reveals the exact reason Nginx failed to reach the upstream:
       </p>
-      <pre><code>sudo tail -n 50 /var/log/nginx/error.log</code></pre>
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>sudo tail -n 50 /var/log/nginx/error.log</code></pre>
 
       <h3>Step 2: Check If the Upstream Application is Alive</h3>
-      <pre><code># Check systemd service status:
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Check systemd service status:
 sudo systemctl status myapp.service
 # Or if using PHP-FPM:
 sudo systemctl status php8.3-fpm
@@ -447,14 +266,14 @@ sudo ss -tulpn | grep 3000</code></pre>
       <p>
         Bypass Nginx completely by issuing a direct curl request to your application:
       </p>
-      <pre><code>curl -I http://127.0.0.1:3000/
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>curl -I http://127.0.0.1:3000/
 # If curl outputs "Connection refused", your app is not running!</code></pre>
 
       <h3>Step 4: Fixing UNIX Socket Permission Denied</h3>
       <p>
         If your Nginx error log reports <em>"Permission denied"</em> while reading a UNIX domain socket (e.g. <code>/run/php/php8.3-fpm.sock</code>):
       </p>
-      <pre><code># Check socket owner:
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code># Check socket owner:
 ls -l /run/php/php8.3-fpm.sock
 
 # Ensure Nginx user (www-data or nginx) owns the socket:
@@ -466,7 +285,7 @@ sudo chmod 660 /run/php/php8.3-fpm.sock</code></pre>
         A 504 error means your backend accepted the connection, but took longer than Nginx's 60-second default timeout to return HTTP response headers (e.g., long-running database reports, slow API imports).
       </p>
 
-      <pre><code>location / {
+      <pre class="bg-black border border-secondary text-light p-3 rounded-3 overflow-auto my-3"><code>location / {
     proxy_pass http://127.0.0.1:3000;
     
     # Increase proxy timeout thresholds to 300 seconds:
@@ -476,28 +295,28 @@ sudo chmod 660 /run/php/php8.3-fpm.sock</code></pre>
 }</code></pre>
 
       <!-- Visual GUI Banner Callout -->
-      <div class="gui-banner">
+      <div class="card bg-primary bg-opacity-10 border-primary rounded-4 p-4 text-center my-4">
         <h3>Diagnose Nginx &amp; App Errors in Real Time</h3>
         <p>
           Troubleshoot 502 errors in seconds. SSH Desktop combines an interactive <a href="../docs/log-analysis-grep.html" style="color: #58a6ff; font-weight: 600;">Log Analysis Tool</a> with a live <a href="../docs/process-manager.html" style="color: #58a6ff; font-weight: 600;">Process Manager</a>. Stream error logs, monitor dead workers, and restart crashed services with 1 click.
         </p>
-        <a href="../docs/log-analysis-grep.html" class="cta-btn">Explore Visual Log Analysis &rarr;</a>
+        <a href="../docs/log-analysis-grep.html" class="btn btn-success fw-semibold">Explore Visual Log Analysis &rarr;</a>
       </div>
 
       <h2>4. Frequently Asked Questions</h2>
-      <div class="faq-item">
+      <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
         <h4>What is the difference between 502 Bad Gateway and 504 Gateway Timeout?</h4>
         <p>
           A 502 Bad Gateway indicates that Nginx attempted to connect to the upstream backend (such as Node.js or PHP-FPM) and received an immediate invalid response, connection refused, or connection reset (the backend service is crashed, stopped, or not listening). A 504 Gateway Timeout means Nginx connected successfully, but the upstream application took longer to respond than the configured <code>proxy_read_timeout</code> (the backend is alive but frozen or bogged down by slow queries).
         </p>
       </div>
-      <div class="faq-item">
+      <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
         <h4>How do I check Nginx error logs in real time?</h4>
         <p>
           Execute <code>sudo tail -f /var/log/nginx/error.log</code> in your terminal or use SSH Desktop's visual Log Streamer. Look for lines containing <code>connect() failed (111: Connection refused)</code> or <code>upstream prematurely closed connection</code>.
         </p>
       </div>
-      <div class="faq-item">
+      <div class="card bg-body-tertiary border-secondary p-3 mb-3 rounded-3">
         <h4>How do I increase the gateway timeout limit in Nginx?</h4>
         <p>
           Inside your location or http block, increase timeout limits: <code>proxy_connect_timeout 300s;</code>, <code>proxy_send_timeout 300s;</code>, and <code>proxy_read_timeout 300s;</code>. Then reload Nginx with <code>sudo systemctl reload nginx</code>.
@@ -506,11 +325,11 @@ sudo chmod 660 /run/php/php8.3-fpm.sock</code></pre>
     </article>
   </main>
 
-  <footer class="site-footer">
+  <footer class="bg-dark text-light border-top border-secondary py-5 mt-5">
     <div class="footer-bottom">
-      <div class="footer-bottom-inner">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small text-secondary">
         <p class="copyright">&copy; 2026 SSH Desktop. All rights reserved.</p>
-        <div class="footer-legal-links">
+        <div class="d-flex flex-wrap gap-3">
           <a href="../privacy.html">Privacy Policy</a>
           <a href="../security.html">Security</a>
           <a href="../changelog.html">Changelog</a>
@@ -518,5 +337,6 @@ sudo chmod 660 /run/php/php8.3-fpm.sock</code></pre>
       </div>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

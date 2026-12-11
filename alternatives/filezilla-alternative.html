@@ -57,13 +57,10 @@
   <meta name="twitter:title" content="The Modern FileZilla Alternative - SSH Desktop">
   <meta name="twitter:description" content="Dual-pane SFTP client with remote server zip extraction and Monaco code editor.">
   <meta name="twitter:image" content="https://sshdesktop.com/assets/images/screenshots/screenshot-sftp.jpg">
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
-
-  <link rel="stylesheet" href="../assets/css/style.min.css">
 
   <script type="application/ld+json">
   {
@@ -142,111 +139,74 @@
     ]
   }
   </script>
+  <!-- Bootstrap 5.3 & Font Awesome 6.5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
 </head>
-<body>
+<body class="bg-white text-dark">
 
-  <!-- Site Header (Apple-Style Clean) -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="../" class="brand" aria-label="SSH Desktop Homepage">
-        <img src="../assets/images/logo.svg" alt="SSH Desktop" width="180" height="38">
+  <header class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top shadow-sm">
+    <div class="container">
+      <a href="../" class="navbar-brand d-flex align-items-center gap-2 fw-bold" aria-label="SSH Desktop Homepage">
+        <img src="../assets/images/icon-192.png" alt="SSH Desktop" width="32" height="32" class="rounded-2">
+        <span>SSH Desktop</span>
       </a>
-
-      <!-- Navigation Links (Clean & Focused) -->
-      <nav aria-label="Main Navigation">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="../apps.html">Apps</a></li>
-          <li><a href="../docs/">Docs</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
+      <button class="navbar-toggler" type="button" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a href="../apps.html" class="nav-link">Apps</a></li>
+          <li class="nav-item"><a href="../docs/" class="nav-link">Docs</a></li>
+          <li class="nav-item"><a href="../blog/" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="../alternatives/" class="nav-link active fw-semibold">Alternatives</a></li>
+          <li class="nav-item"><a href="../pricing.html" class="nav-link">Pricing</a></li>
         </ul>
-      </nav>
-
-      <!-- Actions CTA -->
-      <div class="header-actions">
-        <!-- Compact Search Icon Trigger -->
-        <button class="header-search-icon-btn" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)">
-          <span class="search-icon">&#128269;</span>
-          <kbd class="search-kbd">⌘K</kbd>
-        </button>
-
-        <!-- GitHub Star Badge -->
-        <a href="https://github.com/sshdesktop/sshdesktop" class="header-github-btn" target="_blank" rel="noopener" aria-label="Star on GitHub">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-          </svg>
-          <span class="gh-star-label">Star</span>
-          <span class="gh-counter" id="navGhStars">1</span>
-        </a>
-
-        <!-- Download CTA -->
-        <a href="../download.html" class="btn btn-primary btn-sm header-cta-btn">
-          <span>Download Free</span>
-        </a>
-
-        <!-- Mobile Menu Toggle -->
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-        </button>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-sm btn-outline-secondary d-inline-flex align-items-center gap-1" id="headerSearchTrigger" aria-label="Quick Search" title="Search apps and docs (Ctrl + K)"><i class="fa-solid fa-magnifying-glass"></i><kbd class="d-none d-xl-inline ms-1">Ctrl+K</kbd></button>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-sm btn-outline-dark d-inline-flex align-items-center gap-1" target="_blank" rel="noopener" aria-label="Star on GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>Star</span>
+            <span class="badge text-bg-light border text-dark gh-counter" id="navGhStars">1</span>
+          </a>
+          <a href="../download.html" class="btn btn-primary btn-sm fw-semibold">Download Free</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- Global Command Palette Modal (Ctrl + K) -->
-  <div class="command-palette-overlay" id="commandPaletteOverlay" role="dialog" aria-modal="true" aria-label="Command search" style="display: none;">
-    <div class="command-palette-card">
-            <div class="command-palette-header">
-        <span class="command-search-icon">&#128269;</span>
-        <input type="text" id="commandPaletteInput" class="command-palette-input" placeholder="Type a command, app, or guide... (e.g. Docker, SFTP, UFW, Nginx)" autocomplete="off" spellcheck="false">
-        <div class="command-palette-header-actions">
-          <kbd class="command-esc-badge" id="commandEscBadge" title="Press Escape to close">ESC</kbd>
-          <button type="button" class="command-palette-close-btn" id="commandPaletteClose" aria-label="Close search (ESC)">&times;</button>
-        </div>
-      </div>
-      <div class="command-palette-results" id="commandPaletteResults">
-        <!-- Live dynamic search items -->
-      </div>
-      <div class="command-palette-footer">
-        <span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to navigate</span>
-        <span><kbd>&crarr;</kbd> to open</span>
-        <span><kbd>ESC</kbd> to close</span>
-      </div>
-    </div>
-  </div>
+  
 
   <main>
     <!-- Breadcrumbs -->
-    <div class="container breadcrumb-nav">
-      <ol class="breadcrumb-list">
-        <li><a href="../">Home</a></li>
-        <li class="breadcrumb-separator">/</li>
-        <li><a href="../apps.html">25-App Suite</a></li>
-        <li class="breadcrumb-separator">/</li>
-        <li aria-current="page">FileZilla Alternative</li>
-      </ol>
-    </div>
+    <nav class="container pt-3" aria-label="Breadcrumb"><ol class="breadcrumb small mb-0">
+        <li class="breadcrumb-item"><a href="../">Home</a></li>
+        
+        <li class="breadcrumb-item"><a href="../apps.html">25-App Suite</a></li>
+        
+        <li class="breadcrumb-item active" aria-current="page">FileZilla Alternative</li>
+      </ol></nav>
 
     <!-- Hero Section -->
-    <section class="hero" style="padding-top: 20px;">
+    <section class="py-5 text-center bg-light border-bottom " style="padding-top: 20px;">
       <div class="container">
-        <div class="hero-pill">
-          <span class="badge badge-purple">&#128640; The Clean, Modern SFTP Client for 2026</span>
+        <div class="mb-3">
+          <span class="badge rounded-pill text-bg-primary px-3 py-2 mb-2">&#128640; The Clean, Modern SFTP Client for 2026</span>
         </div>
-        <h1 class="hero-title">The Modern <span>FileZilla Alternative</span></h1>
-        <p class="hero-lead">
+        <h1 class="display-4 fw-bold mb-3">The Modern <span>FileZilla Alternative</span></h1>
+        <p class="lead text-secondary mx-auto mb-4" style="max-width: 780px;">
           Tired of FileZilla's outdated 2000s interface, bundled installer bloatware, and missing terminal? Upgrade to SSH Desktop: dual-pane SFTP, in-place server zip extraction, Monaco code editor, and built-in terminal tabs.
         </p>
 
         <div class="hero-cta-group">
           <a href="../download.html" class="btn btn-primary btn-lg">Download SSH Desktop Free</a>
-          <a href="../docs/sftp-file-manager.html" class="btn btn-secondary btn-lg">Explore SFTP Features &rarr;</a>
+          <a href="../docs/sftp-file-manager.html" class="btn btn-outline-secondary btn-lg">Explore SFTP Features &rarr;</a>
         </div>
       </div>
     </section>
 
     <!-- Screenshot Frame -->
-    <section class="section" style="padding-top: 0;">
+    <section class="py-5" style="padding-top: 0;">
       <div class="container">
         <div class="screenshot-showcase-card">
           <picture>
@@ -262,16 +222,16 @@
     </section>
 
     <!-- Why Developers Leave FileZilla Section -->
-    <section class="section" style="background: #f8fafc; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <section class="py-5" style="background: #f8fafc; border-top: 1px solid #dee2e6; border-bottom: 1px solid #dee2e6;">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="badge badge-amber">Pain Points Solved</span>
-          <h2 class="section-title">4 Reasons Developers Are Leaving FileZilla</h2>
-          <p class="section-desc">FileZilla was built in 2001. Modern DevOps workflows require speed, security, and unified tooling.</p>
+        <div class="text-center mx-auto mb-5 text-center" style="max-width: 720px;">
+          <span class="badge rounded-pill text-bg-warning px-3 py-2 mb-2">Pain Points Solved</span>
+          <h2 class="fw-bold display-6 mb-3">4 Reasons Developers Are Leaving FileZilla</h2>
+          <p class="text-secondary fs-5 mb-0">FileZilla was built in 2001. Modern DevOps workflows require speed, security, and unified tooling.</p>
         </div>
 
-        <div class="grid-2 mt-8">
-          <div class="card">
+        <div class="row row-cols-1 row-cols-md-2 g-4 mt-8">
+          <div class="col"><div class="card h-100 shadow-sm">
             <h3>&#10060; The FileZilla Problem</h3>
             <ul style="color: #cbd5e1; line-height: 1.8; margin-top: 12px; padding-left: 20px;">
               <li><strong>No Archive Extraction:</strong> Forces you to download a 2GB zip to extract it locally and re-upload 10,000 files.</li>
@@ -279,9 +239,9 @@
               <li><strong>No Terminal:</strong> Requires launching PuTTY or another terminal app side-by-side to run shell commands.</li>
               <li><strong>Bundled Adware History:</strong> Official SourceForge/installer bundles have included unwanted sponsored software.</li>
             </ul>
-          </div>
+          </div></div>
 
-          <div class="card" style="border-color: rgba(56, 189, 248, 0.4); background: rgba(56, 189, 248, 0.04);">
+          <div class="col"><div class="card h-100 shadow-sm" style="border-color: rgba(56, 189, 248, 0.4); background: rgba(56, 189, 248, 0.04);">
             <h3 style="color: #38bdf8;">&#10003; The SSH Desktop Solution</h3>
             <ul style="color: #cbd5e1; line-height: 1.8; margin-top: 12px; padding-left: 20px;">
               <li><strong>In-Place Server Extraction:</strong> Extract <code>.zip</code>, <code>.tar.gz</code>, and <code>.tar.bz2</code> directly on the server in 0.2s.</li>
@@ -289,25 +249,25 @@
               <li><strong>Integrated Xterm.js PTY Terminal:</strong> Run <code>systemctl</code>, <code>docker</code>, and <code>git</code> in the same window.</li>
               <li><strong>100% Clean Open-Source:</strong> Zero ads, zero telemetry, zero bundled software, verified SHA-256 signatures.</li>
             </ul>
-          </div>
+          </div></div>
         </div>
       </div>
     </section>
 
     <!-- Head-to-Head Comparison Table -->
-    <section class="section">
+    <section class="py-5">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="badge badge-cyan">Benchmark Matrix</span>
-          <h2 class="section-title">SSH Desktop vs FileZilla vs WinSCP</h2>
+        <div class="text-center mx-auto mb-5 text-center" style="max-width: 720px;">
+          <span class="badge rounded-pill text-bg-info px-3 py-2 mb-2">Benchmark Matrix</span>
+          <h2 class="fw-bold display-6 mb-3">SSH Desktop vs FileZilla vs WinSCP</h2>
         </div>
 
         <div class="comparison-table-wrapper mt-8">
-          <table class="benchmark-table">
+          <table class="table table-striped table-bordered align-middle bg-white">
             <thead>
               <tr>
                 <th>Feature / Capability</th>
-                <th class="highlight-col">SSH Desktop</th>
+                <th class="table-primary fw-semibold">SSH Desktop</th>
                 <th>FileZilla</th>
                 <th>WinSCP</th>
               </tr>
@@ -315,37 +275,37 @@
             <tbody>
               <tr>
                 <td><strong>In-Place Remote Zip Extraction</strong></td>
-                <td class="highlight-col"><span class="check-icon">&#10003;</span> Native 1-Click</td>
+                <td class="table-primary fw-semibold"><span class="check-icon">&#10003;</span> Native 1-Click</td>
                 <td><span class="cross-icon">&#10007;</span> No (Manual download)</td>
                 <td><span class="cross-icon">&#10007;</span> Custom command only</td>
               </tr>
               <tr>
                 <td><strong>Embedded Monaco Code Editor</strong></td>
-                <td class="highlight-col"><span class="check-icon">&#10003;</span> VS Code Core Built-in</td>
+                <td class="table-primary fw-semibold"><span class="check-icon">&#10003;</span> VS Code Core Built-in</td>
                 <td><span class="cross-icon">&#10007;</span> None (External only)</td>
                 <td><span class="cross-icon">&#10007;</span> Basic text editor</td>
               </tr>
               <tr>
                 <td><strong>Interactive PTY Terminal</strong></td>
-                <td class="highlight-col"><span class="check-icon">&#10003;</span> Built-in Xterm.js Tabs</td>
+                <td class="table-primary fw-semibold"><span class="check-icon">&#10003;</span> Built-in Xterm.js Tabs</td>
                 <td><span class="cross-icon">&#10007;</span> None</td>
                 <td><span class="cross-icon">&#10007;</span> Launches PuTTY</td>
               </tr>
               <tr>
                 <td><strong>Docker &amp; Container Hub</strong></td>
-                <td class="highlight-col"><span class="check-icon">&#10003;</span> Full Container GUI</td>
+                <td class="table-primary fw-semibold"><span class="check-icon">&#10003;</span> Full Container GUI</td>
                 <td><span class="cross-icon">&#10007;</span> None</td>
                 <td><span class="cross-icon">&#10007;</span> None</td>
               </tr>
               <tr>
                 <td><strong>Cross-Platform Parity</strong></td>
-                <td class="highlight-col"><span class="check-icon">&#10003;</span> Windows, Mac, Linux</td>
+                <td class="table-primary fw-semibold"><span class="check-icon">&#10003;</span> Windows, Mac, Linux</td>
                 <td><span class="check-icon">&#10003;</span> Windows, Mac, Linux</td>
                 <td><span class="cross-icon">&#10007;</span> Windows Only</td>
               </tr>
               <tr>
                 <td><strong>Clean Installer (No Adware)</strong></td>
-                <td class="highlight-col"><span class="check-icon">&#10003;</span> 100% Clean / Audited</td>
+                <td class="table-primary fw-semibold"><span class="check-icon">&#10003;</span> 100% Clean / Audited</td>
                 <td><span class="cross-icon">&#10007;</span> Sponsored offers</td>
                 <td><span class="check-icon">&#10003;</span> Clean</td>
               </tr>
@@ -356,31 +316,31 @@
     </section>
 
     <!-- FAQ Accordion -->
-    <section class="section" style="background: #f8fafc; border-top: 1px solid var(--border);">
+    <section class="py-5" style="background: #f8fafc; border-top: 1px solid #dee2e6;">
       <div class="container max-w-3xl">
-        <div class="section-header text-center">
-          <span class="badge badge-purple">FAQ</span>
-          <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="text-center mx-auto mb-5 text-center" style="max-width: 720px;">
+          <span class="badge rounded-pill text-bg-primary px-3 py-2 mb-2">FAQ</span>
+          <h2 class="fw-bold display-6 mb-3">Frequently Asked Questions</h2>
         </div>
 
         <div class="faq-list mt-8">
-          <details class="faq-item">
-            <summary class="faq-question">Can I import my saved FileZilla sites and bookmarks into SSH Desktop?</summary>
-            <div class="faq-answer">
+          <details class="card border rounded-3 p-3 bg-white faq-item">
+            <summary class="fw-bold text-dark faq-question" style="cursor:pointer;">Can I import my saved FileZilla sites and bookmarks into SSH Desktop?</summary>
+            <div class="text-secondary mt-2 mb-0 faq-answer">
               <p>Yes! SSH Desktop provides a built-in Site Manager importer that reads FileZilla's <code>sitemanager.xml</code> file and automatically imports your saved hostnames, ports, usernames, and key associations.</p>
             </div>
           </details>
 
-          <details class="faq-item">
-            <summary class="faq-question">Does SSH Desktop support resuming interrupted file transfers?</summary>
-            <div class="faq-answer">
+          <details class="card border rounded-3 p-3 bg-white faq-item">
+            <summary class="fw-bold text-dark faq-question" style="cursor:pointer;">Does SSH Desktop support resuming interrupted file transfers?</summary>
+            <div class="text-secondary mt-2 mb-0 faq-answer">
               <p>Yes. Our parallel streaming SFTP chunk engine supports automatic resumption for large multi-gigabyte ISOs and database backups if your network connection drops.</p>
             </div>
           </details>
 
-          <details class="faq-item">
-            <summary class="faq-question">Is SSH Desktop really free?</summary>
-            <div class="faq-answer">
+          <details class="card border rounded-3 p-3 bg-white faq-item">
+            <summary class="fw-bold text-dark faq-question" style="cursor:pointer;">Is SSH Desktop really free?</summary>
+            <div class="text-secondary mt-2 mb-0 faq-answer">
               <p>Yes, 100% free and open-source under Apache 2.0 / MIT. No subscriptions, no ads, and no premium paywalls.</p>
             </div>
           </details>
@@ -397,13 +357,13 @@
         </p>
         <div class="btn-group justify-center">
           <a href="../download.html" class="btn btn-primary btn-lg">Download Free</a>
-          <a href="../docs/sftp-file-manager.html" class="btn btn-secondary btn-lg">Explore SFTP Features</a>
+          <a href="../docs/sftp-file-manager.html" class="btn btn-outline-secondary btn-lg">Explore SFTP Features</a>
         </div>
       </div>
     </section>
       <!-- Alternatives Hub Contextual Link -->
     <div class="container" style="margin: 40px auto 20px; text-align: center;">
-      <a href="../index.html" class="btn btn-secondary" style="font-size: 0.9rem; padding: 10px 20px;">
+      <a href="../index.html" class="btn btn-outline-secondary" style="font-size: 0.9rem; padding: 10px 20px;">
         &larr; Explore All 22 SSH Client &amp; Server GUI Alternatives
       </a>
     </div>
@@ -411,28 +371,28 @@
 
   <!-- Site Footer -->
     <!-- Modernized Application Footer -->
-  <footer class="site-footer">
+  <footer class="bg-light text-dark border-top py-5 mt-5">
     <div class="container">
       <!-- Pre-Footer Call to Action Card -->
-      <div class="footer-cta-card">
+      <div class="card bg-primary text-white rounded-4 p-4 p-md-5 mb-5 border-0 shadow">
         <div class="footer-cta-content">
-          <div class="footer-cta-badge"><span class="status-pulse-dot"></span> Next-Gen Linux Administration</div>
-          <h3 class="footer-cta-title">Manage Your Entire Linux Fleet with macOS Elegance</h3>
-          <p class="footer-cta-desc">Agentless, client-side macOS Sonoma desktop shell with 25 built-in server administration tools. Connect directly over pure, encrypted SSH &mdash; zero open web ports and zero idle server RAM.</p>
-          <div class="footer-cta-tags">
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> 0% Idle Server RAM</span>
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> 256-Bit AES SSH Encryption</span>
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> Windows &bull; macOS &bull; Linux</span>
-            <span class="cta-tag"><span class="cta-tag-check">&#10003;</span> 100% Free &amp; Open Source</span>
+          <div class="badge rounded-pill text-bg-light text-primary mb-2"><span class="status-pulse-dot"></span> Next-Gen Linux Administration</div>
+          <h3 class="h3 fw-bold mb-2">Manage Your Entire Linux Fleet with macOS Elegance</h3>
+          <p class="opacity-75 mb-3">Agentless, client-side macOS Sonoma desktop shell with 25 built-in server administration tools. Connect directly over pure, encrypted SSH &mdash; zero open web ports and zero idle server RAM.</p>
+          <div class="d-flex flex-wrap gap-2 mb-3 small">
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> 0% Idle Server RAM</span>
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> 256-Bit AES SSH Encryption</span>
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> Windows &bull; macOS &bull; Linux</span>
+            <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 text-white fw-normal"><span class="cta-tag-check">&#10003;</span> 100% Free &amp; Open Source</span>
           </div>
         </div>
-        <div class="footer-cta-actions">
-          <a href="../download.html" class="footer-download-btn">
+        <div class="d-flex flex-wrap gap-2">
+          <a href="../download.html" class="btn btn-light fw-bold text-primary">
             <span>&#128230; Download Free</span>
-            <small>v2.4.2 &bull; All Operating Systems</small>
+            <small>v1.0.0 &bull; All Operating Systems</small>
           </a>
-          <a href="https://github.com/sshdesktop/sshdesktop" class="footer-github-btn" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <a href="https://github.com/sshdesktop/sshdesktop" class="btn btn-outline-light fw-semibold" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
             <span>Star on GitHub</span>
             <span class="gh-counter">14.2k</span>
           </a>
@@ -440,14 +400,14 @@
       </div>
 
       <!-- Main 5-Column Navigation Grid -->
-      <div class="footer-grid">
+      <div class="row g-4">
         <!-- Brand & Mission Column -->
-        <div class="footer-brand-col">
-          <a href="/" class="footer-brand-logo" aria-label="SSH Desktop Homepage">
-            <img src="../assets/images/logo.svg" alt="SSH Desktop" width="180" height="38">
-            <span class="footer-version-tag">v2.4.2</span>
+        <div class="col-12 col-lg-4">
+          <a href="/" class="d-inline-flex align-items-center text-decoration-none fw-bold mb-2" aria-label="SSH Desktop Homepage">
+            <img src="../assets/images/icon-192.png" alt="SSH Desktop Logo" width="32" height="32" class="rounded-2">
+            <span class="badge text-bg-primary ms-2">v1.0.0</span>
           </a>
-          <p class="footer-mission-text">
+          <p class="small text-secondary my-2">
             The open-source, client-side macOS Sonoma desktop shell for Linux servers. Manage 10+ remote servers with full PTY terminal, dual-pane SFTP, Monaco editor, Docker GUI, and 12+ database engines over pure SSH.
           </p>
 
@@ -456,22 +416,22 @@
             <span>Client Engine: <strong>All Systems Operational</strong></span>
           </div>
 
-          <div class="footer-distro-chips">
-            <span class="distro-chip">Ubuntu</span>
-            <span class="distro-chip">Debian</span>
-            <span class="distro-chip">RHEL</span>
-            <span class="distro-chip">CentOS</span>
-            <span class="distro-chip">Fedora</span>
-            <span class="distro-chip">Rocky</span>
-            <span class="distro-chip">Arch</span>
-            <span class="distro-chip">Alpine</span>
-            <span class="distro-chip">macOS</span>
-            <span class="distro-chip">Windows 11</span>
+          <div class="d-flex flex-wrap gap-1 mt-2">
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Ubuntu</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Debian</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">RHEL</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">CentOS</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Fedora</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Rocky</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Arch</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Alpine</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">macOS</span>
+            <span class="badge text-bg-secondary bg-opacity-25 text-secondary border fw-normal">Windows 11</span>
           </div>
         </div>
 
         <!-- Col 2: 25-App Suite (Core) -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>25-App Suite (Core)</h4>
           <ul>
             <li><a href="../apps.html">PTY Terminal (Xterm.js)</a></li>
@@ -488,7 +448,7 @@
         </div>
 
         <!-- Col 3: DevOps & Automation -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>DevOps &amp; Cloud</h4>
           <ul>
             <li><a href="../docs/package-manager.html">Universal Package Manager</a></li>
@@ -505,7 +465,7 @@
         </div>
 
         <!-- Col 4: Comparison & Alternatives -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>Enterprise &amp; Solutions</h4>
           <ul>
             <li><a href="../enterprise.html">Enterprise Infrastructure</a></li>
@@ -541,7 +501,7 @@
         </div>
 
         <!-- Col 5: Downloads & Resources -->
-        <div class="footer-col">
+        <div class="col-6 col-md-3 col-lg-2">
           <h4>Downloads &amp; Docs</h4>
           <ul>
             <li><a href="../download.html">Download Center (All OS)</a></li>
@@ -560,5 +520,6 @@
   </footer>
 
   <script src="../assets/js/core.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" defer></script>
 </body>
 </html>

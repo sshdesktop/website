@@ -75,6 +75,23 @@ for (const filePath of htmlFiles) {
     issues.push('Still referencing og-image.svg (should be PNG)');
   }
 
+  // Enforce Bootstrap + Font Awesome (no custom CSS or inline <svg>)
+  if (/<style\b/i.test(content)) {
+    issues.push('Contains inline <style> tag (should use Bootstrap)');
+  }
+  if (/<link\b[^>]*assets\/css\//i.test(content)) {
+    issues.push('Contains custom CSS link in assets/css/');
+  }
+  if (/<svg\b/i.test(content)) {
+    issues.push('Contains inline <svg> tag (should use Font Awesome)');
+  }
+  if (!content.includes('bootstrap.min.css')) {
+    issues.push('Missing Bootstrap CSS');
+  }
+  if (!content.includes('font-awesome')) {
+    issues.push('Missing Font Awesome CSS');
+  }
+
   // Check for old spam footer-seo-cloud
   if (content.includes('footer-seo-cloud') || content.includes('seo-cloud-badge')) {
     issues.push('Contains forbidden footer-seo-cloud spam');

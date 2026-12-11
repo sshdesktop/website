@@ -37,10 +37,10 @@ function initTerminalTabs() {
     tab.addEventListener('click', () => {
       const target = tab.getAttribute('data-tab');
       tabs.forEach(t => t.classList.remove('active'));
-      panes.forEach(p => p.classList.remove('active'));
+      panes.forEach(p => { p.classList.remove('active'); p.classList.add('d-none'); });
       tab.classList.add('active');
       const targetPane = document.getElementById('pane-' + target);
-      if (targetPane) targetPane.classList.add('active');
+      if (targetPane) { targetPane.classList.add('active'); targetPane.classList.remove('d-none'); }
     });
   });
 }
